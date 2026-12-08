@@ -204,4 +204,6 @@
 - [x] 人物综述 张角（五蕴皆空，材料极薄如实缺项）renwu-zhangjue.html
 - [x] 第二十四章 何进召兵（主制）juan3-24-hejin.html
 - [x] 人物综述 何进（五蕴皆空）renwu-hejin.html
-- [ ] 第二十五章 董卓废立（主制）……
+- [x] 第二十五章 董卓废立（主制）juan3-25-dongzhuo.html
+- [x] 人物综述 董卓（五蕴皆空）renwu-dongzhuo.html
+- [ ] 第二十六章 蔡邕之死（主笔）……
