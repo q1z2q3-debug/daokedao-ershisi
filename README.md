@@ -164,4 +164,6 @@
 - [x] 人物综述 光武帝（五蕴皆空）renwu-guangwu.html
 - [x] 第二章 度田之狱（主制）juan3-02-dutian.html
 - [x] 人物综述 刘隆（五蕴皆空）renwu-liulong.html
-- [ ] 第三章 云台二十八将（主笔）……
+- [x] 第三章 云台二十八将（主笔）juan3-03-yuntai.html
+- [x] 人物综述 冯异（五蕴皆空）renwu-fengyi.html
+- [ ] 第四章 马援薏苡（主疑）……
