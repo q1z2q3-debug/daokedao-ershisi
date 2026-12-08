@@ -206,4 +206,6 @@
 - [x] 人物综述 何进（五蕴皆空）renwu-hejin.html
 - [x] 第二十五章 董卓废立（主制）juan3-25-dongzhuo.html
 - [x] 人物综述 董卓（五蕴皆空）renwu-dongzhuo.html
-- [ ] 第二十六章 蔡邕之死（主笔）……
+- [x] 第二十六章 蔡邕之死（主笔）juan3-26-caiyong.html
+- [x] 人物综述 蔡邕（五蕴皆空）renwu-caiyong.html
+- [ ] 第二十七章 独行逸民（主体）……
