@@ -176,4 +176,6 @@
 - [x] 第八章 宣布图谶（主制）juan3-08-tuchen.html（人物再读回链 renwu-guangwu.html）
 - [x] 第九章 明帝感梦（主疑）juan3-09-ganmeng.html
 - [x] 人物综述 楚王英（五蕴皆空）renwu-chuwangying.html
-- [ ] 第十章 班超定远（主势）……
+- [x] 第十章 班超定远（主势）juan3-10-banchao.html
+- [x] 人物综述 班超（五蕴皆空）renwu-banchao.html
+- [ ] 第十一章 甘英临海（主疑）……
