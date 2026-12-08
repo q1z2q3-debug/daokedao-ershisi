@@ -168,4 +168,7 @@
 - [x] 人物综述 冯异（五蕴皆空）renwu-fengyi.html
 - [x] 第四章 马援薏苡（主疑）juan3-04-yiyi.html
 - [x] 人物综述 马援（五蕴皆空）renwu-mayuan.html
-- [ ] 第五章 冯异大树（主笔）……
+- [x] 第五章 冯异大树（主笔）juan3-05-fengyi.html（人物再读回链 renwu-fengyi.html）
+- [x] 第六章 严光不屈（主义）juan3-06-yanguang.html
+- [x] 人物综述 严光（五蕴皆空）renwu-yanguang.html
+- [ ] 第七章 桓谭非谶（主文）……
