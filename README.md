@@ -188,4 +188,6 @@
 - [x] 人物综述 蔡伦（五蕴皆空）renwu-cailun.html
 - [x] 第十五章 张衡地动（主事）juan3-15-zhangheng.html
 - [x] 人物综述 张衡（五蕴皆空）renwu-zhangheng.html
-- [ ] 第十六章 王充疾虚妄（主文）……
+- [x] 第十六章 王充疾虚妄（主文）juan3-16-wangchong.html
+- [x] 人物综述 王充（五蕴皆空）renwu-wangchong.html
+- [ ] 第十七章 平子思玄（主文）……
