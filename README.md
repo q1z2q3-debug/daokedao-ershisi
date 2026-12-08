@@ -202,4 +202,6 @@
 - [x] 人物综述 郭泰（五蕴皆空）renwu-guotai.html
 - [x] 第二十三章 黄巾符水（主疑）juan3-23-huangjin.html
 - [x] 人物综述 张角（五蕴皆空，材料极薄如实缺项）renwu-zhangjue.html
-- [ ] 第二十四章 何进召兵（主制）……
+- [x] 第二十四章 何进召兵（主制）juan3-24-hejin.html
+- [x] 人物综述 何进（五蕴皆空）renwu-hejin.html
+- [ ] 第二十五章 董卓废立（主制）……
