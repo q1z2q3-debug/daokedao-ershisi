@@ -190,4 +190,8 @@
 - [x] 人物综述 张衡（五蕴皆空）renwu-zhangheng.html
 - [x] 第十六章 王充疾虚妄（主文）juan3-16-wangchong.html
 - [x] 人物综述 王充（五蕴皆空）renwu-wangchong.html
-- [ ] 第十七章 平子思玄（主文）……
+- [x] 第十七章 平子思玄（主文）juan3-17-sixuan.html（人物再读回链 renwu-zhangheng.html）
+- [x] 第十八章 党锢之祸（主制）juan3-18-danggu.html（论制，不专一人）
+- [x] 第十九章 范滂别母（主笔）juan3-19-fanpang.html
+- [x] 人物综述 范滂（五蕴皆空）renwu-fanpang.html
+- [ ] 第二十章 李膺龙门（主势）……
