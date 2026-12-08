@@ -194,4 +194,8 @@
 - [x] 第十八章 党锢之祸（主制）juan3-18-danggu.html（论制，不专一人）
 - [x] 第十九章 范滂别母（主笔）juan3-19-fanpang.html
 - [x] 人物综述 范滂（五蕴皆空）renwu-fanpang.html
-- [ ] 第二十章 李膺龙门（主势）……
+- [x] 第二十章 李膺龙门（主势）juan3-20-liying.html
+- [x] 人物综述 李膺（五蕴皆空）renwu-liying.html
+- [x] 第二十一章 陈蕃扫天下（主义）juan3-21-chenfan.html
+- [x] 人物综述 陈蕃（五蕴皆空）renwu-chenfan.html
+- [ ] 第二十二章 郭泰品题（主笔）……
