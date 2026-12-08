@@ -178,4 +178,6 @@
 - [x] 人物综述 楚王英（五蕴皆空）renwu-chuwangying.html
 - [x] 第十章 班超定远（主势）juan3-10-banchao.html
 - [x] 人物综述 班超（五蕴皆空）renwu-banchao.html
-- [ ] 第十一章 甘英临海（主疑）……
+- [x] 第十一章 甘英临海（主疑）juan3-11-ganying.html
+- [x] 人物综述 甘英（五蕴皆空，材料薄如实缺项）renwu-ganying.html
+- [ ] 第十二章 燕然勒石（主势）……
