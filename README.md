@@ -180,4 +180,6 @@
 - [x] 人物综述 班超（五蕴皆空）renwu-banchao.html
 - [x] 第十一章 甘英临海（主疑）juan3-11-ganying.html
 - [x] 人物综述 甘英（五蕴皆空，材料薄如实缺项）renwu-ganying.html
-- [ ] 第十二章 燕然勒石（主势）……
+- [x] 第十二章 燕然勒石（主势）juan3-12-yanran.html
+- [x] 人物综述 窦宪（五蕴皆空）renwu-douxian.html
+- [ ] 第十三章 郑众用权（主制）……
