@@ -173,4 +173,7 @@
 - [x] 人物综述 严光（五蕴皆空）renwu-yanguang.html
 - [x] 第七章 桓谭非谶（主文）juan3-07-huanta.html
 - [x] 人物综述 桓谭（五蕴皆空）renwu-huanta.html
-- [ ] 第八章 宣布图谶（主制）……
+- [x] 第八章 宣布图谶（主制）juan3-08-tuchen.html（人物再读回链 renwu-guangwu.html）
+- [x] 第九章 明帝感梦（主疑）juan3-09-ganmeng.html
+- [x] 人物综述 楚王英（五蕴皆空）renwu-chuwangying.html
+- [ ] 第十章 班超定远（主势）……
