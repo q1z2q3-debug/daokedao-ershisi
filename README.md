@@ -208,4 +208,5 @@
 - [x] 人物综述 董卓（五蕴皆空）renwu-dongzhuo.html
 - [x] 第二十六章 蔡邕之死（主笔）juan3-26-caiyong.html
 - [x] 人物综述 蔡邕（五蕴皆空）renwu-caiyong.html
-- [ ] 第二十七章 独行逸民（主体）……
+- [x] 第二十七章 独行逸民（主体，类读不专一人，不另出综述）juan3-27-duxing.html
+- [ ] 第二十八章 郡国志（主体）……
