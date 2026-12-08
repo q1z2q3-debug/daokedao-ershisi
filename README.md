@@ -182,4 +182,6 @@
 - [x] 人物综述 甘英（五蕴皆空，材料薄如实缺项）renwu-ganying.html
 - [x] 第十二章 燕然勒石（主势）juan3-12-yanran.html
 - [x] 人物综述 窦宪（五蕴皆空）renwu-douxian.html
-- [ ] 第十三章 郑众用权（主制）……
+- [x] 第十三章 郑众用权（主制）juan3-13-zhengzhong.html
+- [x] 人物综述 郑众（五蕴皆空）renwu-zhengzhong.html
+- [ ] 第十四章 蔡伦造纸（主事）……
