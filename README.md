@@ -162,4 +162,6 @@
 - [x] 纲目 gangmu3.html（三十章）
 - [x] 第一章 昆阳之战（主势）juan3-01-kunyang.html
 - [x] 人物综述 光武帝（五蕴皆空）renwu-guangwu.html
-- [ ] 第二章 度田之狱（主制）……
+- [x] 第二章 度田之狱（主制）juan3-02-dutian.html
+- [x] 人物综述 刘隆（五蕴皆空）renwu-liulong.html
+- [ ] 第三章 云台二十八将（主笔）……
