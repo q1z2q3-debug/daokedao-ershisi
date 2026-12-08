@@ -158,6 +158,12 @@
 - [x] 附编之三 纪年与编年矛盾举要（十条，fubian-jinian.html）
 - [x] 附编之四 未收材料存目（fubian-cunmu.html）
 
+## 第四卷《三国志》三十章（进行中）
+
+- [x] 第一章 官渡对（主势）juan4-01-guandu.html
+- [x] 人物综述 曹操（五蕴皆空；袁绍见「人物再读」节）renwu-caocao.html
+- [ ] 第二章 隆中对（主制）……
+
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
 - [x] 第一章 昆阳之战（主势）juan3-01-kunyang.html
