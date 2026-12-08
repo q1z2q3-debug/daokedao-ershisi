@@ -166,4 +166,6 @@
 - [x] 人物综述 刘隆（五蕴皆空）renwu-liulong.html
 - [x] 第三章 云台二十八将（主笔）juan3-03-yuntai.html
 - [x] 人物综述 冯异（五蕴皆空）renwu-fengyi.html
-- [ ] 第四章 马援薏苡（主疑）……
+- [x] 第四章 马援薏苡（主疑）juan3-04-yiyi.html
+- [x] 人物综述 马援（五蕴皆空）renwu-mayuan.html
+- [ ] 第五章 冯异大树（主笔）……
