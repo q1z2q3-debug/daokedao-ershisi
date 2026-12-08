@@ -198,4 +198,8 @@
 - [x] 人物综述 李膺（五蕴皆空）renwu-liying.html
 - [x] 第二十一章 陈蕃扫天下（主义）juan3-21-chenfan.html
 - [x] 人物综述 陈蕃（五蕴皆空）renwu-chenfan.html
-- [ ] 第二十二章 郭泰品题（主笔）……
+- [x] 第二十二章 郭泰品题（主笔）juan3-22-guotai.html
+- [x] 人物综述 郭泰（五蕴皆空）renwu-guotai.html
+- [x] 第二十三章 黄巾符水（主疑）juan3-23-huangjin.html
+- [x] 人物综述 张角（五蕴皆空，材料极薄如实缺项）renwu-zhangjue.html
+- [ ] 第二十四章 何进召兵（主制）……
