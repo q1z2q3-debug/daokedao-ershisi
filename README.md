@@ -345,7 +345,9 @@
 - [x] 人物综述 王敬则 renwu-wangjingze.html
 - [x] 第八章 一顶冠 褚渊（主体）juan7-08-yidingguan.html
 - [x] 人物综述 褚渊 renwu-chuyuan.html
-- [ ] 第九章 一梦 张敬儿（主疑）……
+- [x] 第九章 一梦 张敬儿（主疑）juan7-09-yimeng.html
+- [x] 人物综述 张敬儿 renwu-zhangjinger.html
+- [ ] 第十章 一文钱 永明之治（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
