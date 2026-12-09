@@ -373,7 +373,9 @@
 - [x] 人物综述 谢朓 renwu-xietiao.html
 - [x] 第十六章 一支笔 江淹（主笔）juan7-16-yizhibi.html
 - [x] 人物综述 江淹 renwu-jiangyan.html
-- [ ] 第十七章 一论 神灭论（主义）……
+- [x] 第十七章 一论 神灭论（主义）juan7-17-yilun.html
+- [x] 人物综述 范缜 renwu-fanzhen.html
+- [ ] 第十八章 一辩 夷夏论（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
