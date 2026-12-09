@@ -396,6 +396,8 @@
 - [x] 人物综述 萧衍 renwu-xiaoyan.html
 - [x] 第二十七章 一禅 和帝（主制）juan7-27-yichan.html
 - [x] 第二十八章 一山（主体）juan7-28-yishan.html
+- [x] 第二十九章 一志（主文）juan7-29-yizhi.html
+- [x] 人物综述 虞玩之（五蕴皆空）renwu-yuwanzhi.html
 - [x] 人物综述 顾欢（五蕴皆空）renwu-guhuan.html
 - [x] 人物综述 和帝 renwu-hendi.html
 - [ ] 第二十八章 一山 高逸传（主体）……
