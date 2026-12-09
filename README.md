@@ -283,7 +283,12 @@
 - [x] 人物综述 檀道济 renwu-tandaiji.html
 - [x] 第十一章 饮马长江 元嘉北伐（主势）juan6-11-beifa.html
 - [x] 第十二章 一纸自劾 到彦之（主疑）juan6-12-daoyanzhi.html
-- [ ] 第十三章 滑台 王玄谟（主笔）……
+- [x] 第十三章 一座城下的空言 王玄谟（主笔）juan6-13-huatai.html
+- [x] 第十四章 三十日 盱眙（主势）juan6-14-xuyi.html
+- [x] 第十五章 一封赐死之诏 义康之狱（主疑）juan6-15-yikang.html
+- [x] 第十六章 三十年 元嘉之治（主制）juan6-16-yuanjia.html
+- [x] 人物综述 宋文帝 renwu-songwendi.html
+- [ ] 第十七章 范晔之狱（主文）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
