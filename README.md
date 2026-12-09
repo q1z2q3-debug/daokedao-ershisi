@@ -285,6 +285,10 @@
 - [x] 人物综述 沈攸之（五蕴皆空）renwu-shenyouzhi.html
 - [x] 人物综述 沈约（五蕴皆空，第六卷收卷）renwu-shenyue.html
 - [x] 人物综述 徐湛之与江湛（合读，五蕴皆空）renwu-xuzhanzhijiangzhan.html
+
+## 第七卷《南齐书》（v0.9.52 起）
+- [x] 纲目 gangmu7.html（三十章）
+- [x] 人物综述 萧道成（五蕴皆空）renwu-xiaodaocheng.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
 - [x] 第八章 四人连署 徐羡之废立（主制）juan6-08-feili.html
