@@ -320,7 +320,12 @@
 - [x] 第二十九章 一部志 八志（主文）juan6-29-bazhi.html
 - [x] 第三十章 一支笔 沈约叙事（主文收卷）＋第六卷总收 juan6-30-shenyue.html
 - [x] 第六卷《宋书》三十章全成，已收卷
-- [ ] 第七卷《南齐书》纲目待立
+- [x] 第七卷《南齐书》纲目 gangmu7.html（三十章）
+- [x] 第一章 一领戎服 萧道成（主体）juan7-01-rongfu.html
+- [x] 人物综述 萧道成 renwu-xiaodaocheng.html
+- [x] 第二章 一道淮堰 垣崇祖（主势）juan7-02-huaiyan.html
+- [x] 人物综述 垣崇祖 renwu-yuanchongzu.html
+- [ ] 第三章 一夜宫变（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
