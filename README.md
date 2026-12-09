@@ -197,7 +197,9 @@
 - [x] 人物综述 邓艾（五蕴皆空）renwu-dengai.html
 - [x] 第二十一章 舆榇出降（主疑）juan4-21-yuchen.html
 - [x] 人物综述 刘禅（五蕴皆空）renwu-liushan.html
-- [ ] 第二十二章 邓艾之死（主笔）……
+- [x] 第二十二章 邓艾之死（主笔）juan4-22-dengai.html
+- [x] 人物综述 钟会（五蕴皆空）renwu-zhonghui.html
+- [ ] 第二十三章 沓中屯田（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
