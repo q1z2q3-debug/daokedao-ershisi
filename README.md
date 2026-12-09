@@ -191,7 +191,9 @@
 - [x] 第十七章 出师表（主义）juan4-17-chushibiao.html
 - [x] 第十八章 子午谷（主疑）juan4-18-ziwugu.html
 - [x] 人物综述 魏延（五蕴皆空）renwu-weiyan.html
-- [ ] 第十九章 高平陵（主制）……
+- [x] 第十九章 高平陵（主制）juan4-19-gaopingling.html
+- [x] 人物综述 曹爽、司马懿（五蕴皆空）renwu-caoshuang.html / renwu-simayi.html
+- [ ] 第二十章 阴平偷渡（主势）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
