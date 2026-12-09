@@ -299,6 +299,8 @@
 - [x] 人物综述 褚渊（五蕴皆空）renwu-chuyuan.html
 - [x] 第六章 寿阳（主势）juan7-06-shouyang.html
 - [x] 人物综述 垣崇祖（五蕴皆空）renwu-yuanchongzu.html
+- [x] 第七章 王敬则（主疑）juan7-07-wangjingze.html
+- [x] 人物综述 王敬则（五蕴皆空）renwu-wangjingze.html
 - [x] 人物综述 萧道成（五蕴皆空）renwu-xiaodaocheng.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
@@ -351,7 +353,11 @@
 - [x] 人物综述 张敬儿 renwu-zhangjinger.html
 - [x] 第十章 一文钱 齐武帝（主制）juan7-10-yiwengqian.html
 - [x] 人物综述 齐武帝萧赜 renwu-xiaoyun.html
-- [ ] 第十一章 一部目 王俭（主文）……
+- [x] 第十一章 一部目 王俭《七志》（主文）juan7-11-yibumu.html
+- [x] 综述回链 王俭 renwu-wangjian.html
+- [x] 第十二章 一斋 竟陵王西邸（主制）juan7-12-yizhai.html
+- [x] 人物综述 萧子良 renwu-xiaoziliang.html
+- [ ] 第十三章 八友 竟陵八友（主体）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
