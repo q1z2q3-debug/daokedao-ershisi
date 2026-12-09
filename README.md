@@ -265,7 +265,11 @@
 - [x] 第二章 覆舟山（主势）juan6-02-fuzhoushan.html
 - [x] 人物综述 刘裕 renwu-liuyu.html
 - [x] 第三章 一纸授官 卢循（主疑）juan6-03-shouguan.html
-- [ ] 第四章 却月阵（主势）……
+- [x] 第四章 却月阵（主势）juan6-04-queyue.html
+- [x] 第五章 一本黄籍 义熙土断（主制）juan6-05-tuduan.html
+- [x] 人物综述 刘穆之 renwu-liumuzhi.html
+- [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
+- [ ] 第七章 恭帝之死（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
