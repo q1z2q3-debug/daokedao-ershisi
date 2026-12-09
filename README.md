@@ -214,7 +214,9 @@
 - [x] 人物综述 陈寿（五蕴皆空）renwu-chenshou.html
 - [x] 第三十章 裴松之注（主文，收卷）juan4-30-peisongzhi.html
 - [x] 第四卷总收 三国之制 juan4-zongshou.html
-- [ ] 第五卷 晋书／宋书（待立纲）……
+- [x] 第五卷纲目 晋书三十章 gangmu5.html
+- [x] 第五卷第一章 死诸葛走生仲达（主疑）juan5-01-sizhuge.html
+- [ ] 第二章 淮南三叛（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
