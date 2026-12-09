@@ -387,6 +387,8 @@
 - [x] 第二十四章 一围 崔慧景（主势）juan7-24-yiwei.html
 - [x] 人物综述 崔慧景 renwu-cuihuijing.html
 - [x] 第二十五章 一市 东昏侯（主疑）juan7-25-yishi.html
+- [x] 第二十六章 一檄（主义）juan7-26-yixi.html
+- [x] 人物综述 萧衍（五蕴皆空）renwu-xiaoyan.html
 - [x] 人物综述 东昏侯 renwu-donghunhou.html
 - [ ] 第二十六章 一檄 萧衍起兵（主义）……
 
