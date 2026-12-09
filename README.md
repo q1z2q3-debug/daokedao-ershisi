@@ -176,7 +176,9 @@
 - [x] 人物综述 陈群（五蕴皆空）renwu-chenqun.html
 - [x] 第九章 审配面北（主笔）juan4-09-shenpei.html
 - [x] 人物综述 审配（五蕴皆空）renwu-shenpei.html
-- [ ] 第十章 逍遥津（主势）……
+- [x] 第十章 逍遥津（主势）juan4-10-xiaoyaojin.html
+- [x] 人物综述 张辽（五蕴皆空）renwu-zhangliao.html
+- [ ] 第十一章 水淹七军（主势）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
