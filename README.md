@@ -418,13 +418,13 @@
 ## 第八卷《梁书》（v0.9.78）
 
 - [x] 第八卷纲目 三十章 gangmu8.html
-- [x] 第一章 一城台城（主势）juan8-01-yicheng.html
+- [x] 第一章 一城台城（另拟章序·待裁·已撤入 _draft/alt8b）
 - [x] 人物综述 王珍国（五蕴皆空）renwu-wangzhenguo.html
-- [x] 第二章 一诏禅（主制）juan8-02-yizhaochanye.html
+- [x] 第二章 一诏禅（另拟章序·待裁·已撤入 _draft/alt8b）
 - [x] 人物综述 沈约（五蕴皆空）renwu-shenyue.html
-- [x] 第三章 一纸劝进（主文）juan8-03-yizhiquanjin.html
+- [x] 第三章 一纸劝进（另拟章序·待裁·已撤入 _draft/alt8b）
 - [x] 人物综述 范云（五蕴皆空）renwu-fanyun.html
-- [x] 第四章 一佛（主义）juan8-04-yifo.html
+- [x] 第四章 一佛（另拟章序·待裁·已撤入 _draft/alt8b）
 - [x] 人物综述 萧衍 后段补记（一人一页，不另开重人）renwu-xiaoyan.html
 - [x] 人物综述 萧子显（五蕴皆空）renwu-xiaozixian.html
 - [x] 第七卷《南齐书》三十章全部落成（v0.9.77）
@@ -440,7 +440,7 @@
 - [x] 第三章 云台二十八将（主笔）juan3-03-yuntai.html
 - [x] 人物综述 冯异（五蕴皆空）renwu-fengyi.html
 - [x] 第四章 马援薏苡（主疑）juan3-04-yiyi.html
-- [x] 第五章 一律（主制）juan8-05-yilv.html
+- [x] 第五章 一律（另拟章序·待裁·已撤入 _draft/alt8b）
 - [x] 人物综述 蔡法度（五蕴皆空）renwu-caifadu.html
 - [x] 人物综述 马援（五蕴皆空）renwu-mayuan.html
 - [x] 第五章 冯异大树（主笔）juan3-05-fengyi.html（人物再读回链 renwu-fengyi.html）
