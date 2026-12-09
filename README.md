@@ -168,7 +168,8 @@
 - [x] 人物综述 刘备（五蕴皆空）renwu-liubei.html
 - [x] 第四章 赤壁火（主势）juan4-04-chibi.html
 - [x] 人物综述 周瑜（五蕴皆空）renwu-zhouyu.html
-- [ ] 第五章 许下屯田（主制）……
+- [x] 第五章 许下屯田（主制；枣祗任峻见章末人物再读，不另出页）juan4-05-tuntian.html
+- [ ] 第六章 唯才是举（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
