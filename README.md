@@ -170,7 +170,9 @@
 - [x] 人物综述 周瑜（五蕴皆空）renwu-zhouyu.html
 - [x] 第五章 许下屯田（主制；枣祗任峻见章末人物再读，不另出页）juan4-05-tuntian.html
 - [x] 第六章 唯才是举（主制；郭嘉见章末人物再读）juan4-06-weicai.html
-- [ ] 第七章 荀彧空器（主疑）……
+- [x] 第七章 荀彧空器（主疑）juan4-07-xunyu.html
+- [x] 人物综述 荀彧（五蕴皆空）renwu-xunyu.html
+- [ ] 第八章 九品中正（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
