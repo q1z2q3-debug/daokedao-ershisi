@@ -280,6 +280,9 @@
 - [x] 人物综述 祖冲之（五蕴皆空）renwu-zuchongzhi.html
 - [x] 人物综述 沈庆之（五蕴皆空）renwu-shenqingzhi.html
 - [x] 人物综述 刘劭（五蕴皆空）renwu-liushao.html
+- [x] 人物综述 竟陵王诞（五蕴皆空）renwu-jinglingwangdan.html
+- [x] 人物综述 袁粲（五蕴皆空）renwu-yuancan.html
+- [x] 人物综述 沈攸之（五蕴皆空）renwu-shenyouzhi.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
 - [x] 第八章 四人连署 徐羡之废立（主制）juan6-08-feili.html
