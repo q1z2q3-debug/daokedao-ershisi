@@ -404,6 +404,12 @@
 - [x] 人物综述 明僧绍 renwu-mingsengshao.html
 - [x] 第二十九章 一志 州郡志百官志（主文）juan7-29-yizhi.html
 - [x] 第三十章 萧子显叙事（主文·终章）juan7-30-xiaozixian.html
+
+## 第八卷《梁书》（v0.9.78）
+
+- [x] 第八卷纲目 三十章 gangmu8.html
+- [x] 第一章 一城台城（主势）juan8-01-yicheng.html
+- [x] 人物综述 王珍国（五蕴皆空）renwu-wangzhenguo.html
 - [x] 人物综述 萧子显（五蕴皆空）renwu-xiaozixian.html
 - [x] 第七卷《南齐书》三十章全部落成（v0.9.77）
 - [x] 人物综述 萧子显 renwu-xiaozixian.html（第三十章回链同页）
