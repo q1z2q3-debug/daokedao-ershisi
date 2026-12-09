@@ -305,6 +305,8 @@
 - [x] 人物综述 萧赜（五蕴皆空）renwu-xiaoze.html
 - [x] 第九章 竟陵八友（主文）juan7-09-bayou.html
 - [x] 人物综述 萧子良（五蕴皆空）renwu-xiaoziliang.html
+- [x] 第十章 永明体（主文）juan7-10-yongmingti.html
+- [x] 人物综述 周颙（五蕴皆空）renwu-zhouyong.html
 - [x] 人物综述 萧道成（五蕴皆空）renwu-xiaodaocheng.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
