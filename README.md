@@ -251,7 +251,11 @@
 - [x] 第二十五章 石勒听书（主体）juan5-25-shile.html
 - [x] 人物综述 石勒 renwu-shile.html
 - [x] 第二十六章 参合陂（主势）juan5-26-canhebei.html
-- [ ] 第二十七章 苻坚之仁（主笔）……
+- [x] 第二十七章 投鞭断流 苻坚之仁（主笔）juan5-27-fujian.html
+- [x] 人物综述 苻坚 renwu-fujian.html
+- [x] 第二十八章 扪虱而谈 王猛治秦（主制）juan5-28-wangmeng.html
+- [x] 人物综述 王猛 renwu-wangmeng.html
+- [ ] 第二十九章 干宝搜神（主文）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
