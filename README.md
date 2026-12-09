@@ -295,6 +295,8 @@
 - [x] 人物综述 张敬儿（五蕴皆空）renwu-zhangjinger.html
 - [x] 第四章 俭素（主体）juan7-04-jiansu.html
 - [x] 人物综述 萧嶷（五蕴皆空）renwu-xiaoyi.html
+- [x] 第五章 褚渊（主笔）juan7-05-chuyuan.html
+- [x] 人物综述 褚渊（五蕴皆空）renwu-chuyuan.html
 - [x] 人物综述 萧道成（五蕴皆空）renwu-xiaodaocheng.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
