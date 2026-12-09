@@ -272,7 +272,11 @@
 - [x] 人物综述 檀道济（五蕴皆空）renwu-tandaoji.html
 - [x] 人物综述 范晔（五蕴皆空）renwu-fanye.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
-- [ ] 第七章 恭帝之死（主疑）……
+- [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
+- [x] 第八章 四人连署 徐羡之废立（主制）juan6-08-feili.html
+- [x] 第九章 一双木屐 谢灵运（主体）juan6-09-xielingyun.html
+- [x] 人物综述 谢灵运 renwu-xielingyun.html
+- [ ] 第十章 自毁长城 檀道济（主笔）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
