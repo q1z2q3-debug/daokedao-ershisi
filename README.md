@@ -203,7 +203,9 @@
 - [x] 人物综述 姜维（五蕴皆空）renwu-jiangwei.html
 - [x] 第二十四章 孙皓之暴（主体）juan4-24-sunhao.html
 - [x] 人物综述 孙皓（五蕴皆空）renwu-sunhao.html
-- [ ] 第二十五章 榻上对（主制）……
+- [x] 第二十五章 榻上对（主制）juan4-25-tashang.html
+- [x] 人物综述 鲁肃（五蕴皆空）renwu-lusu.html
+- [ ] 第二十六章 陆逊之死（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
