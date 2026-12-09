@@ -224,7 +224,9 @@
 - [x] 第六章 杜预集解（主文）juan5-06-duyu.html
 - [x] 第七章 金谷斗富（主制）juan5-07-jingu.html
 - [x] 第八章 贾后乱政（主体）juan5-08-jiahou.html
-- [ ] 第九章 八王典兵（主制）……
+- [x] 第九章 八王典兵（主制）juan5-09-bawang.html
+- [x] 第十章 赵王篡位（主疑）juan5-10-lun.html
+- [ ] 第十一章 华亭鹤唳（主笔）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
