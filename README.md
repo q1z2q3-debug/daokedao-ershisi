@@ -261,7 +261,10 @@
 - [x] 第六卷纲目 宋书（三十章）gangmu6.html
 - [x] 第一章 北府兵（主事）juan6-01-beifu.html
 - [x] 人物综述 刘牢之 renwu-laozhi.html
-- [ ] 第二章 覆舟山（主势）……
+- [x] 第二章 覆舟山（主势）juan6-02-fuzhoushan.html
+- [x] 人物综述 刘裕 renwu-liuyu.html
+- [x] 第三章 一纸授官 卢循（主疑）juan6-03-shouguan.html
+- [ ] 第四章 却月阵（主势）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
