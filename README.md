@@ -244,7 +244,11 @@
 - [x] 人物综述 葛洪 renwu-gehong.html
 - [x] 第二十二章 不为五斗米（主义）juan5-22-wudoumi.html
 - [x] 人物综述 陶潜 renwu-taoqian.html
-- [ ] 第二十三章 佛图澄（主疑）……
+- [x] 第二十三章 一钵青莲 佛图澄（主疑）juan5-23-fotucheng.html
+- [x] 人物综述 佛图澄 renwu-fotucheng.html
+- [x] 第二十四章 徙戎之议（主制）juan5-24-xiyong.html
+- [x] 人物综述 江统 renwu-jiangtong.html
+- [ ] 第二十五章 石勒听书（主体）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
