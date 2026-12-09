@@ -210,7 +210,9 @@
 - [x] 人物综述 华佗（五蕴皆空）renwu-huatuo.html
 - [x] 第二十八章 管宁木榻（主体）juan4-28-guanning.html
 - [x] 人物综述 管宁（五蕴皆空）renwu-guanning.html
-- [ ] 第二十九章 陈寿叙事（主文）……
+- [x] 第二十九章 陈寿叙事（主文）juan4-29-chenshou.html
+- [x] 人物综述 陈寿（五蕴皆空）renwu-chenshou.html
+- [ ] 第三十章 裴松之注（主文，收卷）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
