@@ -397,7 +397,9 @@
 - [x] 人物综述 齐明帝萧鸾 renwu-xiaoluan.html
 - [x] 第二十二章 一人 王晏（主疑）juan7-22-yiren.html
 - [x] 人物综述 王晏 renwu-wangyan.html
-- [ ] 第二十三章 一军 陈显达（主势）……
+- [x] 第二十三章 一军 陈显达（主势）juan7-23-yijun.html
+- [x] 人物综述 陈显达 renwu-chenxianda.html
+- [ ] 第二十四章 一围 崔慧景（主势）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
