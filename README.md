@@ -57,7 +57,10 @@
 - [x] 第十卷《魏书》三十章纲目 gangmu10.html
 - [x] 第一章 一原 拓跋珪（主体）juan10-01-yiyuan.html
 - [x] 人物综述 拓跋珪 renwu-tuobagui.html
-- [ ] 第二章 一参 参合陂（主势）……
+- [x] 第二章 一参 参合陂（主势）juan10-02-yican.html＋综述 慕容垂 renwu-murongchui.html
+- [x] 第三章 一散 离散部落（主制）juan10-03-yisan.html（回链拓跋珪）
+- [x] 第四章 一谶 太武灭佛（主疑）juan10-04-yichen.html＋综述 拓跋焘 renwu-tuobatao.html
+- [ ] 第五章 一狱 崔浩国史之狱（主疑）……
 
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
