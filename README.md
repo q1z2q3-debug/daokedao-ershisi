@@ -22,6 +22,8 @@
 - [x] 第三章 一堰 浮山堰（主势·康绚）juan8-03-yiyan.html
 - [x] 第四章 一城（主势·韦叡）juan8-04-yicheng.html
 - [x] 第五章 一册（主制·萧统）juan8-05-yice.html
+- [x] 第六章 一集（主文·刘孝绰）juan8-06-yiji.html
+- [x] 人物综述 刘孝绰（五蕴皆空）renwu-liuxiaochuo.html
 - [x] 人物综述 萧统（五蕴皆空）renwu-xiaotong.html
 - [x] 人物综述 韦叡（五蕴皆空）renwu-weirui.html
 - [x] 人物综述 康绚 renwu-kangxuan.html
