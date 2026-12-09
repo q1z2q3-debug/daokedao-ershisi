@@ -317,6 +317,8 @@
 - [x] 人物综述 萧昭业（五蕴皆空）renwu-xiaozhaoye.html
 - [x] 第十五章 海陵王（主体）juan7-15-hailingwang.html
 - [x] 人物综述 萧昭文（五蕴皆空）renwu-xiaozhaowen.html
+- [x] 第十六章 明帝之猜（主疑）juan7-16-mingdizhicai.html
+- [x] 人物综述 萧鸾（五蕴皆空）renwu-xiaoluan.html
 - [x] 人物综述 萧道成（五蕴皆空）renwu-xiaodaocheng.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
