@@ -172,7 +172,9 @@
 - [x] 第六章 唯才是举（主制；郭嘉见章末人物再读）juan4-06-weicai.html
 - [x] 第七章 荀彧空器（主疑）juan4-07-xunyu.html
 - [x] 人物综述 荀彧（五蕴皆空）renwu-xunyu.html
-- [ ] 第八章 九品中正（主制）……
+- [x] 第八章 九品中正（主制）juan4-08-jiupin.html
+- [x] 人物综述 陈群（五蕴皆空）renwu-chenqun.html
+- [ ] 第九章 审配面北（主笔）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
