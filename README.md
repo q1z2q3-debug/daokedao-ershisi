@@ -391,7 +391,9 @@
 - [x] 人物综述 王僧虔 renwu-wangsengqian.html
 - [x] 第二十章 一纸书 沈约（主文）juan7-20-yizhishu.html
 - [x] 综述回链 沈约 renwu-shenyue.html
-- [ ] 第二十一章 一夜 明帝夺位（主制）……
+- [x] 第二十一章 一夜 明帝夺位（主制）juan7-21-yiye.html
+- [x] 人物综述 齐明帝萧鸾 renwu-xiaoluan.html
+- [ ] 第二十二章 一人 王晏（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
