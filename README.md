@@ -16,7 +16,9 @@
 - [x] 人物综述 侯瑱 renwu-houzhen.html
 - [x] 第七章 一垒 留异周迪（主势）juan9-07-yilei.html
 - [x] 人物综述 周迪 renwu-zhoudi.html
-- [ ] 第八章 一寺（主事）……
+- [x] 第八章 一寺 陈之寺与僧（主事·智顗）juan9-08-yisi.html
+- [x] 人物综述 智顗 renwu-zhiyi.html
+- [ ] 第九章 一律 阴铿（主文）……
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
