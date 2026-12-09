@@ -218,7 +218,9 @@
 - [x] 第五卷第一章 死诸葛走生仲达（主疑）juan5-01-sizhuge.html
 - [x] 第二章 淮南三叛（主制）juan5-02-huainan.html
 - [x] 第三章 晋武受禅（主制）juan5-03-shouchan.html
-- [ ] 第四章 堕泪碑（主体）……
+- [x] 第四章 堕泪碑（主体）juan5-04-duolei.html
+- [x] 人物综述 羊祜（五蕴皆空）renwu-yanghu.html
+- [ ] 第五章 王濬楼船（主势）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
