@@ -21,14 +21,14 @@ def ch(no,num_cn,name,role,person,slug,ver,note,sec,nine,fu=''):
     '<div class="rule"></div>',
     '<p class="end">润泽说　道可道之读史　v%s　第八卷　第%s章　%s（%s）　·　读事依九向，读人依五蕴</p>'%(ver,num_cn,name,role)]
     open(D+'juan8-%s-%s.html'%(no,slug),'w',encoding='utf-8').write(t+'\n'+wrap(b))
-def ren(person,slug,ver,note,intro,sec,name,judge,talent,mats):
+def ren(person,slug,ver,note,intro,question,sec,mats):
     t=head_of(D+'renwu-peiziye.html','人物综述 %s'%person)
     b=['<div class="top">润泽说　道可道之读史　·　<a href="fanli.html">释读凡例</a>　·　<a href="gangmu8.html">第八卷纲目</a>　·　人物综述</div>',
     '<h1>%s　是怎样一个人</h1>'%person,
     '<div class="sub">人物综述　·　五蕴皆空读法　·　依《心经》五蕴义理　·　v%s</div>'%ver,
     '<div class="rule"></div>',
     '<p class="note">%s</p>'%note,
-    '<h2>引　%s</h2>'%intro,'<p>五蕴问：<b>%s</b></p>'%judge[0]]
+    '<h2>引　%s</h2>'%intro,'<p>五蕴问：<b>%s</b></p>'%question]
     b+=[x if isinstance(x,str) else '\n'.join(x) for x in sec]
     b+=['<div class="band">材料补记</div>','<p class="note">按体例「人物综述·材料域」：逐条标层〔史〕〔文〕〔考〕。</p>']+[x if isinstance(x,str) else '\n'.join(x) for x in mats]
     b+=['<div class="rule"></div>',
