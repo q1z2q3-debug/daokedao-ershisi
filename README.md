@@ -329,7 +329,11 @@
 - [x] 人物综述 萧道成 renwu-xiaodaocheng.html
 - [x] 第二章 一道淮堰 垣崇祖（主势）juan7-02-huaiyan.html
 - [x] 人物综述 垣崇祖 renwu-yuanchongzu.html
-- [ ] 第三章 一夜宫变（主疑）……
+- [x] 第三章 一夜宫变 桂阳王休范（主疑）juan7-03-gongbian.html
+- [x] 人物综述 桂阳王休范 renwu-xiufan.html
+- [x] 第四章 一支义师 邓琬（主势）juan7-04-yishi.html
+- [x] 人物综述 邓琬 renwu-dengwan.html
+- [ ] 第五章 一枚禅诏（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
