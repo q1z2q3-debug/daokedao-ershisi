@@ -30,7 +30,32 @@
 - [x] 人物综述 陈顼 renwu-chenxu.html
 - [x] 第十四章 一禽 吕梁之败（主疑·萧摩诃）juan9-14-yiqin.html
 - [x] 人物综述 萧摩诃 renwu-xiaomohe.html
-- [ ] 第十五章 一将 吴明彻（主体）……
+- [x] 第十五章 一将 吴明彻（主体）juan9-15-yijiang.html
+- [x] 人物综述 吴明彻 renwu-wumingche.html
+- [x] 第十六章 一田 度田劝农（主事）juan9-16-yitian.html
+- [x] 第十七章 一人 毛喜（主疑）juan9-17-yiren.html
+- [x] 人物综述 毛喜 renwu-maoxi.html
+- [x] 第十八章 一夜 后主即位（主制）juan9-18-yiye.html
+- [x] 人物综述 陈叔宝 renwu-chenshubao.html
+- [x] 第十九章 一阁 三阁（主制）juan9-19-yige.html
+- [x] 第二十章 一曲 后庭花（主文）juan9-20-yiqu.html
+- [x] 第二十一章 一江 隋军临江（主势）juan9-21-yijiang.html
+- [x] 人物综述 贺若弼 renwu-heruobi.html
+- [x] 第二十二章 一渡 采石（主势）juan9-22-yidu.html
+- [x] 第二十三章 一宫 宫城陷（主疑）juan9-23-yigong.html
+- [x] 第二十四章 一井 胭脂井（主疑）juan9-24-yijing.html
+- [x] 第二十五章 一笺 亡国之后（主笔）juan9-25-yijian.html
+- [x] 第二十六章 一臣 江总（主体）juan9-26-yichen.html
+- [x] 人物综述 江总 renwu-jiangzong.html
+- [x] 第二十七章 一疏 傅縡（主义）juan9-27-yishu.html
+- [x] 人物综述 傅縡 renwu-fuzai.html
+- [x] 第二十八章 一阙 无志之阙（主文）juan9-28-yique.html
+- [x] 第二十九章 一传 文学传诸夷传（主文）juan9-29-yizhuan.html
+- [x] 第三十章 姚思廉叙事（主文收卷）juan9-30-yaosilian.html
+- [x] 人物综述 姚思廉 renwu-yaosilian.html
+- [x] 第九卷 总收 juan9-zongshou.html
+- [ ] 下一卷：《魏书》立目
+
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
