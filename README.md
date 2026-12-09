@@ -313,7 +313,14 @@
 - [x] 第二十二章 一座新宫 孝武之侈（主制）juan6-22-xiaowu.html
 - [x] 第二十三章 一道城 竟陵王诞（主疑）juan6-23-jinglingwang.html
 - [x] 第二十四章 一纸别诏 恩倖（主制）juan6-24-enxing.html
-- [ ] 第二十五章 明帝之猜（主疑）……
+- [x] 第二十五章 一间空殿 明帝之猜（主疑）juan6-25-mingdi.html
+- [x] 第二十六章 一座石头城 袁粲死节（主义）juan6-26-yuancan.html
+- [x] 第二十七章 一条回师之路 沈攸之（主势）juan6-27-shenyouzhi.html
+- [x] 第二十八章 一壶酒 隐逸传·陶潜（主体）juan6-28-yinyi.html
+- [x] 第二十九章 一部志 八志（主文）juan6-29-bazhi.html
+- [x] 第三十章 一支笔 沈约叙事（主文收卷）＋第六卷总收 juan6-30-shenyue.html
+- [x] 第六卷《宋书》三十章全成，已收卷
+- [ ] 第七卷《南齐书》纲目待立
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
