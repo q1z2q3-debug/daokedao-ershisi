@@ -255,7 +255,10 @@
 - [x] 人物综述 苻坚 renwu-fujian.html
 - [x] 第二十八章 扪虱而谈 王猛治秦（主制）juan5-28-wangmeng.html
 - [x] 人物综述 王猛 renwu-wangmeng.html
-- [ ] 第二十九章 干宝搜神（主文）……
+- [x] 第二十九章 鬼之董狐 干宝搜神（主文）juan5-29-ganshou.html
+- [x] 第三十章 御撰之史 唐修晋书（主文收卷）juan5-30-jinshu.html
+- [x] 第五卷总收（卷末总收，见第30章「收卷」节）
+- [ ] 第六卷 宋书 立纲……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
