@@ -291,7 +291,12 @@
 - [x] 第十五章 一封赐死之诏 义康之狱（主疑）juan6-15-yikang.html
 - [x] 第十六章 三十年 元嘉之治（主制）juan6-16-yuanjia.html
 - [x] 人物综述 宋文帝 renwu-songwendi.html
-- [ ] 第十七章 范晔之狱（主文）……
+- [x] 第十七章 一纸狱词 范晔（主文）juan6-17-fanye.html
+- [x] 第十八章 一个数 祖冲之（主文）juan6-18-zuchongzhi.html
+- [x] 人物综述 祖冲之 renwu-zuchongzhi.html
+- [x] 第十九章 一双白柄麈尾 沈庆之（主体）juan6-19-shenqingzhi.html
+- [x] 第二十章 一场不义的举 臧质（主笔）juan6-20-zangzhi.html
+- [ ] 第二十一章 刘劭弑立（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
