@@ -10,7 +10,9 @@
 - [x] 人物综述 王僧孺 renwu-wangsengru.html
 - [x] 第三章 一堰（主势·康绚）juan8-03-yiyan.html
 - [x] 人物综述 康绚（五蕴皆空）renwu-kangxuan.html
-- [ ] 第三章 一堰 浮山堰（主势）……
+- [x] 第三章 一堰 浮山堰（主势·康绚）juan8-03-yiyan.html
+- [x] 人物综述 康绚 renwu-kangxuan.html
+- [ ] 第四章 一城 钟离之捷（主势）……
 
 以九个方向释读二十四史的读本。**见·断·证——九向成环。**
 
