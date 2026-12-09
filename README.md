@@ -12,7 +12,9 @@
 - [x] 人物综述 陈蒨 renwu-chenqian.html
 - [x] 第五章 一叛 王琳奉萧庄（主疑）juan9-05-yipan.html
 - [x] 人物综述 王琳 renwu-wanglin.html
-- [ ] 第六章 一水 沌口（主势）……
+- [x] 第六章 一水 沌口之战（主势·侯瑱）juan9-06-yishui.html
+- [x] 人物综述 侯瑱 renwu-houzhen.html
+- [ ] 第七章 一垒 留异周迪（主势）……
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
