@@ -206,7 +206,9 @@
 - [x] 第二十五章 榻上对（主制）juan4-25-tashang.html
 - [x] 人物综述 鲁肃（五蕴皆空）renwu-lusu.html
 - [x] 第二十六章 陆逊之死（主疑）juan4-26-luxun.html
-- [ ] 第二十七章 华佗麻沸（主事）……
+- [x] 第二十七章 华佗麻沸（主事）juan4-27-huatuo.html
+- [x] 人物综述 华佗（五蕴皆空）renwu-huatuo.html
+- [ ] 第二十八章 管宁木榻（主体）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
