@@ -20,7 +20,9 @@
 - [x] 人物综述 智顗 renwu-zhiyi.html
 - [x] 第九章 一律 阴铿（主文）juan9-09-yilv.html
 - [x] 人物综述 阴铿 renwu-yinkeng.html
-- [ ] 第十章 一序 徐陵《玉台新咏序》（主文）……
+- [x] 第十章 一序 徐陵《玉台新咏序》（主文）juan9-10-yixu.html
+- [x] 人物综述 徐陵 renwu-xuling.html
+- [ ] 第十一章 一体 徐庾体（主文）……
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
