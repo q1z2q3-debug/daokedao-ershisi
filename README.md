@@ -24,7 +24,9 @@
 - [x] 人物综述 徐陵 renwu-xuling.html
 - [x] 第十一章 一体 徐庾体（主文）juan9-11-yiti.html
 - [x] 人物综述 庾信 renwu-yuxin.html（徐陵页回链，不重出）
-- [ ] 第十二章 一笔 姚察（主笔）……
+- [x] 第十二章 一笔 姚察（主笔）juan9-12-yibi.html
+- [x] 人物综述 姚察 renwu-yaocha.html
+- [ ] 第十三章 一师 太建北伐（主势）……
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
