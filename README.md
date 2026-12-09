@@ -184,7 +184,8 @@
 - [x] 人物综述 吕蒙（五蕴皆空）renwu-lvmeng.html
 - [x] 第十三章 夷陵连营（主势）juan4-13-yiling.html
 - [x] 人物综述 陆逊（五蕴皆空）renwu-luxun.html
-- [ ] 第十四章 诸葛治蜀（主制）……
+- [x] 第十四章 诸葛治蜀（主制）juan4-14-zhishu.html
+- [ ] 第十五章 木牛流马（主事）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
