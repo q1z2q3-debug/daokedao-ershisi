@@ -28,7 +28,9 @@
 - [x] 人物综述 姚察 renwu-yaocha.html
 - [x] 第十三章 一师 太建北伐（主势·陈顼）juan9-13-yishi.html
 - [x] 人物综述 陈顼 renwu-chenxu.html
-- [ ] 第十四章 一禽 吕梁之败（主疑）……
+- [x] 第十四章 一禽 吕梁之败（主疑·萧摩诃）juan9-14-yiqin.html
+- [x] 人物综述 萧摩诃 renwu-xiaomohe.html
+- [ ] 第十五章 一将 吴明彻（主体）……
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
