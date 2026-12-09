@@ -379,7 +379,9 @@
 - [x] 人物综述 江淹 renwu-jiangyan.html
 - [x] 第十七章 一论 神灭论（主义）juan7-17-yilun.html
 - [x] 人物综述 范缜 renwu-fanzhen.html
-- [ ] 第十八章 一辩 夷夏论（主疑）……
+- [x] 第十八章 一辩 夷夏论（主疑）juan7-18-yibian.html
+- [x] 人物综述 顾欢 renwu-guhuan.html
+- [ ] 第十九章 一笔 王僧虔（主体）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
