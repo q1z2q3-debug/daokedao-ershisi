@@ -5,7 +5,9 @@
 - [x] 纲目 gangmu9.html
 - [x] 第一章 一楫 陈霸先起岭南（主体）juan9-01-yiji.html
 - [x] 人物综述 陈霸先 renwu-chenbaxian.html
-- [ ] 第二章 一郊 建康城下破侯景（主势）……
+- [x] 第二章 一郊 建康城下破侯景（主势·王僧辩）juan9-02-yijiao.html
+- [x] 人物综述 王僧辩 renwu-wangsengbian.html（第八卷第二十七章《一臣》日后回链此页）
+- [ ] 第三章 一坛 梁陈禅代（主制）……
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
