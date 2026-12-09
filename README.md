@@ -400,7 +400,9 @@
 - [x] 人物综述 虞玩之（五蕴皆空）renwu-yuwanzhi.html
 - [x] 人物综述 顾欢（五蕴皆空）renwu-guhuan.html
 - [x] 人物综述 和帝 renwu-hendi.html
-- [ ] 第二十八章 一山 高逸传（主体）……
+- [x] 第二十八章 一山 高逸传（主体）juan7-28-yishan.html
+- [x] 人物综述 明僧绍 renwu-mingsengshao.html
+- [ ] 第二十九章 一志 州郡志百官志（主文）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
