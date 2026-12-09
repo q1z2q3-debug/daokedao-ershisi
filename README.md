@@ -201,7 +201,9 @@
 - [x] 人物综述 钟会（五蕴皆空）renwu-zhonghui.html
 - [x] 第二十三章 沓中屯田（主疑）juan4-23-tazhong.html
 - [x] 人物综述 姜维（五蕴皆空）renwu-jiangwei.html
-- [ ] 第二十四章 孙皓之暴（主体）……
+- [x] 第二十四章 孙皓之暴（主体）juan4-24-sunhao.html
+- [x] 人物综述 孙皓（五蕴皆空）renwu-sunhao.html
+- [ ] 第二十五章 榻上对（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
