@@ -182,7 +182,9 @@
 - [x] 人物综述 关羽（五蕴皆空）renwu-guanyu.html
 - [x] 第十二章 白衣渡江（主疑）juan4-12-baiyi.html
 - [x] 人物综述 吕蒙（五蕴皆空）renwu-lvmeng.html
-- [ ] 第十三章 夷陵连营（主势）……
+- [x] 第十三章 夷陵连营（主势）juan4-13-yiling.html
+- [x] 人物综述 陆逊（五蕴皆空）renwu-luxun.html
+- [ ] 第十四章 诸葛治蜀（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
