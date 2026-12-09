@@ -212,7 +212,9 @@
 - [x] 人物综述 管宁（五蕴皆空）renwu-guanning.html
 - [x] 第二十九章 陈寿叙事（主文）juan4-29-chenshou.html
 - [x] 人物综述 陈寿（五蕴皆空）renwu-chenshou.html
-- [ ] 第三十章 裴松之注（主文，收卷）……
+- [x] 第三十章 裴松之注（主文，收卷）juan4-30-peisongzhi.html
+- [x] 第四卷总收 三国之制 juan4-zongshou.html
+- [ ] 第五卷 晋书／宋书（待立纲）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
