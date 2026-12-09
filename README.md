@@ -248,7 +248,10 @@
 - [x] 人物综述 佛图澄 renwu-fotucheng.html
 - [x] 第二十四章 徙戎之议（主制）juan5-24-xiyong.html
 - [x] 人物综述 江统 renwu-jiangtong.html
-- [ ] 第二十五章 石勒听书（主体）……
+- [x] 第二十五章 石勒听书（主体）juan5-25-shile.html
+- [x] 人物综述 石勒 renwu-shile.html
+- [x] 第二十六章 参合陂（主势）juan5-26-canhebei.html
+- [ ] 第二十七章 苻坚之仁（主笔）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
