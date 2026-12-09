@@ -54,7 +54,10 @@
 - [x] 第三十章 姚思廉叙事（主文收卷）juan9-30-yaosilian.html
 - [x] 人物综述 姚思廉 renwu-yaosilian.html
 - [x] 第九卷 总收 juan9-zongshou.html
-- [ ] 下一卷：《魏书》立目
+- [x] 第十卷《魏书》三十章纲目 gangmu10.html
+- [x] 第一章 一原 拓跋珪（主体）juan10-01-yiyuan.html
+- [x] 人物综述 拓跋珪 renwu-tuobagui.html
+- [ ] 第二章 一参 参合陂（主势）……
 
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
