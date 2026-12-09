@@ -22,7 +22,9 @@
 - [x] 人物综述 阴铿 renwu-yinkeng.html
 - [x] 第十章 一序 徐陵《玉台新咏序》（主文）juan9-10-yixu.html
 - [x] 人物综述 徐陵 renwu-xuling.html
-- [ ] 第十一章 一体 徐庾体（主文）……
+- [x] 第十一章 一体 徐庾体（主文）juan9-11-yiti.html
+- [x] 人物综述 庾信 renwu-yuxin.html（徐陵页回链，不重出）
+- [ ] 第十二章 一笔 姚察（主笔）……
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
