@@ -339,7 +339,9 @@
 - [x] 人物综述 王俭 renwu-wangjian.html
 - [x] 第六章 一本白籍 虞玩之（主事）juan7-06-baiji.html
 - [x] 人物综述 虞玩之 renwu-yuwanzi.html
-- [ ] 第七章 一刀 王敬则（主笔）……
+- [x] 第七章 一刀 王敬则（主笔）juan7-07-yidao.html
+- [x] 人物综述 王敬则 renwu-wangjingze.html
+- [ ] 第八章 一顶冠 褚渊（主体）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
