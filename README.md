@@ -297,6 +297,8 @@
 - [x] 人物综述 萧嶷（五蕴皆空）renwu-xiaoyi.html
 - [x] 第五章 褚渊（主笔）juan7-05-chuyuan.html
 - [x] 人物综述 褚渊（五蕴皆空）renwu-chuyuan.html
+- [x] 第六章 寿阳（主势）juan7-06-shouyang.html
+- [x] 人物综述 垣崇祖（五蕴皆空）renwu-yuanchongzu.html
 - [x] 人物综述 萧道成（五蕴皆空）renwu-xiaodaocheng.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
