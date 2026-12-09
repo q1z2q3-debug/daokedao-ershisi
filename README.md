@@ -226,7 +226,9 @@
 - [x] 第八章 贾后乱政（主体）juan5-08-jiahou.html
 - [x] 第九章 八王典兵（主制）juan5-09-bawang.html
 - [x] 第十章 赵王篡位（主疑）juan5-10-lun.html
-- [ ] 第十一章 华亭鹤唳（主笔）……
+- [x] 第十一章 华亭鹤唳（主笔）juan5-11-luji.html
+- [x] 第十二章 张华博学（主笔）juan5-12-zhanghua.html
+- [ ] 第十三章 胡笳退敌（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
