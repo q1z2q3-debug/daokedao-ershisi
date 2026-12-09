@@ -302,7 +302,11 @@
 - [x] 人物综述 祖冲之 renwu-zuchongzhi.html
 - [x] 第十九章 一双白柄麈尾 沈庆之（主体）juan6-19-shenqingzhi.html
 - [x] 第二十章 一场不义的举 臧质（主笔）juan6-20-zangzhi.html
-- [ ] 第二十一章 刘劭弑立（主疑）……
+- [x] 第二十一章 一夜 刘劭弑立（主疑）juan6-21-liushao.html
+- [x] 第二十二章 一座新宫 孝武之侈（主制）juan6-22-xiaowu.html
+- [x] 第二十三章 一道城 竟陵王诞（主疑）juan6-23-jinglingwang.html
+- [x] 第二十四章 一纸别诏 恩倖（主制）juan6-24-enxing.html
+- [ ] 第二十五章 明帝之猜（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
