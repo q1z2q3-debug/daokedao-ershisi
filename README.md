@@ -419,6 +419,8 @@
 - [x] 人物综述 王珍国（五蕴皆空）renwu-wangzhenguo.html
 - [x] 第二章 一诏禅（主制）juan8-02-yizhaochanye.html
 - [x] 人物综述 沈约（五蕴皆空）renwu-shenyue.html
+- [x] 第三章 一纸劝进（主文）juan8-03-yizhiquanjin.html
+- [x] 人物综述 范云（五蕴皆空）renwu-fanyun.html
 - [x] 人物综述 萧子显（五蕴皆空）renwu-xiaozixian.html
 - [x] 第七卷《南齐书》三十章全部落成（v0.9.77）
 - [x] 人物综述 萧子显 renwu-xiaozixian.html（第三十章回链同页）
