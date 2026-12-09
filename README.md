@@ -208,7 +208,9 @@
 - [x] 第二十六章 陆逊之死（主疑）juan4-26-luxun.html
 - [x] 第二十七章 华佗麻沸（主事）juan4-27-huatuo.html
 - [x] 人物综述 华佗（五蕴皆空）renwu-huatuo.html
-- [ ] 第二十八章 管宁木榻（主体）……
+- [x] 第二十八章 管宁木榻（主体）juan4-28-guanning.html
+- [x] 人物综述 管宁（五蕴皆空）renwu-guanning.html
+- [ ] 第二十九章 陈寿叙事（主文）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
