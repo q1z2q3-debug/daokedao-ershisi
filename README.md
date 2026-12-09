@@ -234,7 +234,10 @@
 - [x] 人物综述 王导（五蕴皆空）renwu-wangdao.html
 - [x] 第十六章 陶侃运甓（主事）juan5-16-taokan.html
 - [x] 人物综述 陶侃（五蕴皆空）renwu-taokan.html
-- [ ] 第十七章 苏峻之乱（主疑）……
+- [x] 第十七章 苏峻之乱（主疑）juan5-17-sujun.html
+- [x] 第十八章 淝水之战（主势）juan5-18-feishui.html
+- [x] 人物综述 谢安（五蕴皆空）renwu-xiean.html
+- [ ] 第十九章 东山再起（主体）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
