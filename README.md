@@ -394,7 +394,9 @@
 - [x] 人物综述 东昏侯 renwu-donghunhou.html
 - [x] 第二十六章 一檄 萧衍起兵（主义）juan7-26-yixi.html
 - [x] 人物综述 萧衍 renwu-xiaoyan.html
-- [ ] 第二十七章 一禅 和帝（主制）……
+- [x] 第二十七章 一禅 和帝（主制）juan7-27-yichan.html
+- [x] 人物综述 和帝 renwu-hendi.html
+- [ ] 第二十八章 一山 高逸传（主体）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
