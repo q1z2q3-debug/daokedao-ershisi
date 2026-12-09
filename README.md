@@ -186,7 +186,9 @@
 - [x] 人物综述 陆逊（五蕴皆空）renwu-luxun.html
 - [x] 第十四章 诸葛治蜀（主制）juan4-14-zhishu.html
 - [x] 第十五章 木牛流马（主事）juan4-15-muniu.html
-- [ ] 第十六章 街亭（主笔）……
+- [x] 第十六章 街亭（主笔）juan4-16-jiating.html
+- [x] 人物综述 马谡（五蕴皆空）renwu-masu.html
+- [ ] 第十七章 出师表（主义）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
