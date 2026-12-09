@@ -38,7 +38,7 @@ def ren(person,slug,ver,note,intro,question,sec,mats):
 def book(no,name,num_cn,slug,chslug,person,pslug,ver,msg):
     g=open(D+'gangmu8.html',encoding='utf-8').read()
     g=re.sub(r'(<span class="no">%s</span>.*?)<span class="(?:no|done)">.*?</span>'%no,lambda m:m.group(1)+'<span class="done">已成</span>',g,count=1,flags=re.S)
-    g=re.sub(r'已成[^　]*章　·　v0\.9\.\d\d','已成%s章　·　v%s'%(num_cn,ver),g)
+    g=re.sub(r'已成[^　]*章　·　v[0-9.]+','已成%s章　·　v%s'%(num_cn,ver),g)
     open(D+'gangmu8.html','w',encoding='utf-8').write(g)
     l=open('README.md',encoding='utf-8').read().split('\n')
     idx=max(i for i,x in enumerate(l) if 'juan8-%s-'%('%02d'%(int(no)-1)) in x)
