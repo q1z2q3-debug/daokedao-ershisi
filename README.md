@@ -268,6 +268,9 @@
 - [x] 第四章 却月阵（主势）juan6-04-queyue.html
 - [x] 第五章 一本黄籍 义熙土断（主制）juan6-05-tuduan.html
 - [x] 人物综述 刘穆之 renwu-liumuzhi.html
+- [x] 人物综述 谢灵运（五蕴皆空）renwu-xielingyun.html
+- [x] 人物综述 檀道济（五蕴皆空）renwu-tandaoji.html
+- [x] 人物综述 范晔（五蕴皆空）renwu-fanye.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [ ] 第七章 恭帝之死（主疑）……
 
