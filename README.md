@@ -14,7 +14,9 @@
 - [x] 人物综述 王琳 renwu-wanglin.html
 - [x] 第六章 一水 沌口之战（主势·侯瑱）juan9-06-yishui.html
 - [x] 人物综述 侯瑱 renwu-houzhen.html
-- [ ] 第七章 一垒 留异周迪（主势）……
+- [x] 第七章 一垒 留异周迪（主势）juan9-07-yilei.html
+- [x] 人物综述 周迪 renwu-zhoudi.html
+- [ ] 第八章 一寺（主事）……
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
