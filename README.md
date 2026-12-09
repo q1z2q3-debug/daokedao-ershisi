@@ -341,7 +341,9 @@
 - [x] 人物综述 虞玩之 renwu-yuwanzi.html
 - [x] 第七章 一刀 王敬则（主笔）juan7-07-yidao.html
 - [x] 人物综述 王敬则 renwu-wangjingze.html
-- [ ] 第八章 一顶冠 褚渊（主体）……
+- [x] 第八章 一顶冠 褚渊（主体）juan7-08-yidingguan.html
+- [x] 人物综述 褚渊 renwu-chuyuan.html
+- [ ] 第九章 一梦 张敬儿（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
