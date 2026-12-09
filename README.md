@@ -222,7 +222,9 @@
 - [x] 人物综述 羊祜（五蕴皆空）renwu-yanghu.html
 - [x] 第五章 王濬楼船（主势）juan5-05-wangjun.html
 - [x] 第六章 杜预集解（主文）juan5-06-duyu.html
-- [ ] 第七章 金谷斗富（主制）……
+- [x] 第七章 金谷斗富（主制）juan5-07-jingu.html
+- [x] 第八章 贾后乱政（主体）juan5-08-jiahou.html
+- [ ] 第九章 八王典兵（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
