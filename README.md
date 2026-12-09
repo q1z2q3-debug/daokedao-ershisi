@@ -321,6 +321,8 @@
 - [x] 人物综述 萧鸾（五蕴皆空）renwu-xiaoluan.html
 - [x] 第十七章 王融之死（主疑）juan7-17-wangrong.html
 - [x] 人物综述 王融（五蕴皆空）renwu-wangrong.html
+- [x] 第十八章 谢朓之死（主疑）juan7-18-xietiao.html
+- [x] 人物综述 谢朓（五蕴皆空）renwu-xietiao.html
 - [x] 人物综述 萧道成（五蕴皆空）renwu-xiaodaocheng.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
