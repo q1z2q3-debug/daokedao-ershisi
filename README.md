@@ -166,7 +166,9 @@
 - [x] 人物综述 诸葛亮（五蕴皆空；第14、17章回链）renwu-zhugeliang.html
 - [x] 第三章 白帝托孤（主疑）juan4-03-tuogu.html
 - [x] 人物综述 刘备（五蕴皆空）renwu-liubei.html
-- [ ] 第四章 赤壁火（主势）……
+- [x] 第四章 赤壁火（主势）juan4-04-chibi.html
+- [x] 人物综述 周瑜（五蕴皆空）renwu-zhouyu.html
+- [ ] 第五章 许下屯田（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
