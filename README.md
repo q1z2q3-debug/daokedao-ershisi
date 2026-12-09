@@ -237,7 +237,10 @@
 - [x] 第十七章 苏峻之乱（主疑）juan5-17-sujun.html
 - [x] 第十八章 淝水之战（主势）juan5-18-feishui.html
 - [x] 人物综述 谢安（五蕴皆空）renwu-xiean.html
-- [ ] 第十九章 东山再起（主体）……
+- [x] 第十九章 东山再起（主体）juan5-19-dongshan.html
+- [x] 第二十章 兰亭序（主文）juan5-20-lanting.html
+- [x] 人物综述 王羲之（五蕴皆空）renwu-wangxizhi.html
+- [ ] 第二十一章 抱朴子（主事）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
