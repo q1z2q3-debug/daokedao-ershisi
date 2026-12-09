@@ -417,6 +417,8 @@
 - [x] 第八卷纲目 三十章 gangmu8.html
 - [x] 第一章 一城台城（主势）juan8-01-yicheng.html
 - [x] 人物综述 王珍国（五蕴皆空）renwu-wangzhenguo.html
+- [x] 第二章 一诏禅（主制）juan8-02-yizhaochanye.html
+- [x] 人物综述 沈约（五蕴皆空）renwu-shenyue.html
 - [x] 人物综述 萧子显（五蕴皆空）renwu-xiaozixian.html
 - [x] 第七卷《南齐书》三十章全部落成（v0.9.77）
 - [x] 人物综述 萧子显 renwu-xiaozixian.html（第三十章回链同页）
