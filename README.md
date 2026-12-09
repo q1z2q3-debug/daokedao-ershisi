@@ -193,7 +193,9 @@
 - [x] 人物综述 魏延（五蕴皆空）renwu-weiyan.html
 - [x] 第十九章 高平陵（主制）juan4-19-gaopingling.html
 - [x] 人物综述 曹爽、司马懿（五蕴皆空）renwu-caoshuang.html / renwu-simayi.html
-- [ ] 第二十章 阴平偷渡（主势）……
+- [x] 第二十章 阴平偷渡（主势）juan4-20-yinping.html
+- [x] 人物综述 邓艾（五蕴皆空）renwu-dengai.html
+- [ ] 第二十一章 舆榇出降（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
