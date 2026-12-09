@@ -216,7 +216,8 @@
 - [x] 第四卷总收 三国之制 juan4-zongshou.html
 - [x] 第五卷纲目 晋书三十章 gangmu5.html
 - [x] 第五卷第一章 死诸葛走生仲达（主疑）juan5-01-sizhuge.html
-- [ ] 第二章 淮南三叛（主制）……
+- [x] 第二章 淮南三叛（主制）juan5-02-huainan.html
+- [ ] 第三章 晋武受禅（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
