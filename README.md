@@ -11,6 +11,8 @@
 - [x] 第三章 一堰（主势·康绚）juan8-03-yiyan.html
 - [x] 人物综述 康绚（五蕴皆空）renwu-kangxuan.html
 - [x] 第三章 一堰 浮山堰（主势·康绚）juan8-03-yiyan.html
+- [x] 第四章 一城（主势·韦叡）juan8-04-yicheng.html
+- [x] 人物综述 韦叡（五蕴皆空）renwu-weirui.html
 - [x] 人物综述 康绚 renwu-kangxuan.html
 - [ ] 第四章 一城 钟离之捷（主势）……
 
