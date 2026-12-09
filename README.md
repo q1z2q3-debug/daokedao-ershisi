@@ -309,6 +309,8 @@
 - [x] 人物综述 周颙（五蕴皆空）renwu-zhouyong.html
 - [x] 第十一章 王俭掌礼（主制）juan7-11-wangjian.html
 - [x] 人物综述 王俭（五蕴皆空）renwu-wangjian.html
+- [x] 第十二章 范缜神灭（主义）juan7-12-fanzhen.html
+- [x] 人物综述 范缜（五蕴皆空）renwu-fanzhen.html
 - [x] 人物综述 萧道成（五蕴皆空）renwu-xiaodaocheng.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
