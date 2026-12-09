@@ -174,7 +174,9 @@
 - [x] 人物综述 荀彧（五蕴皆空）renwu-xunyu.html
 - [x] 第八章 九品中正（主制）juan4-08-jiupin.html
 - [x] 人物综述 陈群（五蕴皆空）renwu-chenqun.html
-- [ ] 第九章 审配面北（主笔）……
+- [x] 第九章 审配面北（主笔）juan4-09-shenpei.html
+- [x] 人物综述 审配（五蕴皆空）renwu-shenpei.html
+- [ ] 第十章 逍遥津（主势）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
