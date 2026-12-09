@@ -289,6 +289,8 @@
 ## 第七卷《南齐书》（v0.9.52 起）
 - [x] 纲目 gangmu7.html（三十章）
 - [x] 第一章 建康受禅（主制）juan7-01-shouchan.html
+- [x] 第二章 石头城（主疑）juan7-02-shitou.html
+- [x] 人物综述 刘秉（五蕴皆空）renwu-liubing.html
 - [x] 人物综述 萧道成（五蕴皆空）renwu-xiaodaocheng.html
 - [x] 第六章 一枚玺 受禅（主制）juan6-06-shouchan.html
 - [x] 第七章 一个字 恭帝之死（主疑）juan6-07-gongdi.html
