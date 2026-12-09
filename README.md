@@ -232,7 +232,9 @@
 - [x] 第十四章 中流击楫（主势）juan5-14-jiji.html
 - [x] 第十五章 王与马共天下（主制）juan5-15-wangdao.html
 - [x] 人物综述 王导（五蕴皆空）renwu-wangdao.html
-- [ ] 第十六章 陶侃运甓（主事）……
+- [x] 第十六章 陶侃运甓（主事）juan5-16-taokan.html
+- [x] 人物综述 陶侃（五蕴皆空）renwu-taokan.html
+- [ ] 第十七章 苏峻之乱（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
