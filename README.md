@@ -188,7 +188,8 @@
 - [x] 第十五章 木牛流马（主事）juan4-15-muniu.html
 - [x] 第十六章 街亭（主笔）juan4-16-jiating.html
 - [x] 人物综述 马谡（五蕴皆空）renwu-masu.html
-- [ ] 第十七章 出师表（主义）……
+- [x] 第十七章 出师表（主义）juan4-17-chushibiao.html
+- [ ] 第十八章 子午谷（主疑）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
