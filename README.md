@@ -26,7 +26,9 @@
 - [x] 人物综述 庾信 renwu-yuxin.html（徐陵页回链，不重出）
 - [x] 第十二章 一笔 姚察（主笔）juan9-12-yibi.html
 - [x] 人物综述 姚察 renwu-yaocha.html
-- [ ] 第十三章 一师 太建北伐（主势）……
+- [x] 第十三章 一师 太建北伐（主势·陈顼）juan9-13-yishi.html
+- [x] 人物综述 陈顼 renwu-chenxu.html
+- [ ] 第十四章 一禽 吕梁之败（主疑）……
 
 ## 第八卷《梁书》三十章（已三章，余章待补）
 
