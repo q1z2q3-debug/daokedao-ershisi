@@ -349,7 +349,9 @@
 - [x] 人物综述 褚渊 renwu-chuyuan.html
 - [x] 第九章 一梦 张敬儿（主疑）juan7-09-yimeng.html
 - [x] 人物综述 张敬儿 renwu-zhangjinger.html
-- [ ] 第十章 一文钱 永明之治（主制）……
+- [x] 第十章 一文钱 齐武帝（主制）juan7-10-yiwengqian.html
+- [x] 人物综述 齐武帝萧赜 renwu-xiaoyun.html
+- [ ] 第十一章 一部目 王俭（主文）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
