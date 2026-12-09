@@ -335,7 +335,11 @@
 - [x] 人物综述 桂阳王休范 renwu-xiufan.html
 - [x] 第四章 一支义师 邓琬（主势）juan7-04-yishi.html
 - [x] 人物综述 邓琬 renwu-dengwan.html
-- [ ] 第五章 一枚禅诏（主制）……
+- [x] 第五章 一枚禅诏 王俭（主制）juan7-05-chanzhao.html
+- [x] 人物综述 王俭 renwu-wangjian.html
+- [x] 第六章 一本白籍 虞玩之（主事）juan7-06-baiji.html
+- [x] 人物综述 虞玩之 renwu-yuwanzi.html
+- [ ] 第七章 一刀 王敬则（主笔）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
