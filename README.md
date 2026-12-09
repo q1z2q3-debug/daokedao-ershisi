@@ -276,7 +276,11 @@
 - [x] 第八章 四人连署 徐羡之废立（主制）juan6-08-feili.html
 - [x] 第九章 一双木屐 谢灵运（主体）juan6-09-xielingyun.html
 - [x] 人物综述 谢灵运 renwu-xielingyun.html
-- [ ] 第十章 自毁长城 檀道济（主笔）……
+- [x] 第十章 万里长城 檀道济（主笔）juan6-10-tandaiji.html
+- [x] 人物综述 檀道济 renwu-tandaiji.html
+- [x] 第十一章 饮马长江 元嘉北伐（主势）juan6-11-beifa.html
+- [x] 第十二章 一纸自劾 到彦之（主疑）juan6-12-daoyanzhi.html
+- [ ] 第十三章 滑台 王玄谟（主笔）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
