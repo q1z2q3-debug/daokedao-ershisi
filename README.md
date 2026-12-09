@@ -359,7 +359,9 @@
 - [x] 综述回链 王俭 renwu-wangjian.html
 - [x] 第十二章 一斋 竟陵王西邸（主制）juan7-12-yizhai.html
 - [x] 人物综述 萧子良 renwu-xiaoziliang.html
-- [ ] 第十三章 八友 竟陵八友（主体）……
+- [x] 第十三章 八友 竟陵八友（主体）juan7-13-bayou.html
+- [x] 人物综述 王融 renwu-wangrong.html
+- [ ] 第十四章 一句诗 永明体（主文）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
