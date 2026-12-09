@@ -392,7 +392,9 @@
 - [x] 人物综述 和帝萧宝融（五蕴皆空）renwu-hedi.html
 - [x] 人物综述 萧衍（五蕴皆空）renwu-xiaoyan.html
 - [x] 人物综述 东昏侯 renwu-donghunhou.html
-- [ ] 第二十六章 一檄 萧衍起兵（主义）……
+- [x] 第二十六章 一檄 萧衍起兵（主义）juan7-26-yixi.html
+- [x] 人物综述 萧衍 renwu-xiaoyan.html
+- [ ] 第二十七章 一禅 和帝（主制）……
 
 ## 第三卷《后汉书》（v0.7.1 起）
 - [x] 纲目 gangmu3.html（三十章）
