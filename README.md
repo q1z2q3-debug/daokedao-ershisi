@@ -678,6 +678,11 @@
 - [x] 人物综述 李百药（五蕴皆空）renwu-libaiyao.html
 - [x] **第十一卷《北齐书》三十章全成（v1.0.48）**
 
+### 第十三卷《隋书》
+- [x] 纲目三十章立目 gangmu13.html（v1.0.27）
+- [x] 第一章 一统（主体·隋之统一）juan13-01-yitong.html｜双图 ls13-01-shishi、ls13-01-yili
+- [x] 人物 杨坚：回链卷十二原页 renwu-yangjian.html（不重出页）
+
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
 - [x] 第一章 一戍（主体·宇文泰起武川）＋双图 ls12-01-shishi / yili＋人物综述回链 renwu-yuwentai
