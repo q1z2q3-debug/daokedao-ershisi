@@ -730,4 +730,5 @@
 - [x] 第二十七章 一史（主笔·史官与起居注）＋双图 ls12-27-shishi / yili＋人物综述 renwu-liuqiu
 - [x] 第二十八章 一石（主笔·北朝造像记）＋双图 ls12-28-shishi / yili＋人物综述 renwu-yangdayan
 - [x] 第二十九章 一谱（主笔·周书无志／令狐德棻）＋双图 ls12-29-shishi / yili＋人物综述 renwu-linghudefen
-- [ ] 第三十章 令狐德棻叙事（主文·收卷）
+- [x] 第三十章 令狐德棻叙事（主文·收卷）＋双图 ls12-30-shishi / yili＋人物综述（回链 renwu-linghudefen）
+- [x] 第十二卷总收 juan12-zongshou.html（三十章毕，人物二十六篇）
