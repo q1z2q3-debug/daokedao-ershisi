@@ -630,6 +630,8 @@
 - [x] 人物综述 斛律金（五蕴皆空）renwu-hulvjin.html
 - [x] 第七章 一簿（主体·高澄）juan11-07-yibu.html｜双图 ls11-07-shishi、ls11-07-yili
 - [x] 人物综述 高澄（五蕴皆空）renwu-gaocheng.html
+- [x] 第八章 一刃（主事·兰京之变）juan11-08-yiren.html｜双图 ls11-08-shishi、ls11-08-yili
+- [x] 人物综述 陈元康（五蕴皆空）renwu-chenyuankang.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
