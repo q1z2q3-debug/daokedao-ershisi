@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一记五段：造像记之式</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="94" width="620" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="94" y="128" font-size="11" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">年月</text>
+<text x="180" y="128" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">年号　岁次　月日</text>
+<rect x="70" y="162" width="620" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="94" y="196" font-size="11" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">造者</text>
+<text x="180" y="196" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">籍　官　名</text>
+<rect x="70" y="230" width="620" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="94" y="264" font-size="11" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">所造</text>
+<text x="180" y="264" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">石像几躯</text>
+<rect x="70" y="298" width="620" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="94" y="332" font-size="11" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">所因</text>
+<text x="180" y="332" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">为亡父母　为己身病患　为国祚</text>
+<rect x="70" y="366" width="620" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="94" y="400" font-size="11" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">发愿</text>
+<text x="180" y="400" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">先亡后存　先国后家</text>
+<line x1="380" y1="150" x2="380" y2="162" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="380" y1="218" x2="380" y2="230" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="380" y1="286" x2="380" y2="298" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="380" y1="354" x2="380" y2="366" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="432" font-size="9.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">刀意多于笔意：字之形，即其时之风</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">史所不书者，石书之</text>
+</svg>

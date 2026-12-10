@@ -724,4 +724,5 @@
 - [x] 第二十五章 一儒（主文·儒林传）＋双图 ls12-25-shishi / yili＋人物综述 renwu-xiongangsheng
 - [x] 第二十六章 一诰（主笔·苏绰文诰之体）＋双图 ls12-26-shishi / yili＋人物综述（回链 renwu-suchuo）
 - [x] 第二十七章 一史（主笔·史官与起居注）＋双图 ls12-27-shishi / yili＋人物综述 renwu-liuqiu
-- [ ] 第二十八章 一石（主笔·北朝造像记）
+- [x] 第二十八章 一石（主笔·北朝造像记）＋双图 ls12-28-shishi / yili＋人物综述 renwu-yangdayan
+- [ ] 第二十九章 一谱（主笔·周书无志／令狐德棻）
