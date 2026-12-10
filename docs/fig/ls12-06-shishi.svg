@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一兵之级：八—十二—二十四—四十八</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="230" y="92" width="300" height="50" fill="#F7F4EE" stroke="#994433" stroke-width="1.4"/>
+<text x="380" y="116" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">都督中外诸军事　·　一人</text>
+<text x="380" y="134" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">总百揆，督中外军</text>
+<line x1="380" y1="143" x2="380" y2="156" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="200" y="158" width="360" height="50" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="182" font-size="11.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">柱 国　·　八人</text>
+<text x="380" y="200" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">元欣虚位，实六人分统</text>
+<line x1="380" y1="209" x2="380" y2="222" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="170" y="224" width="420" height="50" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="248" font-size="11.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">大 将 军　·　十二人</text>
+<text x="380" y="266" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">各督二开府</text>
+<line x1="380" y1="275" x2="380" y2="288" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="140" y="290" width="480" height="50" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="314" font-size="11.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">开 府　·　二十四人</text>
+<text x="380" y="332" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">是为二十四军</text>
+<line x1="380" y1="341" x2="380" y2="354" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="110" y="356" width="540" height="50" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="380" font-size="11.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">仪 同　·　四十八人</text>
+<text x="380" y="398" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">开府各督二仪同</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">以名记兵，不以数记兵：级可考，众不可考</text>
+</svg>
