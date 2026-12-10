@@ -648,6 +648,8 @@
 - [x] 人物综述 邢卲（五蕴皆空）renwu-xingshao.html
 - [x] 第十六章 一眼（主疑·祖珽）juan11-16-yiyan.html｜双图 ls11-16-shishi、ls11-16-yili
 - [x] 人物综述 祖珽（五蕴皆空）renwu-zuting.html
+- [x] 第十七章 一乳（主制·陆令萱）juan11-17-yiru.html｜双图 ls11-17-shishi、ls11-17-yili
+- [x] 人物综述 陆令萱（五蕴皆空）renwu-lulingxuan.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
