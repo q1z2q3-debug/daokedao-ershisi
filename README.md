@@ -734,6 +734,8 @@
 - [x] 人物综述 赵绰（五蕴皆空）renwu-zhaochuo.html
 - [x] 第二十七章 一阶（主制·铨选与韦世康）juan13-27-yijie.html｜双图 ls13-27-shishi、ls13-27-yili
 - [x] 人物综述 韦世康（五蕴皆空）renwu-weishikang.html
+- [x] 第二十八章 一文（主制·内史与薛道衡）juan13-28-yiwen.html｜双图 ls13-28-shishi、ls13-28-yili
+- [x] 人物综述 薛道衡（五蕴皆空）renwu-xuedaoheng.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
