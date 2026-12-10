@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 三征：租—调—役</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="62" y="128" width="176" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="160" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">租</text>
+<text x="150" y="192" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">取之于田</text>
+<text x="150" y="222" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">米　斛</text>
+<rect x="292" y="128" width="176" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="160" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">调</text>
+<text x="380" y="192" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">取之于户</text>
+<text x="380" y="222" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">布　绢</text>
+<rect x="522" y="128" width="176" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="610" y="160" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">役</text>
+<text x="610" y="192" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">取之于丁</text>
+<text x="610" y="222" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">日　程</text>
+<line x1="238" y1="190" x2="266" y2="190" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="468" y1="190" x2="496" y2="190" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="288" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">三端之外，又有杂调、杂役、匠役：名目既繁，民所知者唯「取」</text>
+<line x1="60" y1="318" x2="700" y2="318" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="348" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">额</text>
+<text x="138" y="348" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">额一定，则取有常；常者不问其能</text>
+<text x="96" y="386" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">期</text>
+<text x="138" y="386" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">期一迫，则鬻谷以输；谷贱而税重</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">税之弊不在多，在偏</text>
+</svg>
