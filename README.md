@@ -768,6 +768,8 @@
 - [x] 人物综述 昙曜 renwu-tanyao.html（原页＋卷十五「后段补记」）
 - [x] 第十一章 一逸（主文·隐逸传与眭夸）juan15-11-yiyi.html｜双图 ls15-11-shishi、ls15-11-yili
 - [x] 人物综述 眭夸 renwu-kuikua.html
+- [x] 第十二章 一节（主文·节义传与王闾）juan15-12-yijie.html｜双图 ls15-12-shishi、ls15-12-yili
+- [x] 人物综述 王闾 renwu-wanglv.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
