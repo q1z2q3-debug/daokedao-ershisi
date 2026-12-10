@@ -609,3 +609,5 @@
 - [x] 纲目 30 章 gangmu11.html
 - [x] 第一章 一镇（主体·高欢）juan11-01-yizhen.html
 - [x] 人物综述 高欢（五蕴皆空）renwu-gaohuan.html
+- [x] 第二章 一鼓（主势·高欢、高乾）juan11-02-yigu.html｜双图 figs/ls11-02-shishi、ls11-02-yili
+- [x] 人物综述 高乾（五蕴皆空）renwu-gaoqian.html
