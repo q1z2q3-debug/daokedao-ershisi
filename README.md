@@ -712,6 +712,8 @@
 - [x] 人物综述 宇文化及（五蕴皆空）renwu-yuwenhuaji.html
 - [x] 第十六章 一粟（主事·洛口仓与李密）juan13-16-yisu.html｜双图 ls13-16-shishi、ls13-16-yili
 - [x] 人物综述 李密（五蕴皆空）renwu-limi.html
+- [x] 第十七章 一墉（主事·东都与王世充）juan13-17-yiyong.html｜双图 ls13-17-shishi、ls13-17-yili
+- [x] 人物综述 王世充（五蕴皆空）renwu-wangshichong.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
