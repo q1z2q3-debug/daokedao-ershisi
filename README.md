@@ -772,6 +772,8 @@
 - [x] 人物综述 王闾 renwu-wanglv.html
 - [x] 第十三章 一烈（主文·列女传与苟金龙妻刘氏）juan15-13-yilie.html｜双图 ls15-13-shishi、ls15-13-yili
 - [x] 人物综述 苟金龙妻刘氏 renwu-liushi.html
+- [x] 第十四章 一谣（主疑·文苑传五行志与斛律光之谣）juan15-14-yiyao.html｜双图 ls15-14-shishi、ls15-14-yili
+- [x] 人物综述 斛律光 renwu-huluguang.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
