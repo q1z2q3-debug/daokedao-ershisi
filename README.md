@@ -716,6 +716,8 @@
 - [x] 人物综述 王世充（五蕴皆空）renwu-wangshichong.html
 - [x] 第十八章 一旗（主事·河北与窦建德）juan13-18-yiqi.html｜双图 ls13-18-shishi、ls13-18-yili
 - [x] 人物综述 窦建德（五蕴皆空）renwu-doujiande.html
+- [x] 第十九章 一印（主事·晋阳与李渊）juan13-19-yiyin.html｜双图 ls13-19-shishi、ls13-19-yili
+- [x] 人物综述 李渊（五蕴皆空）renwu-liyuan.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
