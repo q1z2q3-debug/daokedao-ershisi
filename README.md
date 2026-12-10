@@ -638,6 +638,8 @@
 - [x] 人物综述 苏琼（五蕴皆空）renwu-suqiong.html
 - [x] 第十一章 一窟（主制·响堂石窟）juan11-11-yiku.html｜双图 ls11-11-shishi、ls11-11-yili
 - [x] 人物综述 法上（五蕴皆空）renwu-fashang.html
+- [x] 第十二章 一禅（主义·僧稠）juan11-12-yichan.html｜双图 ls11-12-shishi、ls11-12-yili
+- [x] 人物综述 僧稠（五蕴皆空）renwu-sengchou.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
