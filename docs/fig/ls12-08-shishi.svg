@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一律之成：二十七年，四人之手</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="34" y="96" width="92" height="86" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="80" y="120" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">大统元年</text>
+<text x="80" y="142" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">二十四条</text>
+<text x="80" y="164" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">斟酌古今，奏之</text>
+<rect x="169" y="96" width="92" height="86" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="215" y="120" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">大统七年</text>
+<text x="215" y="142" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">十二条</text>
+<text x="215" y="164" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">又下十二条制</text>
+<rect x="304" y="96" width="92" height="86" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="350" y="120" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">大统十年</text>
+<text x="350" y="142" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">三十六条</text>
+<text x="350" y="164" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">苏绰总为五卷</text>
+<rect x="439" y="96" width="92" height="86" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="485" y="120" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">赵肃</text>
+<text x="485" y="142" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">廷尉卿</text>
+<text x="485" y="164" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">积思成疾而死</text>
+<rect x="574" y="96" width="92" height="86" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="620" y="120" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">保定三年</text>
+<text x="620" y="142" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">大律</text>
+<text x="620" y="164" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">二十五篇，千五百条</text>
+<line x1="127" y1="139" x2="167" y2="139" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="262" y1="139" x2="302" y2="139" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="397" y1="139" x2="437" y2="139" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="532" y1="139" x2="572" y2="139" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="60" y1="222" x2="700" y2="222" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="252" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">制</text>
+<text x="112" y="252" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">二十四条—十二条</text>
+<text x="360" y="252" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">权宜之条，未为律</text>
+<text x="96" y="290" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">卷</text>
+<text x="112" y="290" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">三十六条为五卷</text>
+<text x="360" y="290" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">苏绰之损益，一以教一以刑</text>
+<text x="96" y="328" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">人</text>
+<text x="112" y="328" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">赵肃—托拔迪</text>
+<text x="360" y="328" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">法未成而人先尽，法成而名归国</text>
+<text x="96" y="366" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">数</text>
+<text x="112" y="366" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">二十五篇、千五百三十七条</text>
+<text x="360" y="366" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">以数记法，法则可考</text>
+<text x="96" y="404" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">等</text>
+<text x="112" y="404" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">五刑各五，凡二十五</text>
+<text x="360" y="404" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">杖鞭徒流死，后世承之</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">律可定人之罪，不可定人之俗</text>
+</svg>
