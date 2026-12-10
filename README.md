@@ -664,4 +664,5 @@
 - [x] 第九章 一帐（主事·计帐户籍）＋双图 ls12-09-shishi / yili＋回链 renwu-suchuo 再读
 - [x] 第十章 一沙（主势·沙苑之战）＋双图 ls12-10-shishi / yili＋回链 renwu-libi 再读
 - [x] 第十一章 一桥（主势·河桥之败）＋双图 ls12-11-shishi / yili＋人物综述 renwu-limu
-- [ ] 第十二章 一山（主势·邙山之战）
+- [x] 第十二章 一山（主势·邙山之败与府兵之改）＋双图 ls12-12-shishi / yili＋回链 renwu-yuwentai 再读
+- [ ] 第十三章 一壁（主事·玉壁之战）
