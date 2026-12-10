@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 河南四镇：力至则守，力不至则弃</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="60" y="132" width="132" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="126" y="162" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">滑台</text>
+<text x="126" y="190" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">今滑县之属</text>
+<text x="126" y="216" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">王玄谟围之</text>
+<rect x="236" y="132" width="132" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="302" y="162" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">虎牢</text>
+<text x="302" y="190" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">成皋之险</text>
+<text x="302" y="216" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">扼洛东道</text>
+<rect x="412" y="132" width="132" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="478" y="162" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">金墉</text>
+<text x="478" y="190" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">洛阳之城</text>
+<text x="478" y="216" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">洛都所依</text>
+<rect x="588" y="132" width="132" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="654" y="162" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">碻磝</text>
+<text x="654" y="190" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">河津之戍</text>
+<text x="654" y="216" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">济西之要</text>
+<line x1="60" y1="272" x2="700" y2="272" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="380" y="262" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">大　河　　南　北　之　界</text>
+<text x="196" y="298" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">四镇相隔，救不相及</text>
+<text x="560" y="298" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">守一而失其三，则一亦不守</text>
+<text x="380" y="340" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">河非天险，是两力相抵之处；力至则河为界，力不至则河为隙</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">元嘉之败，败于谋与粮，不败于河</text>
+</svg>

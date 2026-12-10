@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 两进两退：七年—二十七年—瓜步</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="126" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">两　次　北　伐　，　皆　以　河　南　为　的</text>
+<line x1="90" y1="240" x2="670" y2="240" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<line x1="150" y1="224" x2="150" y2="196" stroke="#994433" stroke-width="1.0"/>
+<text x="150" y="188" font-size="8.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">元嘉七年</text>
+<text x="150" y="272" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">取四镇</text>
+<text x="150" y="294" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">得而复失</text>
+<line x1="380" y1="224" x2="380" y2="196" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="188" font-size="8.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">元嘉二十七年</text>
+<text x="380" y="272" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">大举北伐</text>
+<text x="380" y="294" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">滑台不拔</text>
+<line x1="600" y1="224" x2="600" y2="196" stroke="#994433" stroke-width="1.0"/>
+<text x="600" y="188" font-size="8.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">是年冬</text>
+<text x="600" y="272" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">魏军南下</text>
+<text x="600" y="294" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">瓜步戒严</text>
+<text x="380" y="330" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">两进两退，河南终不可守；此后之言北者，多言江防</text>
+<text x="380" y="360" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">后人之读：「元嘉草草，封狼居胥，赢得仓皇北顾」</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">势之所归，在近不在远</text>
+</svg>

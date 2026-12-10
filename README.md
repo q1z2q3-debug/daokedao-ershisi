@@ -790,4 +790,5 @@
 - [x] 第十五章 一省（主笔·文省事增）＋双图 ls14-15-shishi / yili＋人物综述 renwu-wujun
 - [x] 第十六章 一讳（主疑·为本朝讳）＋双图 ls14-16-shishi / yili＋人物综述 renwu-xiaoyan
 - [x] 第十七章 一土（主势·京口北府）＋双图 ls14-17-shishi / yili＋人物综述 renwu-tandaoji
-- [ ] 第十八章 一河（主势·元嘉北伐）
+- [x] 第十八章 一河（主势·元嘉北伐）＋双图 ls14-18-shishi / yili＋人物综述 renwu-wangxuanmo
+- [ ] 第十九章 一江（主势·台城之守）
