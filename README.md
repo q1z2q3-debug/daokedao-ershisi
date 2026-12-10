@@ -698,6 +698,8 @@
 - [x] 人物综述 长孙晟（五蕴皆空）renwu-zhangsunsheng.html
 - [x] 第九章 一盟（主事·启民可汗南附）juan13-09-yimeng.html｜双图 ls13-09-shishi、ls13-09-yili
 - [x] 人物综述 启民可汗（五蕴皆空）renwu-qimin.html
+- [x] 第十章 一关（主事·韩擒虎与渡江）juan13-10-yiguan.html｜双图 ls13-10-shishi、ls13-10-yili
+- [x] 人物综述 韩擒虎（五蕴皆空）renwu-hanqinhu.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
