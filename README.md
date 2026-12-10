@@ -688,4 +688,5 @@
 - [x] 第十五章 一庄（主疑·晋荡公护与三君之死）＋双图 ls12-15-shishi / yili＋人物综述 renwu-yuwenhu
 - [x] 第十六章 一柱（主体·独孤信）＋双图 ls12-16-shishi / yili＋人物综述 renwu-duguxin
 - [x] 第十七章 一将（主体·于谨）＋双图 ls12-17-shishi / yili＋人物综述 renwu-yujin
-- [ ] 第十八章 一陵（主事·江陵之役）
+- [x] 第十八章 一陵（主事·江陵之役）＋双图 ls12-18-shishi / yili＋人物综述 renwu-xiaoyi
+- [ ] 第十九章 一齐（主势·灭齐）
