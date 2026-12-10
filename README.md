@@ -716,4 +716,5 @@
 - [x] 第二十三章 一技（主文·艺术传）＋双图 ls12-23-shishi / yili＋人物综述 renwu-yaosengyuan
 - [x] 第二十四章 一域（主文·异域传）＋双图 ls12-24-shishi / yili＋人物综述 renwu-ashina
 - [x] 第二十五章 一儒（主文·儒林传）＋双图 ls12-25-shishi / yili＋人物综述 renwu-xiongangsheng
-- [ ] 第二十六章 一诰（主笔·苏绰文诰之体）
+- [x] 第二十六章 一诰（主笔·苏绰文诰之体）＋双图 ls12-26-shishi / yili＋人物综述（回链 renwu-suchuo）
+- [ ] 第二十七章 一史（主笔·柳虬等传·史官与起居注）

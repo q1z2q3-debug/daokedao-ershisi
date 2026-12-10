@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 文之三变：浮华、诰体、骈俪复起</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="86" y1="150" x2="674" y2="150" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<circle cx="140" cy="150" r="5" fill="#994433"/><circle cx="380" cy="150" r="5" fill="#994433"/><circle cx="620" cy="150" r="5" fill="#994433"/>
+<text x="140" y="126" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">晋以来</text>
+<text x="140" y="106" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">浮华</text>
+<text x="140" y="196" font-size="8.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">骈偶声律典故</text>
+<text x="380" y="126" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">大统中</text>
+<text x="380" y="106" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">诰体</text>
+<text x="380" y="196" font-size="8.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">拟《尚书》颁天下</text>
+<text x="620" y="126" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">隋唐</text>
+<text x="620" y="106" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">复骈</text>
+<text x="620" y="196" font-size="8.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">古文别开一路</text>
+<text x="380" y="290" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">矫一时之文，不可久持</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">文之生死，终不在令</text>
+</svg>
