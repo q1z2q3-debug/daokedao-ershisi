@@ -692,4 +692,5 @@
 - [x] 第十七章 一将（主体·于谨）＋双图 ls12-17-shishi / yili＋人物综述 renwu-yujin
 - [x] 第十八章 一陵（主事·江陵之役）＋双图 ls12-18-shishi / yili＋人物综述 renwu-xiaoyi
 - [x] 第十九章 一齐（主势·建德灭齐）＋双图 ls12-19-shishi / yili＋人物综述 renwu-gaowei
-- [ ] 第二十章 一禅（主制·禅代与静帝）
+- [x] 第二十章 一禅（主制·禅代之礼）＋双图 ls12-20-shishi / yili＋人物综述 renwu-yangjian
+- [ ] 第二十一章 一赋（主文·庾信）
