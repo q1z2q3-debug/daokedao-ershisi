@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一岳之死：血书—平凉—高平—河曲—众散—推泰</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="26" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="74" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">永熙二年</text>
+<text x="74" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">血书</text>
+<text x="74" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">帝刺心血</text>
+<rect x="152" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">岳</text>
+<text x="200" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">平凉</text>
+<text x="200" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">布营牧马于原州</text>
+<rect x="278" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="326" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">高平</text>
+<text x="326" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">令悦前驱</text>
+<text x="326" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">召悦会</text>
+<rect x="404" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="452" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">河曲</text>
+<text x="452" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">刃出幕中</text>
+<text x="452" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">诈腹痛</text>
+<rect x="530" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="578" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">众散</text>
+<text x="578" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不抚其众</text>
+<text x="578" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">「止取一人」</text>
+<rect x="656" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="704" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">推泰</text>
+<text x="704" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">关陇易主</text>
+<text x="704" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">众推泰，悦缢死</text>
+<line x1="123" y1="137" x2="149" y2="137" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="249" y1="137" x2="275" y2="137" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="375" y1="137" x2="401" y2="137" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="501" y1="137" x2="527" y2="137" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="627" y1="137" x2="653" y2="137" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="204" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">无翟嵩之行，则「密旨」无自至；无本纪之讳，则「主使」不待考</text>
+<line x1="60" y1="226" x2="700" y2="226" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="88" y="254" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">纪</text>
+<text x="106" y="254" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">「岳为侯莫陈悦所害」</text>
+<text x="470" y="254" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">讳其使：止书被害，不及所使</text>
+<text x="88" y="296" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">传</text>
+<text x="106" y="296" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">「悦受齐神武密旨图岳」</text>
+<text x="470" y="296" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">著其实：一「受」字，主名具在</text>
+<text x="88" y="338" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">史</text>
+<text x="106" y="338" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">「遣左丞翟嵩使关中，间岳及悦」</text>
+<text x="470" y="338" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">著其使：一「间」字，谋自外来</text>
+<text x="88" y="380" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">评</text>
+<text x="106" y="380" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">「朝野莫不痛惜之」</text>
+<text x="470" y="380" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">不肯断而实已断</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">一人之死，四辞并存；读者须合四辞，方见一死之全</text>
+</svg>
