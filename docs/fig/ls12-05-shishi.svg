@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 六官与一官：六府并列，大冢宰总之</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="250" y="92" width="260" height="48" fill="#F7F4EE" stroke="#994433" stroke-width="1.4"/>
+<text x="380" y="122" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">大冢宰 · 总百揆</text>
+<rect x="65" y="190" width="170" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="214" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">天官 · 冢宰</text>
+<text x="150" y="234" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">掌邦治</text>
+<rect x="295" y="190" width="170" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="214" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">地官 · 司徒</text>
+<text x="380" y="234" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">掌邦教</text>
+<rect x="525" y="190" width="170" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="610" y="214" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">春官 · 宗伯</text>
+<text x="610" y="234" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">掌邦礼</text>
+<rect x="65" y="286" width="170" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="310" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">夏官 · 司马</text>
+<text x="150" y="330" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">掌邦政</text>
+<rect x="295" y="286" width="170" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="310" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">秋官 · 司寇</text>
+<text x="380" y="330" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">掌邦禁</text>
+<rect x="525" y="286" width="170" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="610" y="310" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">冬官 · 司空</text>
+<text x="610" y="330" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">掌邦事</text>
+<line x1="380" y1="141" x2="150" y2="188" stroke="#7C6D5C" stroke-width="0.8"/>
+<line x1="380" y1="141" x2="380" y2="188" stroke="#7C6D5C" stroke-width="0.8"/>
+<line x1="380" y1="141" x2="610" y2="188" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="380" y="372" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">六官分事而一官总之：分者其职，总者其权</text>
+<rect x="330" y="392" width="300" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="4,3"/>
+<text x="480" y="415" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">军府（柱国·大将军·开府）在六官之外</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">六官所统者政与教，不统者兵与权</text>
+</svg>

@@ -645,4 +645,5 @@
 - [x] 第二章 一岳（主疑·贺拔岳之死）＋双图 ls12-02-shishi / yili＋人物综述 renwu-hebayue
 - [x] 第三章 一檄（主势·一檄入关）＋双图 ls12-03-shishi / yili＋人物综述 renwu-libi
 - [x] 第四章 一诏（主制·六条诏书）＋双图 ls12-04-shishi / yili＋人物综述 renwu-suchuo
-- [ ] 第五章 一官（主制·六官）
+- [x] 第五章 一官（主制·六官）＋双图 ls12-05-shishi / yili＋人物综述 renwu-lubian
+- [ ] 第六章 一兵（主制·府兵八柱国）
