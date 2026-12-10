@@ -664,6 +664,8 @@
 - [x] 人物综述 高洋（五蕴皆空）renwu-gaoyang.html
 - [x] 第二十四章 一玺（主制·幼主禅位）juan11-24-yixi.html｜双图 ls11-24-shishi、ls11-24-yili
 - [x] 人物综述 幼主高恒（五蕴皆空）renwu-gaoheng.html
+- [x] 第二十五章 一奔（主事·高纬出奔）juan11-25-yiben.html｜双图 ls11-25-shishi、ls11-25-yili
+- [x] 人物综述 任城王高湝（五蕴皆空）renwu-gaojie.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
