@@ -776,6 +776,8 @@
 - [x] 人物综述 斛律光 renwu-hulvguang.html
 - [x] 第十五章 一歌（主文·文苑传与敕勒歌）juan15-15-yige.html｜双图 ls15-15-shishi、ls15-15-yili
 - [x] 人物综述 斛律金 renwu-hulvjin.html
+- [x] 第十六章 一礼（主制·魏本纪礼仪志与王肃定礼）juan15-16-yili.html｜双图 ls15-16-shishi、ls15-16-yili
+- [x] 人物综述 王肃 renwu-wangsu.html（原页＋卷十五「后段补记」）
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
