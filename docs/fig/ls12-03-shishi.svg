@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一檄之势：名—众—城—库—朝</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="26" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="74" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">一檄</text>
+<text x="74" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">报雠</text>
+<text x="74" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">声言为主报雠</text>
+<rect x="152" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">众</text>
+<text x="200" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">四州</text>
+<text x="200" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">观望者自决</text>
+<rect x="278" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="326" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">城</text>
+<text x="326" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">水洛上邽</text>
+<text x="326" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">降者不待攻</text>
+<rect x="404" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="452" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">库</text>
+<text x="452" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">府库</text>
+<text x="452" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">秋毫不取，尽赏</text>
+<rect x="530" y="96" width="96" height="82" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="578" y="120" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">朝</text>
+<text x="578" y="142" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">承制</text>
+<text x="578" y="162" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">署置征调自出</text>
+<line x1="123" y1="137" x2="149" y2="137" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="249" y1="137" x2="275" y2="137" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="375" y1="137" x2="401" y2="137" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="501" y1="137" x2="527" y2="137" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="204" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">李弼说悦：「今奉宇文夏州以来，声言为主报雠，此其势不可敌也」——势自敌口出</text>
+<line x1="60" y1="226" x2="700" y2="226" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="252" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">一</text>
+<text x="112" y="252" font-size="10.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">名先于兵</text>
+<text x="330" y="252" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">四州不必择主，先择「义」</text>
+<text x="96" y="290" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">二</text>
+<text x="112" y="290" font-size="10.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">速胜于备</text>
+<text x="330" y="290" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">雪深二尺，倍道兼行；水洛即降</text>
+<text x="96" y="328" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">三</text>
+<text x="112" y="328" font-size="10.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">不取者尽取</text>
+<text x="330" y="328" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">府库山积而不取，赏士卒；银瓮剖赐</text>
+<text x="96" y="366" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">四</text>
+<text x="112" y="366" font-size="10.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">一纛胜数万</text>
+<text x="330" y="366" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">刘亮二十骑入豳州，定儿不备</text>
+<text x="96" y="404" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">五</text>
+<text x="112" y="404" font-size="10.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">与之不受</text>
+<text x="330" y="404" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">高欢甘言厚礼，泰封其书献魏主</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">以名举事者，其兵不必多；名在，则观望者自归</text>
+</svg>

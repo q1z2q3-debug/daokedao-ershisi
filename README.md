@@ -639,4 +639,5 @@
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
 - [x] 第一章 一戍（主体·宇文泰起武川）＋双图 ls12-01-shishi / yili＋人物综述回链 renwu-yuwentai
 - [x] 第二章 一岳（主疑·贺拔岳之死）＋双图 ls12-02-shishi / yili＋人物综述 renwu-hebayue
-- [ ] 第三章 一檄（主势·一檄入关）
+- [x] 第三章 一檄（主势·一檄入关）＋双图 ls12-03-shishi / yili＋人物综述 renwu-libi
+- [ ] 第四章 一诏（主制·六条诏书）
