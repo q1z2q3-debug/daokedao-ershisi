@@ -658,6 +658,8 @@
 - [x] 人物综述 段韶（五蕴皆空）renwu-duanshao.html
 - [x] 第二十一章 一钟（主体·高纬）juan11-21-yizhong.html｜双图 ls11-21-shishi、ls11-21-yili
 - [x] 人物综述 高纬（五蕴皆空）renwu-gaowei.html
+- [x] 第二十二章 一臂（主疑·冯小怜）juan11-22-yibi.html｜双图 ls11-22-shishi、ls11-22-yili
+- [x] 人物综述 冯小怜（五蕴皆空）renwu-fengxiaolian.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
