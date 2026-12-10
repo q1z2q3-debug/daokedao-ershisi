@@ -636,6 +636,8 @@
 - [x] 人物综述 徐之才（五蕴皆空）renwu-xuzhicai.html
 - [x] 第十章 一律（主制·齐律）juan11-10-yilv.html｜双图 ls11-10-shishi、ls11-10-yili
 - [x] 人物综述 苏琼（五蕴皆空）renwu-suqiong.html
+- [x] 第十一章 一窟（主制·响堂石窟）juan11-11-yiku.html｜双图 ls11-11-shishi、ls11-11-yili
+- [x] 人物综述 法上（五蕴皆空）renwu-fashang.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
