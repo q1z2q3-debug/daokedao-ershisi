@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一沙之势：五段读战</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="40" y="98" width="112" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="96" y="124" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">众寡</text>
+<text x="96" y="148" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">欢二十万</text>
+<text x="96" y="172" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">泰不满万</text>
+<rect x="190" y="98" width="112" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="246" y="124" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">地</text>
+<text x="246" y="148" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">渭曲背水</text>
+<text x="246" y="172" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">苇深沙软，骑不得驰</text>
+<rect x="340" y="98" width="112" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="396" y="124" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">计</text>
+<text x="396" y="148" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">偃戈苇中</text>
+<text x="396" y="172" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">约闻鼓而起</text>
+<rect x="490" y="98" width="112" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="546" y="124" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">变</text>
+<text x="546" y="148" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">争趋而乱</text>
+<text x="546" y="172" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">铁骑横击，大溃</text>
+<rect x="612" y="98" width="112" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="668" y="124" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">所得</text>
+<text x="668" y="148" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">弃甲十八万</text>
+<text x="668" y="172" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">欢夜渡河走</text>
+<line x1="153" y1="146" x2="189" y2="146" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="303" y1="146" x2="339" y2="146" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="453" y1="146" x2="489" y2="146" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="603" y1="146" x2="639" y2="146" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="60" y1="224" x2="700" y2="224" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="262" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">地</text>
+<text x="112" y="262" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">背水东西为阵</text>
+<text x="440" y="262" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">地既限之，众寡之差可折</text>
+<text x="96" y="308" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">时</text>
+<text x="112" y="308" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">锐而未定／逸而有备</text>
+<text x="440" y="308" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">势在「待」</text>
+<text x="96" y="354" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">后</text>
+<text x="112" y="354" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">关中东连弘农，西抚陇右</text>
+<text x="440" y="354" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">一战之势，定二十年之局</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">地与人相得，则少可为多</text>
+</svg>
