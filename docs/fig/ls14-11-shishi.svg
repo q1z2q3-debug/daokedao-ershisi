@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 四门与三事：道里—方物—表辞</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="132" width="128" height="46" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="134" y="160" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">海南诸国</text>
+<text x="214" y="160" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">林邑　扶南　师子国　天竺</text>
+<rect x="70" y="196" width="128" height="46" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="134" y="224" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">西南夷</text>
+<text x="214" y="224" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">河南　宕昌　邓至</text>
+<rect x="70" y="260" width="128" height="46" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="134" y="288" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">东夷</text>
+<text x="214" y="288" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">高句丽　百济　倭</text>
+<rect x="70" y="324" width="128" height="46" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="134" y="352" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">西戎</text>
+<text x="214" y="352" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">蠕蠕　高昌之属</text>
+<text x="430" y="112" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">道里</text>
+<text x="430" y="132" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">去中国几千里</text>
+<text x="540" y="112" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">方物</text>
+<text x="540" y="132" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">金香象贝</text>
+<text x="650" y="112" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">表辞</text>
+<text x="650" y="132" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">奉表称臣</text>
+<circle cx="430" cy="158" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="540" cy="158" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="650" cy="158" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="430" cy="222" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="540" cy="222" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="650" cy="222" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="430" cy="286" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="540" cy="286" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="650" cy="286" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="430" cy="350" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="540" cy="350" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<circle cx="650" cy="350" r="4.2" fill="none" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="380" y="392" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">四门纳其地，三事定其形：一国不过数行，而有远近、有物、有位</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">无民、无政、无法，而国有其名</text>
+</svg>

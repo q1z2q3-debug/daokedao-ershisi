@@ -769,4 +769,5 @@
 - [x] 第八章 一文（主文·颜延之与江淹）＋双图 ls14-08-shishi / yili＋人物综述 renwu-jiangyan
 - [x] 第九章 一隐（主文·隐逸传）＋双图 ls14-09-shishi / yili＋人物综述 renwu-ruanxiaoxu
 - [x] 第十章 一孝（主文·孝义传）＋双图 ls14-10-shishi / yili＋人物综述 renwu-guoyuanping
-- [ ] 第十一章 一夷（主文·夷貊传）
+- [x] 第十一章 一夷（主文·夷貊传）＋双图 ls14-11-shishi / yili＋人物综述 renwu-qiaochenru
+- [ ] 第十二章 一赞（主文·论赞）
