@@ -713,4 +713,5 @@
 - [x] 第二十二章 一碑（主文·王褒与碑颂之文）＋双图 ls12-22-shishi / yili＋回链 renwu-wangbao 再读
 - [x] 第二十三章 一技（主文·艺术传）＋双图 ls12-23-shishi / yili＋人物综述 renwu-yaosengyuan
 - [x] 第二十四章 一域（主文·异域传）＋双图 ls12-24-shishi / yili＋人物综述 renwu-ashina
-- [ ] 第二十五章 一儒（主文·儒林传）
+- [x] 第二十五章 一儒（主文·儒林传）＋双图 ls12-25-shishi / yili＋人物综述 renwu-xiongangsheng
+- [ ] 第二十六章 一诰（主笔·苏绰文诰之体）
