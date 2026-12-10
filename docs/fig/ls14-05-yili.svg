@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 废立之环：迎立者终为所立者所疑</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<ellipse cx="380" cy="216" rx="200" ry="96" fill="none" stroke="#D6CEBE" stroke-width="1.0" stroke-dasharray="5,4"/>
+<circle cx="380" cy="120" r="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="124" font-size="8.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">顾命之臣</text>
+<circle cx="578" cy="216" r="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="578" y="220" font-size="8.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">废少主</text>
+<circle cx="380" cy="312" r="36" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="316" font-size="8.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">立新主</text>
+<circle cx="182" cy="216" r="36" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="182" y="220" font-size="8.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">新主疑之</text>
+<line x1="440" y1="148" x2="518" y2="190" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="578" y1="258" x2="486" y2="300" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="316" y1="300" x2="224" y2="262" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="232" y1="188" x2="320" y2="148" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="366" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">所立者本无恩，则疑迎之者；疑则去之</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">弑君者亦弑其自保之信</text>
+</svg>
