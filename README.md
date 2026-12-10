@@ -706,6 +706,8 @@
 - [x] 人物综述 独孤伽罗（五蕴皆空）renwu-dugu.html
 - [x] 第十三章 一舟（主疑·杨广与巡幸）juan13-13-yizhou.html｜双图 ls13-13-shishi、ls13-13-yili
 - [x] 人物综述 杨广（五蕴皆空）renwu-yangguang.html
+- [x] 第十四章 一诏（主事·三征辽东与来护儿）juan13-14-yizhao.html｜双图 ls13-14-shishi、ls13-14-yili
+- [x] 人物综述 来护儿（五蕴皆空）renwu-laihuer.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
