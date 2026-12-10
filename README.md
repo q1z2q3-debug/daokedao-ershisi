@@ -686,6 +686,8 @@
 - [x] 人物综述 宇文恺（五蕴皆空）renwu-yuwenkai.html
 - [x] 第三章 一籍（主制·输籍定样与高颎）juan13-03-yiji.html｜双图 ls13-03-shishi、ls13-03-yili
 - [x] 人物综述 高颎（五蕴皆空）renwu-gaojiong.html
+- [x] 第四章 一简（主制·删繁与苏威）juan13-04-yijian.html｜双图 ls13-04-shishi、ls13-04-yili
+- [x] 人物综述 苏威（五蕴皆空）renwu-suwei.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
