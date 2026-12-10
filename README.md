@@ -755,4 +755,5 @@
 - [x] 第四章 一禅（主事·宋受晋禅）＋双图 ls14-04-shishi / yili＋人物综述 renwu-liuyu
 - [x] 第五章 一弑（主事·少主之废与弑）＋双图 ls14-05-shishi / yili＋人物综述 renwu-xuxianzhi
 - [x] 第六章 一降（主事·陈后主出降）＋双图 ls14-06-shishi / yili＋人物综述 renwu-chenshubao
-- [ ] 第七章 一诗（主文·陶潜与谢灵运）
+- [x] 第七章 一诗（主文·陶潜与谢灵运）＋双图 ls14-07-shishi / yili＋人物综述 renwu-taoqian
+- [ ] 第八章 一文（主文·颜延之与江淹）
