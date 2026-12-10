@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 三世之辞：所见·所闻·所传闻</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="132" width="180" height="118" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="160" y="162" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">所见</text>
+<text x="160" y="192" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">亲见其事</text>
+<text x="160" y="220" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">辞详而质</text>
+<rect x="290" y="132" width="180" height="118" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="162" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">所闻</text>
+<text x="380" y="192" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">闻于故老</text>
+<text x="380" y="220" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">辞略而信</text>
+<rect x="510" y="132" width="180" height="118" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="600" y="162" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">所传闻</text>
+<text x="600" y="192" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">得于传述</text>
+<text x="600" y="220" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">辞疑而杂</text>
+<line x1="250" y1="190" x2="270" y2="190" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="470" y1="190" x2="490" y2="190" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="288" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">三代之记，各有其辞；阙处最见其时代：所见详，所闻略，所传闻疑</text>
+<line x1="60" y1="318" x2="700" y2="318" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="348" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">辨</text>
+<text x="138" y="348" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">先辨其层，乃可以读其辞：不详者未必失，是所据不同</text>
+<text x="96" y="386" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">读</text>
+<text x="138" y="386" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">不以后世之详责前史之略；其略非其罪，是时之无记</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">阙处亦为史</text>
+</svg>
