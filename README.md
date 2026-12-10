@@ -741,4 +741,5 @@
 
 - [x] 第一章 一志（主体·李大师父子之志）＋双图 ls14-01-shishi / yili＋人物综述 renwu-liyanshou
 - [x] 第二章 一删（主体·删四书为一史）＋双图 ls14-02-shishi / yili＋人物综述 renwu-peiziye
-- [ ] 第三章 一家（主体·子孙附父祖）
+- [x] 第三章 一家（主体·子孙附父祖）＋双图 ls14-03-shishi / yili＋人物综述 renwu-wangsengda
+- [ ] 第四章 一禅（主事·宋受晋禅）
