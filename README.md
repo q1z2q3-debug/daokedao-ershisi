@@ -680,4 +680,5 @@
 - [x] 第十三章 一壁（主事·韦孝宽守玉壁）＋双图 ls12-13-shishi / yili＋人物综述 renwu-weixiaokuan
 - [x] 第十四章 一佛（主义·建德毁佛）＋双图 ls12-14-shishi / yili＋人物综述 renwu-yuwenyong
 - [x] 第十五章 一庄（主疑·晋荡公护与三君之死）＋双图 ls12-15-shishi / yili＋人物综述 renwu-yuwenhu
-- [ ] 第十六章 一柱（主体·独孤信）
+- [x] 第十六章 一柱（主体·独孤信）＋双图 ls12-16-shishi / yili＋人物综述 renwu-duguxin
+- [ ] 第十七章 一将（主体·于谨）
