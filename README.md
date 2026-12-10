@@ -815,4 +815,5 @@
 - [x] 第二十二章 一籍（主制·土断）＋双图 ls14-22-shishi / yili＋人物综述 renwu-yuwanzhi
 - [x] 第二十三章 一税（主制·户调百役）＋双图 ls14-23-shishi / yili＋人物综述 renwu-xiaoziliang
 - [x] 第二十四章 一律（主制·南朝律）＋双图 ls14-24-shishi / yili＋人物综述 renwu-caifadu
-- [ ] 第二十五章 一学（主制·国学四学）
+- [x] 第二十五章 一学（主制·国学四学）＋双图 ls14-25-shishi / yili＋人物综述 renwu-leicizong
+- [ ] 第二十六章 一义（主义·一部南史褒贬何在）
