@@ -792,6 +792,10 @@
 - [x] 人物综述 温子昇 renwu-wenzisheng.html（原页＋卷十五「后段补记」）
 - [x] 第二十三章 一碑（主笔·金石与郑道昭）juan15-23-yibei.html｜双图 ls15-23-shishi、ls15-23-yili
 - [x] 人物综述 郑道昭 renwu-zhengdaozhao.html
+- [x] 第二十四章 一藏（主文·经录与僧祐）juan15-24-yizang.html｜双图 ls15-24-shishi、ls15-24-yili
+- [x] 人物综述 僧祐 renwu-sengyou.html（原页＋卷十五「后段补记」）
+- [x] 第二十五章 一工（主事·艺术传与宇文恺）juan15-25-yigong.html｜双图 ls15-25-shishi、ls15-25-yili
+- [x] 人物综述 宇文恺 renwu-yuwenkai.html（原页＋卷十五「后段补记」）
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
