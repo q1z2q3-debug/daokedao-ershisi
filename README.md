@@ -788,6 +788,10 @@
 - [x] 人物综述 裴矩 renwu-peiju.html（原页＋卷十五「后段补记」）
 - [x] 第二十一章 一陵（主事·后妃传与永固陵）juan15-21-yiling.html｜双图 ls15-21-shishi、ls15-21-yili
 - [x] 人物综述 文明太后冯氏 renwu-fengtaihou.html
+- [x] 第二十二章 一语（主文·文苑传与温子昇）juan15-22-yiyu.html｜双图 ls15-22-shishi、ls15-22-yili
+- [x] 人物综述 温子昇 renwu-wenzisheng.html（原页＋卷十五「后段补记」）
+- [x] 第二十三章 一碑（主笔·金石与郑道昭）juan15-23-yibei.html｜双图 ls15-23-shishi、ls15-23-yili
+- [x] 人物综述 郑道昭 renwu-zhengdaozhao.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
