@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 省与增：删其辞，增其事</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="85" y="120" width="230" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="150" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">删</text>
+<text x="200" y="178" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">诏诰表疏之长　骈偶十去七八</text>
+<text x="200" y="206" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">辞去则事显</text>
+<rect x="445" y="120" width="230" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="560" y="150" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">增</text>
+<text x="560" y="178" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">杂史家传　问答之语</text>
+<text x="560" y="206" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">字不逾旧而事倍</text>
+<line x1="330" y1="172" x2="428" y2="172" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="380" y="270" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">文　省　而　事　增</text>
+<text x="380" y="298" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">省者非俭啬，是择：择其可久者存之，其余尽去</text>
+<line x1="60" y1="326" x2="700" y2="326" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="356" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">然</text>
+<text x="126" y="356" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">省之过，则事之曲折去；曲折去，则人变为一条一纲</text>
+<text x="96" y="394" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">故</text>
+<text x="126" y="394" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">文愈省则事愈显，省至无曲折则人亦亡</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">省者，去其所以掩事者</text>
+</svg>

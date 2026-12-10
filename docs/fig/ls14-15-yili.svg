@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 卷数之比：二百五十余卷 — 八十卷</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="120" y1="380" x2="680" y2="380" stroke="#7C6D5C" stroke-width="0.9"/>
+<rect x="170" y="176" width="86" height="204" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="1.0"/>
+<text x="213" y="166" font-size="8.6" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">宋书一百</text>
+<rect x="270" y="258" width="86" height="122" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="1.0"/>
+<text x="313" y="248" font-size="8.6" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">南齐书五十九</text>
+<rect x="370" y="266" width="86" height="114" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="1.0"/>
+<text x="413" y="256" font-size="8.6" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">梁书五十六</text>
+<rect x="470" y="306" width="86" height="74" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="1.0"/>
+<text x="513" y="296" font-size="8.6" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">陈书三十六</text>
+<rect x="596" y="220" width="86" height="160" fill="#F7F4EE" stroke="#994433" stroke-width="1.1"/>
+<text x="639" y="210" font-size="8.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">南史八十</text>
+<text x="360" y="406" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">卷减约三分之二　而所载之事反多于旧书</text>
+<text x="380" y="424" font-size="8.2" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">（卷数为通行之数，诸家所记略有出入）</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">数字即其断：八十对二百五十</text>
+</svg>

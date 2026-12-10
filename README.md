@@ -781,4 +781,5 @@
 - [x] 第十二章 一赞（主文·论赞）＋双图 ls14-12-shishi / yili＋人物综述 renwu-xiaozixian
 - [x] 第十三章 一合（主笔·南北分史合于一手）＋双图 ls14-13-shishi / yili＋人物综述 renwu-lishida
 - [x] 第十四章 一互（主笔·南北互见）＋双图 ls14-14-shishi / yili＋人物综述 renwu-xiaobaoyin
-- [ ] 第十五章 一省（主笔·文省事增）
+- [x] 第十五章 一省（主笔·文省事增）＋双图 ls14-15-shishi / yili＋人物综述 renwu-wujun
+- [ ] 第十六章 一讳（主疑·为本朝讳）
