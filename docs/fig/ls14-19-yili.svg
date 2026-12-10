@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 诸王之势：各拥兵而各不救</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="68" y="126" width="164" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="156" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">荆　州</text>
+<text x="150" y="184" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">湘东王绎</text>
+<text x="150" y="212" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">拥兵上游</text>
+<rect x="298" y="126" width="164" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="156" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">益　州</text>
+<text x="380" y="184" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">武陵王纪</text>
+<text x="380" y="212" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">远而不至</text>
+<rect x="528" y="126" width="164" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="610" y="156" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">湘　吴</text>
+<text x="610" y="184" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">诸王与方镇</text>
+<text x="610" y="212" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">自守其境</text>
+<rect x="316" y="270" width="128" height="56" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="292" font-size="9.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">建　康</text>
+<text x="380" y="312" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">待救而不至</text>
+<line x1="150" y1="244" x2="330" y2="266" stroke="#7C6D5C" stroke-width="0.6" stroke-dasharray="4,4"/>
+<line x1="380" y1="244" x2="380" y2="266" stroke="#7C6D5C" stroke-width="0.6" stroke-dasharray="4,4"/>
+<line x1="610" y1="244" x2="430" y2="266" stroke="#7C6D5C" stroke-width="0.6" stroke-dasharray="4,4"/>
+<text x="380" y="352" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">盼台城之陷而己可承其位：救者不急，急者非其利</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">合众而不同欲，则众为累</text>
+</svg>

@@ -791,4 +791,5 @@
 - [x] 第十六章 一讳（主疑·为本朝讳）＋双图 ls14-16-shishi / yili＋人物综述 renwu-xiaoyan
 - [x] 第十七章 一土（主势·京口北府）＋双图 ls14-17-shishi / yili＋人物综述 renwu-tandaoji
 - [x] 第十八章 一河（主势·元嘉北伐）＋双图 ls14-18-shishi / yili＋人物综述 renwu-wangxuanmo
-- [ ] 第十九章 一江（主势·台城之守）
+- [x] 第十九章 一江（主势·台城之守）＋双图 ls14-19-shishi / yili＋人物综述 renwu-liuzhongli
+- [ ] 第二十章 一亡（主势·陈亡之日江左不战）
