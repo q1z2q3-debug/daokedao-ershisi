@@ -684,6 +684,8 @@
 - [x] 人物 杨坚：回链卷十二原页 renwu-yangjian.html（不重出页）
 - [x] 第二章 一尺（主制·大兴城与宇文恺）juan13-02-yichi.html｜双图 ls13-02-shishi、ls13-02-yili
 - [x] 人物综述 宇文恺（五蕴皆空）renwu-yuwenkai.html
+- [x] 第三章 一籍（主制·输籍定样与高颎）juan13-03-yiji.html｜双图 ls13-03-shishi、ls13-03-yili
+- [x] 人物综述 高颎（五蕴皆空）renwu-gaojiong.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
