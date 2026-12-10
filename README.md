@@ -780,6 +780,8 @@
 - [x] 人物综述 王肃 renwu-wangsu.html（原页＋卷十五「后段补记」）
 - [x] 第十七章 一庙（主制·崔光传礼仪志与家庙之立）juan15-17-yimiao.html｜双图 ls15-17-shishi、ls15-17-yili
 - [x] 人物综述 崔光 renwu-cuiguang.html
+- [x] 第十八章 一役（主制·魏本纪食货志与均田力役）juan15-18-yiyi2.html｜双图 ls15-18-shishi、ls15-18-yili
+- [x] 人物综述 李安世 renwu-lianshi.html（原页＋卷十五「后段补记」）
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
