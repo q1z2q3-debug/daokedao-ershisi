@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 四书与一史：簿与传</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="196" y="104" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">四书（簿）</text>
+<text x="564" y="104" font-size="9" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">一史（传）</text>
+<rect x="70" y="120" width="252" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="92" y="140" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">宋书·沈约</text>
+<text x="92" y="158" font-size="8" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">多存诏令，事系于朝</text>
+<line x1="326" y1="144" x2="392" y2="196" stroke="#D6CEBE" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="70" y="182" width="252" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="92" y="202" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">齐书·萧子显</text>
+<text x="92" y="220" font-size="8" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">文繁而体近于簿</text>
+<line x1="326" y1="206" x2="392" y2="196" stroke="#D6CEBE" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="70" y="244" width="252" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="92" y="264" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">梁书·姚察</text>
+<text x="92" y="282" font-size="8" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">疏奏备录，议论冗长</text>
+<line x1="326" y1="268" x2="392" y2="196" stroke="#D6CEBE" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="70" y="306" width="252" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="92" y="326" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">陈书·姚思廉</text>
+<text x="92" y="344" font-size="8" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">篇短而事略</text>
+<line x1="326" y1="330" x2="392" y2="196" stroke="#D6CEBE" stroke-width="0.8" marker-end="url(#ah)"/>
+<rect x="398" y="150" width="292" height="150" fill="#F1ECE0" stroke="#994433" stroke-width="1.2"/>
+<text x="544" y="180" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">南史八十卷</text>
+<text x="544" y="208" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">简　整　活</text>
+<text x="544" y="236" font-size="8.5" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">问答之语多存，使人如见</text>
+<text x="544" y="262" font-size="8.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">失：诏令全文删，政令难征</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">删本非原本之缩，是另一部书</text>
+</svg>
