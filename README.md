@@ -734,3 +734,8 @@
 - [x] 第二十九章 一谱（主笔·周书无志／令狐德棻）＋双图 ls12-29-shishi / yili＋人物综述 renwu-linghudefen
 - [x] 第三十章 令狐德棻叙事（主文·收卷）＋双图 ls12-30-shishi / yili＋人物综述（回链 renwu-linghudefen）
 - [x] 第十二卷总收 juan12-zongshou.html（三十章毕，人物二十六篇）
+
+## 第十四卷 《南史》（v1.0.27）
+
+- [x] 第一章 一志（主体·李大师父子之志）＋双图 ls14-01-shishi / yili＋人物综述 renwu-liyanshou
+- [ ] 第二章 一删（主体·删四书为一史）

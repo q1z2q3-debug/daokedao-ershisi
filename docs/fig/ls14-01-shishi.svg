@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一志之传：立愿、未成、续成</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="100" width="620" height="80" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="96" y="130" font-size="11" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">立愿</text>
+<text x="190" y="130" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">八代分史，不相通贯</text>
+<text x="190" y="154" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">欲删次为南北二史</text>
+<rect x="70" y="214" width="620" height="80" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="96" y="244" font-size="11" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">未成</text>
+<text x="190" y="244" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">大师身没，稿未半</text>
+<text x="190" y="268" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">志常不成于一人之寿</text>
+<rect x="70" y="328" width="620" height="80" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="96" y="358" font-size="11" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">续成</text>
+<text x="190" y="358" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">延寿入唐，得见秘府</text>
+<text x="190" y="382" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">十六年而二史上于朝</text>
+<line x1="380" y1="186" x2="380" y2="212" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="380" y1="300" x2="380" y2="326" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="424" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">志之可传，不在其成，而在其有人</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">志在，则书虽未成而方向已定</text>
+</svg>
