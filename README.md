@@ -800,6 +800,13 @@
 - [x] 人物综述 王叡 renwu-wangrui.html
 - [x] 第二十七章 一酷（主疑·酷吏传与李洪之）juan15-27-yiku.html｜双图 ls15-27-shishi、ls15-27-yili
 - [x] 人物综述 李洪之 renwu-lihongzhi.html
+- [x] 第二十八章 一俗（主文·地理志与郦道元）juan15-28-yisu.html｜双图 ls15-28-shishi、ls15-28-yili
+- [x] 人物综述 郦道元 renwu-lidaoyuan.html
+- [x] 第二十九章 一阙（主疑·序传与魏收）juan15-29-yique.html｜双图 ls15-29-shishi、ls15-29-yili
+- [x] 人物综述 魏收 renwu-weishou.html（原页＋卷十五「后段补记」）
+- [x] 第三十章 一归（主笔·序传与李延寿，卷终）juan15-30-yigui.html｜双图 ls15-30-shishi、ls15-30-yili
+- [x] 人物综述 李延寿 renwu-liyanshou.html（原页＋卷十五「后段补记」）
+- [x] 卷十五《北史》三十章全毕（v1.0.86）
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
