@@ -652,6 +652,8 @@
 - [x] 人物综述 陆令萱（五蕴皆空）renwu-lulingxuan.html
 - [x] 第十八章 一斛（主体·斛律光）juan11-18-yihu.html｜双图 ls11-18-shishi、ls11-18-yili
 - [x] 人物综述 斛律光（五蕴皆空）renwu-hulvguang.html
+- [x] 第十九章 一歌（主文·兰陵王）juan11-19-yige.html｜双图 ls11-19-shishi、ls11-19-yili
+- [x] 人物综述 高长恭（五蕴皆空）renwu-gaochanggong.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
