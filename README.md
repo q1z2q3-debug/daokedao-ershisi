@@ -688,6 +688,8 @@
 - [x] 人物综述 高颎（五蕴皆空）renwu-gaojiong.html
 - [x] 第四章 一简（主制·删繁与苏威）juan13-04-yijian.html｜双图 ls13-04-shishi、ls13-04-yili
 - [x] 人物综述 苏威（五蕴皆空）renwu-suwei.html
+- [x] 第五章 一榜（主体·科举之始与房玄龄）juan13-05-yibang.html｜双图 ls13-05-shishi、ls13-05-yili
+- [x] 人物综述 房玄龄（五蕴皆空）renwu-fangxuanling.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
