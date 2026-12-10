@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#994433"/></marker>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 两改一姓：孝文以汉改胡，西魏以胡赐汉</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="150" y="104" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">北魏孝文（496）</text>
+<text x="610" y="104" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">西魏大统（赐姓）</text>
+<rect x="70" y="124" width="70" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="105" y="146" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">拓跋</text>
+<line x1="141" y1="141" x2="177" y2="141" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="178" y="124" width="70" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="213" y="146" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">元</text>
+<rect x="500" y="124" width="70" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="535" y="146" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">李虎</text>
+<line x1="571" y1="141" x2="607" y2="141" stroke="#994433" stroke-width="0.9" marker-end="url(#ar)"/>
+<rect x="608" y="124" width="70" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="643" y="146" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">大野</text>
+<rect x="70" y="172" width="70" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="105" y="194" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">丘穆陵</text>
+<line x1="141" y1="189" x2="177" y2="189" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="178" y="172" width="70" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="213" y="194" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">穆</text>
+<rect x="500" y="172" width="70" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="535" y="194" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">杨忠</text>
+<line x1="571" y1="189" x2="607" y2="189" stroke="#994433" stroke-width="0.9" marker-end="url(#ar)"/>
+<rect x="608" y="172" width="70" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="643" y="194" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">普六茹</text>
+<rect x="70" y="220" width="70" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="105" y="242" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">步六孤</text>
+<line x1="141" y1="237" x2="177" y2="237" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="178" y="220" width="70" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="213" y="242" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">陆</text>
+<rect x="500" y="220" width="70" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="535" y="242" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">于谨</text>
+<line x1="571" y1="237" x2="607" y2="237" stroke="#994433" stroke-width="0.9" marker-end="url(#ar)"/>
+<rect x="608" y="220" width="70" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="643" y="242" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">万忸于</text>
+<rect x="70" y="268" width="70" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="105" y="290" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">独孤</text>
+<line x1="141" y1="285" x2="177" y2="285" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="178" y="268" width="70" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="213" y="290" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">刘</text>
+<rect x="500" y="268" width="70" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="535" y="290" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">李弼</text>
+<line x1="571" y1="285" x2="607" y2="285" stroke="#994433" stroke-width="0.9" marker-end="url(#ar)"/>
+<rect x="608" y="268" width="70" height="34" fill="#F7F4EE" stroke="#994433" stroke-width="0.9"/>
+<text x="643" y="290" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">徒何</text>
+<text x="380" y="336" font-size="10" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">同为一改：孝文以求「文同」，西魏以求「军同」</text>
+<text x="380" y="360" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">所改者称，所不改者婚媾、语言、葬俗</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">一改而成文，一改而成军；成文者怨，成军者强</text>
+</svg>

@@ -649,4 +649,5 @@
 - [x] 第四章 一诏（主制·六条诏书）＋双图 ls12-04-shishi / yili＋人物综述 renwu-suchuo
 - [x] 第五章 一官（主制·六官）＋双图 ls12-05-shishi / yili＋人物综述 renwu-lubian
 - [x] 第六章 一兵（主制·八柱国十二大将军）＋双图 ls12-06-shishi / yili＋人物综述 renwu-yangzhong
-- [ ] 第七章 一姓（主制·赐姓复姓）
+- [x] 第七章 一姓（主制·赐姓复姓）＋双图 ls12-07-shishi / yili＋人物综述 renwu-lihu
+- [ ] 第八章 一律（主制·大律二十五篇）
