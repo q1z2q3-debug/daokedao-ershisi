@@ -682,6 +682,8 @@
 - [x] 纲目三十章立目 gangmu13.html（v1.0.27）
 - [x] 第一章 一统（主体·隋之统一）juan13-01-yitong.html｜双图 ls13-01-shishi、ls13-01-yili
 - [x] 人物 杨坚：回链卷十二原页 renwu-yangjian.html（不重出页）
+- [x] 第二章 一尺（主制·大兴城与宇文恺）juan13-02-yichi.html｜双图 ls13-02-shishi、ls13-02-yili
+- [x] 人物综述 宇文恺（五蕴皆空）renwu-yuwenkai.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
