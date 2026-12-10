@@ -762,6 +762,12 @@
 - [x] 人物综述 尔朱荣 renwu-erzhurong.html（卷十原页＋卷十五「后段补记」）
 - [x] 第八章 一边（主势·蠕蠕与突厥）juan15-08-yibian.html｜双图 ls15-08-shishi、ls15-08-yili
 - [x] 人物综述 阿那瓌 renwu-anagui.html
+- [x] 第九章 一道（主义·寇谦之与新科）juan15-09-yidao.html｜双图 ls15-09-shishi、ls15-09-yili
+- [x] 人物综述 寇谦之 renwu-kouqianzhi.html
+- [x] 第十章 一像（主事·石窟造像与僧祇）juan15-10-yixiang.html｜双图 ls15-10-shishi、ls15-10-yili
+- [x] 人物综述 昙曜 renwu-tanyao.html（原页＋卷十五「后段补记」）
+- [x] 第十一章 一逸（主文·隐逸传与眭夸）juan15-11-yiyi.html｜双图 ls15-11-shishi、ls15-11-yili
+- [x] 人物综述 眭夸 renwu-kuikua.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
