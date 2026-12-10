@@ -625,3 +625,5 @@
 - [x] 人物综述 封隆之（五蕴皆空）renwu-fenglongzhi.html
 - [x] 第五章 一军（主势·高昂）juan11-05-yijun.html｜双图 ls11-05-shishi、ls11-05-yili
 - [x] 人物综述 高昂（五蕴皆空）renwu-gaoang.html
+- [x] 第六章 一垒（主势·高欢、侯景）juan11-06-yilei.html｜双图 ls11-06-shishi、ls11-06-yili
+- [x] 人物综述 斛律金（五蕴皆空）renwu-hulvjin.html
