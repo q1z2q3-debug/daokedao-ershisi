@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 以传代谱：家传三级</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="210" y="112" width="340" height="52" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="136" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">某族一传：以祖为首</text>
+<text x="380" y="156" font-size="7.6" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">讳　字　乡里　官阀</text>
+<rect x="150" y="196" width="200" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="250" y="226" font-size="9vh" fill="none" font-family="Noto Serif CJK SC, Songti SC, serif"></text>
+<text x="250" y="225" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">子孙附父祖：次第相从</text>
+<rect x="410" y="196" width="200" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="510" y="225" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">兄弟以次相从</text>
+<line x1="250" y1="166" x2="250" y2="192" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="510" y1="166" x2="510" y2="192" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="280" y="278" width="200" height="48" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="380" y="307" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">败者亦附，恶属于族</text>
+<line x1="380" y1="246" x2="380" y2="274" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="358" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">传之次即其谱：谱属于族，而非属于一代</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">系得其伦，则虽无表而谱在</text>
+</svg>
