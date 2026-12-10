@@ -728,6 +728,8 @@
 - [x] 人物综述 牛弘（五蕴皆空）renwu-niuhong.html
 - [x] 第二十四章 一地（主制·西域图记与裴矩）juan13-24-yidi.html｜双图 ls13-24-shishi、ls13-24-yili
 - [x] 人物综述 裴矩（五蕴皆空）renwu-peiju.html
+- [x] 第二十五章 一货（主制·钱法与苏孝慈）juan13-25-yihuo.html｜双图 ls13-25-shishi、ls13-25-yili
+- [x] 人物综述 苏孝慈（五蕴皆空）renwu-suxiaoci.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
