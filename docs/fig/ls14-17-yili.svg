@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 四代起兵之地：京口—武进—襄阳—岭南</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="68" y="126" width="164" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="154" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">宋</text>
+<text x="150" y="182" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">刘裕　京口</text>
+<text x="150" y="208" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">北府之众</text>
+<rect x="298" y="126" width="164" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="154" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">齐</text>
+<text x="380" y="182" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">萧道成　武进</text>
+<text x="380" y="208" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">南徐州境</text>
+<rect x="528" y="126" width="164" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="610" y="154" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">梁</text>
+<text x="610" y="182" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">萧衍　襄阳</text>
+<text x="610" y="208" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">雍州之兵</text>
+<rect x="452" y="264" width="216" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="560" y="290" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">陈</text>
+<text x="560" y="314" font-size="8.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">陈霸先　岭南　始兴之众</text>
+<line x1="600" y1="244" x2="580" y2="260" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="358" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">地之移，即势之移：京口重则权臣出京口，襄阳重则权臣出襄阳</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">地一易，则依之者亦易</text>
+</svg>
