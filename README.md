@@ -672,6 +672,8 @@
 - [x] 人物综述 李德林（五蕴皆空）renwu-lidelin.html
 - [x] 第二十八章 一儒（主文·颜之推在齐）juan11-28-yiru.html｜双图 ls11-28-shishi、ls11-28-yili
 - [x] 人物综述 颜之推（原页补「在齐之业」，v0.9.107）renwu-yanzhitui.html
+- [x] 第二十九章 一耨（主文·《齐民要术》）juan11-29-yinou.html｜双图 ls11-29-shishi、ls11-29-yili
+- [x] 人物综述 贾思勰（五蕴皆空）renwu-jiasixie.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
