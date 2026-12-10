@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 三势与三制</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="108" width="270" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="92" y="134" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">近侍</text>
+<text x="92" y="156" font-size="9" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">见其所不见</text>
+<text x="318" y="134" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">近则详</text>
+<rect x="70" y="196" width="270" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="92" y="222" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">公藏</text>
+<text x="92" y="244" font-size="9" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">记送史阁</text>
+<text x="318" y="222" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">私者易改</text>
+<rect x="70" y="284" width="270" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="92" y="310" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">后论</text>
+<text x="92" y="332" font-size="9" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">当时不争</text>
+<text x="318" y="310" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">威在其后</text>
+<rect x="420" y="108" width="270" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="442" y="134" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">起居注</text>
+<text x="442" y="156" font-size="9" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">日注月录岁编</text>
+<text x="668" y="134" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">事无漏</text>
+<rect x="420" y="196" width="270" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="442" y="222" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">送阁</text>
+<text x="442" y="244" font-size="9" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">记成而送有考</text>
+<text x="668" y="222" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">事可稽</text>
+<rect x="420" y="284" width="270" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="442" y="310" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">监修</text>
+<text x="442" y="332" font-size="9" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">大臣总裁</text>
+<text x="668" y="310" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">史易被削</text>
+<text x="380" y="98" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">势</text>
+<text x="555" y="98" font-size="8.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">制</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">记事者不隐，则人主有所畏</text>
+</svg>
