@@ -660,6 +660,8 @@
 - [x] 人物综述 高纬（五蕴皆空）renwu-gaowei.html
 - [x] 第二十二章 一臂（主疑·冯小怜）juan11-22-yibi.html｜双图 ls11-22-shishi、ls11-22-yili
 - [x] 人物综述 冯小怜（五蕴皆空）renwu-fengxiaolian.html
+- [x] 第二十三章 一坑（主笔·文宣之酷）juan11-23-yikeng.html｜双图 ls11-23-shishi、ls11-23-yili
+- [x] 人物综述 高洋（五蕴皆空）renwu-gaoyang.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
