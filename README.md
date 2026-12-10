@@ -632,6 +632,8 @@
 - [x] 人物综述 高澄（五蕴皆空）renwu-gaocheng.html
 - [x] 第八章 一刃（主事·兰京之变）juan11-08-yiren.html｜双图 ls11-08-shishi、ls11-08-yili
 - [x] 人物综述 陈元康（五蕴皆空）renwu-chenyuankang.html
+- [x] 第九章 一秤（主体·高洋受禅）juan11-09-yicheng.html｜双图 ls11-09-shishi、ls11-09-yili
+- [x] 人物综述 徐之才（五蕴皆空）renwu-xuzhicai.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
