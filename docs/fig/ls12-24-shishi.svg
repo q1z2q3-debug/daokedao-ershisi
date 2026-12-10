@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一域之式：五者具则一域可读</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="40" y="96" width="112" height="100" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="96" y="122" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">方位</text>
+<text x="96" y="146" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">在某方几里</text>
+<text x="96" y="174" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">先立其图</text>
+<rect x="190" y="96" width="112" height="100" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="246" y="122" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">山川</text>
+<text x="246" y="146" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">水、山、道</text>
+<text x="246" y="174" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">次识其形</text>
+<rect x="340" y="96" width="112" height="100" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="396" y="122" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">物产</text>
+<text x="396" y="146" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">珠玉马香</text>
+<text x="396" y="174" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以物记域</text>
+<rect x="490" y="96" width="112" height="100" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="546" y="122" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">风俗</text>
+<text x="546" y="146" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">婚葬衣食</text>
+<text x="546" y="174" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以俗写人</text>
+<rect x="612" y="96" width="112" height="100" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="668" y="122" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">贡使</text>
+<text x="668" y="146" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">几岁一至</text>
+<text x="668" y="174" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以贡记往来</text>
+<line x1="153" y1="144" x2="187" y2="144" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="303" y1="144" x2="337" y2="144" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="453" y1="144" x2="487" y2="144" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="603" y1="144" x2="637" y2="144" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="60" y1="226" x2="700" y2="226" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="262" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">商</text>
+<text x="112" y="262" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">胡商往来，道路不绝</text>
+<text x="440" y="262" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">道通则域通</text>
+<text x="96" y="310" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">婚</text>
+<text x="112" y="310" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">纳突厥之女为后</text>
+<text x="440" y="310" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">以外易内，界渐虚</text>
+<text x="96" y="358" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">贡</text>
+<text x="112" y="358" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">几岁一至</text>
+<text x="440" y="358" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">贡绝则域为虚名</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">界可画，往来不可画</text>
+</svg>

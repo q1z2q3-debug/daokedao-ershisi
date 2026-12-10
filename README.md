@@ -708,4 +708,5 @@
 - [x] 第二十一章 一赋（主文·庾信与《哀江南赋》）＋双图 ls12-21-shishi / yili＋人物综述 renwu-yuxin
 - [x] 第二十二章 一碑（主文·王褒与碑颂之文）＋双图 ls12-22-shishi / yili＋回链 renwu-wangbao 再读
 - [x] 第二十三章 一技（主文·艺术传）＋双图 ls12-23-shishi / yili＋人物综述 renwu-yaosengyuan
-- [ ] 第二十四章 一域（主文·异域传）
+- [x] 第二十四章 一域（主文·异域传）＋双图 ls12-24-shishi / yili＋人物综述 renwu-ashina
+- [ ] 第二十五章 一儒（主文·儒林传）

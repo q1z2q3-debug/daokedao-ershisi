@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 一域方位：东北、北、西</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="380" y="96" width="120" height="50" fill="#F7F4EE" stroke="#994433" stroke-width="1.4"/>
+<text x="440" y="127" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">周</text>
+<text x="600" y="140" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">东北 · 高丽 百济</text>
+<text x="600" y="166" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">隔海、隔江，贡使不绝</text>
+<line x1="504" y1="121" x2="548" y2="121" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="440" y="212" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">北 · 蠕蠕 突厥</text>
+<text x="440" y="238" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">控弦数十万，周齐皆结之</text>
+<line x1="440" y1="152" x2="440" y2="182" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="194" y="121" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">西 · 吐谷浑 高昌 龟兹 于阗</text>
+<text x="194" y="147" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">更西则粟特、波斯</text>
+<line x1="376" y1="116" x2="316" y2="116" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="300" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">域外之力入于域内之争，则域之界渐虚</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">以疆界读之则见其异，以往来读之则见其同</text>
+</svg>
