@@ -692,6 +692,8 @@
 - [x] 人物综述 房玄龄（五蕴皆空）renwu-fangxuanling.html
 - [x] 第六章 一仓（主制·义仓与长孙平）juan13-06-yicang.html｜双图 ls13-06-shishi、ls13-06-yili
 - [x] 人物综述 长孙平（五蕴皆空）renwu-zhangsunping.html
+- [x] 第七章 一渠（主制·运河与阎毗）juan13-07-yiqu.html｜双图 ls13-07-shishi、ls13-07-yili
+- [x] 人物综述 阎毗（五蕴皆空）renwu-yanpi.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
