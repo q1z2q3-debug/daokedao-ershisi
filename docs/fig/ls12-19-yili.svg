@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 内溃三处：赏、官、期</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="86" y="92" width="270" height="180" fill="#F7F4EE" stroke="#994433" stroke-width="1.3"/>
+<text x="221" y="118" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">齐之三失</text>
+<text x="221" y="148" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">赏滥：士不劝</text>
+<text x="221" y="174" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">官卖：吏不廉</text>
+<text x="221" y="200" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">期失：兵不整</text>
+<rect x="404" y="92" width="270" height="180" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="539" y="118" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">周之三得</text>
+<text x="539" y="148" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">赏有常：士知劝</text>
+<text x="539" y="174" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">官有制：吏知守</text>
+<text x="539" y="200" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">兵属府：将不私其众</text>
+<text x="380" y="300" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">上下同欲者胜；三不同欲，则虽众必溃</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">内可使，则败可复</text>
+</svg>
