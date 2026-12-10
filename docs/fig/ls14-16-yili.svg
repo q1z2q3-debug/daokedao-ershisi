@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 讳即是迹：原文—改字—异文</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="96" y="140" width="140" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="166" y="168" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">原文</text>
+<text x="166" y="196" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">讳字在文</text>
+<text x="166" y="222" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">今不可见</text>
+<rect x="300" y="140" width="140" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="370" y="168" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">改字</text>
+<text x="370" y="196" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">易以他字</text>
+<text x="370" y="222" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">讳行于笔端</text>
+<rect x="504" y="140" width="140" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="574" y="168" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">异文</text>
+<text x="574" y="196" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">两本相校</text>
+<text x="574" y="222" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">痕由此可复</text>
+<line x1="238" y1="192" x2="294" y2="192" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="442" y1="192" x2="498" y2="192" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="292" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">讳本为隐，而其隐反成迹：略者示其重，改者留其痕</text>
+<text x="380" y="324" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">故古书之讳，后人可据以复其原、考其时</text>
+<text x="380" y="368" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">读史之难，正在此一转身：护之至处，恰是迹之显处</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">所不书者，正以其不书而见</text>
+</svg>
