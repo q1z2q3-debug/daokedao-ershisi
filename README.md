@@ -603,3 +603,9 @@
 - [x] 第二十八章 郡国志（主体，彪志，刘昭注补）juan3-28-junguozhi.html
 - [x] 第二十九章 百官志（主体，彪志，刘昭注补）juan3-29-baiguanzhi.html
 - [x] 第三十章 狱中与诸甥侄书（主义，收卷，章末第三卷总收）juan3-30-yuzhongshu.html
+
+## 第十一卷《北齐书》
+
+- [x] 纲目 30 章 gangmu11.html
+- [x] 第一章 一镇（主体·高欢）juan11-01-yizhen.html
+- [x] 人物综述 高欢（五蕴皆空）renwu-gaohuan.html
