@@ -646,6 +646,8 @@
 - [x] 人物综述 魏收（五蕴皆空）renwu-weishou.html
 - [x] 第十五章 一赋（主文·邢卲）juan11-15-yifu.html｜双图 ls11-15-shishi、ls11-15-yili
 - [x] 人物综述 邢卲（五蕴皆空）renwu-xingshao.html
+- [x] 第十六章 一眼（主疑·祖珽）juan11-16-yiyan.html｜双图 ls11-16-shishi、ls11-16-yili
+- [x] 人物综述 祖珽（五蕴皆空）renwu-zuting.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
