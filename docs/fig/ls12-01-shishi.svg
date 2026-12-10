@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一戍之路：籍—众—军—地—朔</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="22" y="96" width="112" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="78" y="122" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">武川</text>
+<text x="78" y="144" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">籍</text>
+<text x="78" y="162" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">523 六镇叛</text>
+<rect x="158" y="96" width="112" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="214" y="122" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">葛荣</text>
+<text x="214" y="144" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">众</text>
+<text x="214" y="162" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">526 属葛荣</text>
+<rect x="294" y="96" width="112" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="350" y="122" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">晋阳</text>
+<text x="350" y="144" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">军</text>
+<text x="350" y="162" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">528 滏口</text>
+<rect x="430" y="96" width="112" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="486" y="122" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">夏州</text>
+<text x="486" y="144" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">地</text>
+<text x="486" y="162" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">530 从岳西讨</text>
+<rect x="566" y="96" width="112" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="622" y="122" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">关陇</text>
+<text x="622" y="144" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">朔</text>
+<text x="622" y="162" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">534 岳死·孝武西奔</text>
+<line x1="136" y1="132" x2="190" y2="132" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="272" y1="132" x2="326" y2="132" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="408" y1="132" x2="462" y2="132" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="544" y1="132" x2="598" y2="132" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="78" y="196" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">武川陷，籍散</text>
+<text x="214" y="196" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">众百万而无部伍</text>
+<text x="350" y="196" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">尔朱破荣，泰徙晋阳</text>
+<text x="486" y="196" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一州之授，始有地</text>
+<text x="622" y="196" font-size="8.5" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">众推为主，奉帝入关</text>
+<line x1="60" y1="238" x2="700" y2="238" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="266" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">所失</text>
+<text x="120" y="266" font-size="11" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">六镇之籍</text>
+<text x="300" y="266" font-size="9" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">籍散则人散，人散则无所归</text>
+<text x="96" y="308" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">所得</text>
+<text x="120" y="308" font-size="11" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">关陇之众</text>
+<text x="300" y="308" font-size="9" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">众无所归，归者为主</text>
+<text x="96" y="350" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">所借</text>
+<text x="120" y="350" font-size="11" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">尔朱之军</text>
+<text x="300" y="350" font-size="9" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">借人之军，军不尽为己有</text>
+<text x="96" y="392" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">所奉</text>
+<text x="120" y="392" font-size="11" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">魏之正朔</text>
+<text x="300" y="392" font-size="9" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">正朔在关，一隅可言「统」</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">起于行伍者，不以门第为身；身属于籍，籍散而后身为「众」</text>
+</svg>
