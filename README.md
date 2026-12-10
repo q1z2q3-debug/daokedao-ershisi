@@ -668,6 +668,8 @@
 - [x] 人物综述 任城王高湝（五蕴皆空）renwu-gaojie.html
 - [x] 第二十六章 一降（主事·齐亡诸臣）juan11-26-yijiang.html｜双图 ls11-26-shishi、ls11-26-yili
 - [x] 人物综述 独孤永业（五蕴皆空）renwu-duoluyongye.html
+- [x] 第二十七章 一谱（主笔·《北齐书》家传）juan11-27-yipu.html｜双图 ls11-27-shishi、ls11-27-yili
+- [x] 人物综述 李德林（五蕴皆空）renwu-lidelin.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
