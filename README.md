@@ -782,6 +782,8 @@
 - [x] 人物综述 崔光 renwu-cuiguang.html
 - [x] 第十八章 一役（主制·魏本纪食货志与均田力役）juan15-18-yiyi2.html｜双图 ls15-18-shishi、ls15-18-yili
 - [x] 人物综述 李安世 renwu-lianshi.html（原页＋卷十五「后段补记」）
+- [x] 第十九章 一聘（主制·李谐传与南北交聘）juan15-19-yipin.html｜双图 ls15-19-shishi、ls15-19-yili
+- [x] 人物综述 李谐 renwu-lixie.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
