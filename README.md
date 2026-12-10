@@ -758,6 +758,8 @@
 - [x] 人物综述 李元忠 renwu-liyuanzhong.html
 - [x] 第六章 一燧（主事·烽燧与边戍）juan15-06-yisui.html｜双图 ls15-06-shishi、ls15-06-yili
 - [x] 人物综述 源贺 renwu-yuanhe.html
+- [x] 第七章 一马（主势·河曲之马与尔朱）juan15-07-yima.html｜双图 ls15-07-shishi、ls15-07-yili
+- [x] 人物综述 尔朱荣 renwu-erzhurong.html（卷十原页＋卷十五「后段补记」）
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
