@@ -826,4 +826,6 @@
 - [x] 第二十七章 一疑（主疑·纪年与增删）＋双图 ls14-27-shishi / yili＋人物综述 renwu-wujun2
 - [x] 第二十八章 一石（主笔·碑志石刻）＋双图 ls14-28-shishi / yili＋人物综述 renwu-taohongjing
 - [x] 第二十九章 一谱（主笔·无志无表）＋双图 ls14-29-shishi / yili＋人物综述 renwu-wangjian2
-- [ ] 第三十章 李延寿叙事（主文·收卷）
+- [x] 第三十章 李延寿叙事（主文·收卷）＋双图 ls14-30-shishi / yili＋人物综述 renwu-linghudefen
+
+**第十四卷《南史》全卷三十章毕（v1.0.27）**
