@@ -642,6 +642,8 @@
 - [x] 人物综述 僧稠（五蕴皆空）renwu-sengchou.html
 - [x] 第十三章 一谏（主疑·杨愔）juan11-13-yijian.html｜双图 ls11-13-shishi、ls11-13-yili
 - [x] 人物综述 杨愔（五蕴皆空）renwu-yangyin.html
+- [x] 第十四章 一史（主笔·魏收《魏书》）juan11-14-yishi.html｜双图 ls11-14-shishi、ls11-14-yili
+- [x] 人物综述 魏收（五蕴皆空）renwu-weishou.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
