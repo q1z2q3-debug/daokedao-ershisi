@@ -748,6 +748,8 @@
 - [x] 纲目 gangmu15.html（三十章立目，v1.0.57）
 - [x] 第一章 一系（主体·四朝相接与《北史》之序）juan15-01-yixi.html｜双图 ls15-01-shishi、ls15-01-yili
 - [x] 人物综述 李延寿 renwu-liyanshou.html（一人一页，卷十五用「后段补记」归入原页，不重出）
+- [x] 第二章 一望（主制·四姓与郡望）juan15-02-yiwang.html｜双图 ls15-02-shishi、ls15-02-yili
+- [x] 人物综述 崔浩 renwu-cuihao.html（卷十原页＋卷十五「后段补记」）
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
