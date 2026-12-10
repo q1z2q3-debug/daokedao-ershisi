@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一碑之式：四段成篇</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="40" y="100" width="112" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="96" y="126" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">一 · 世系</text>
+<text x="96" y="150" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">某氏某郡</text>
+<text x="96" y="176" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">先世、父祖、爵里</text>
+<text x="96" y="198" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif"></text>
+<rect x="190" y="100" width="112" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="246" y="126" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">二 · 行事</text>
+<text x="246" y="150" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">历官次第</text>
+<text x="246" y="176" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">起家、迁转、卒葬</text>
+<text x="246" y="198" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif"></text>
+<rect x="340" y="100" width="112" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="396" y="126" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">三 · 功德</text>
+<text x="396" y="150" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">治绩与战</text>
+<text x="396" y="176" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">子孙所请，未必尽实</text>
+<text x="396" y="198" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif"></text>
+<rect x="490" y="100" width="112" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="546" y="126" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">四 · 颂辞</text>
+<text x="546" y="150" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">铭曰铭曰</text>
+<text x="546" y="176" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">四言有韵，以尽哀荣</text>
+<text x="546" y="198" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif"></text>
+<line x1="153" y1="155" x2="187" y2="155" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="303" y1="155" x2="337" y2="155" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="453" y1="155" x2="487" y2="155" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="60" y1="240" x2="700" y2="240" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="276" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">式</text>
+<text x="112" y="276" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">式定则庸手亦能成篇</text>
+<text x="420" y="276" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">式破则有才者亦难入石</text>
+<text x="96" y="320" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">石</text>
+<text x="112" y="320" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">文附于石，而后能过百年</text>
+<text x="420" y="320" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">石磨则形亡</text>
+<text x="96" y="364" font-size="10" fill="#994433" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">集</text>
+<text x="112" y="364" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">碑亡而文存于集</text>
+<text x="420" y="364" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">文之传终不赖石</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">石可磨，文不可磨</text>
+</svg>

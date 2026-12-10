@@ -698,4 +698,5 @@
 - [x] 第十九章 一齐（主势·建德灭齐）＋双图 ls12-19-shishi / yili＋人物综述 renwu-gaowei
 - [x] 第二十章 一禅（主制·禅代之礼）＋双图 ls12-20-shishi / yili＋人物综述 renwu-yangjian
 - [x] 第二十一章 一赋（主文·庾信与《哀江南赋》）＋双图 ls12-21-shishi / yili＋人物综述 renwu-yuxin
-- [ ] 第二十二章 一碑（主文·王褒）
+- [x] 第二十二章 一碑（主文·王褒与碑颂之文）＋双图 ls12-22-shishi / yili＋回链 renwu-wangbao 再读
+- [ ] 第二十三章 一技（主文·艺术传）
