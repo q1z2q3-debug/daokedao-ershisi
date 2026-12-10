@@ -670,6 +670,8 @@
 - [x] 人物综述 独孤永业（五蕴皆空）renwu-duoluyongye.html
 - [x] 第二十七章 一谱（主笔·《北齐书》家传）juan11-27-yipu.html｜双图 ls11-27-shishi、ls11-27-yili
 - [x] 人物综述 李德林（五蕴皆空）renwu-lidelin.html
+- [x] 第二十八章 一儒（主文·颜之推在齐）juan11-28-yiru.html｜双图 ls11-28-shishi、ls11-28-yili
+- [x] 人物综述 颜之推（原页补「在齐之业」，v0.9.107）renwu-yanzhitui.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
