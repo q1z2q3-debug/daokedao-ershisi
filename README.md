@@ -677,4 +677,5 @@
 - [x] 第十二章 一山（主势·邙山之败与府兵之改）＋双图 ls12-12-shishi / yili＋回链 renwu-yuwentai 再读
 - [x] 第十三章 一壁（主事·韦孝宽守玉壁）＋双图 ls12-13-shishi / yili＋人物综述 renwu-weixiaokuan
 - [x] 第十四章 一佛（主义·建德毁佛）＋双图 ls12-14-shishi / yili＋人物综述 renwu-yuwenyong
-- [ ] 第十五章 一庄（主疑·宇文护杀君与晋荡公）
+- [x] 第十五章 一庄（主疑·晋荡公护与三君之死）＋双图 ls12-15-shishi / yili＋人物综述 renwu-yuwenhu
+- [ ] 第十六章 一柱（主体·独孤信）
