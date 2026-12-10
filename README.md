@@ -760,6 +760,8 @@
 - [x] 人物综述 源贺 renwu-yuanhe.html
 - [x] 第七章 一马（主势·河曲之马与尔朱）juan15-07-yima.html｜双图 ls15-07-shishi、ls15-07-yili
 - [x] 人物综述 尔朱荣 renwu-erzhurong.html（卷十原页＋卷十五「后段补记」）
+- [x] 第八章 一边（主势·蠕蠕与突厥）juan15-08-yibian.html｜双图 ls15-08-shishi、ls15-08-yili
+- [x] 人物综述 阿那瓌 renwu-anagui.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
