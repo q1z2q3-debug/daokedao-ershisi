@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 三类疑：纪年·增事·删事</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="49" y="126" width="182" height="122" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="140" y="156" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">纪年之移</text>
+<text x="140" y="188" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">同一事二书异年</text>
+<text x="140" y="216" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以族为准则年移</text>
+<rect x="289" y="126" width="182" height="122" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="156" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">增事无源</text>
+<text x="380" y="188" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">旧书所无之事</text>
+<text x="380" y="216" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">取而不著其出</text>
+<rect x="529" y="126" width="182" height="122" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="620" y="156" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">删事失要</text>
+<text x="620" y="188" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">删辞以省文</text>
+<text x="620" y="216" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">要失则事不可解</text>
+<text x="380" y="284" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">非攻其失，是标其界：界标则可信者自明</text>
+<line x1="60" y1="312" x2="700" y2="312" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="342" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">校</text>
+<text x="138" y="342" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">以宋书齐书梁书陈书校其纪年，以他家之纪校其增事</text>
+<text x="96" y="380" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">阙</text>
+<text x="138" y="380" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">校之不得则阙之：不以疑为断，亦不以断掩疑</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">尽信书，则不如无书</text>
+</svg>
