@@ -642,4 +642,5 @@
 - [x] 第一章 一戍（主体·宇文泰起武川）＋双图 ls12-01-shishi / yili＋人物综述回链 renwu-yuwentai
 - [x] 第二章 一岳（主疑·贺拔岳之死）＋双图 ls12-02-shishi / yili＋人物综述 renwu-hebayue
 - [x] 第三章 一檄（主势·一檄入关）＋双图 ls12-03-shishi / yili＋人物综述 renwu-libi
-- [ ] 第四章 一诏（主制·六条诏书）
+- [x] 第四章 一诏（主制·六条诏书）＋双图 ls12-04-shishi / yili＋人物综述 renwu-suchuo
+- [ ] 第五章 一官（主制·六官）

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 教与数：诏以教人，籍以核人</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="104" width="280" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="210" y="132" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">教 · 六条</text>
+<text x="210" y="160" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">先治心、敦教化：言「当如何」</text>
+<text x="210" y="184" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不著罪条：教不倚刑</text>
+<text x="210" y="208" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">行之于「诵」：百司习诵</text>
+<rect x="410" y="104" width="280" height="126" fill="#F7F4EE" stroke="#994433" stroke-width="1.3"/>
+<text x="550" y="132" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">数 · 计帐</text>
+<text x="550" y="160" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">户籍、租调、狱讼皆有籍</text>
+<text x="550" y="184" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">有籍则可核，可核则吏不欺</text>
+<text x="550" y="208" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">系之于「考」：非通者不得居官</text>
+<line x1="210" y1="234" x2="330" y2="278" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="550" y1="234" x2="430" y2="278" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="250" y="282" width="260" height="52" fill="#F7F4EE" stroke="#994433" stroke-width="1.3"/>
+<text x="380" y="314" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">关陇之治</text>
+<text x="380" y="362" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">有教无数则虚，有数无教则酷</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">教先于刑，数先于政</text>
+</svg>

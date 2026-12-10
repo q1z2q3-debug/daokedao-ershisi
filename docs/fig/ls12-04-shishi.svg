@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一诏之序：六条自「心」至「役」</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="110" y="84" width="180" height="46" fill="#F7F4EE" stroke="#994433" stroke-width="1.3"/>
+<text x="200" y="114" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">一　先治心</text>
+<text x="312" y="106" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">治民者先治己心</text>
+<text x="312" y="124" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">教之所起</text>
+<line x1="200" y1="130" x2="200" y2="140" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="110" y="142" width="180" height="46" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="172" font-size="12" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">二　敦教化</text>
+<text x="312" y="164" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">教化先于刑罚</text>
+<text x="312" y="182" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">教之所行</text>
+<line x1="200" y1="188" x2="200" y2="198" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="110" y="200" width="180" height="46" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="230" font-size="12" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">三　尽地利</text>
+<text x="312" y="222" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">地无遗利，农无废时</text>
+<text x="312" y="240" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">数之所出</text>
+<line x1="200" y1="246" x2="200" y2="256" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="110" y="258" width="180" height="46" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="288" font-size="12" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">四　擢贤良</text>
+<text x="312" y="280" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">选官不以门，以能</text>
+<text x="312" y="298" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">制之所系</text>
+<line x1="200" y1="304" x2="200" y2="314" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="110" y="316" width="180" height="46" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="346" font-size="12" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">五　恤狱讼</text>
+<text x="312" y="338" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">狱者人命所系</text>
+<text x="312" y="356" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">数之所核</text>
+<line x1="200" y1="362" x2="200" y2="372" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="110" y="374" width="180" height="46" fill="#F7F4EE" stroke="#994433" stroke-width="1.3"/>
+<text x="200" y="404" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">六　均赋役</text>
+<text x="312" y="396" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">役均则民安</text>
+<text x="312" y="414" font-size="8.5" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">数之所归</text>
+<text x="380" y="470" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">六条非六事，是一事之六面：先正其心，而后正其数</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+</svg>
