@@ -628,3 +628,5 @@
 - [x] 人物综述 高昂（五蕴皆空）renwu-gaoang.html
 - [x] 第六章 一垒（主势·高欢、侯景）juan11-06-yilei.html｜双图 ls11-06-shishi、ls11-06-yili
 - [x] 人物综述 斛律金（五蕴皆空）renwu-hulvjin.html
+- [x] 第七章 一簿（主体·高澄）juan11-07-yibu.html｜双图 ls11-07-shishi、ls11-07-yili
+- [x] 人物综述 高澄（五蕴皆空）renwu-gaocheng.html
