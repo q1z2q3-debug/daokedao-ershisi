@@ -773,4 +773,5 @@
 - [x] 第十章 一孝（主文·孝义传）＋双图 ls14-10-shishi / yili＋人物综述 renwu-guoyuanping
 - [x] 第十一章 一夷（主文·夷貊传）＋双图 ls14-11-shishi / yili＋人物综述 renwu-qiaochenru
 - [x] 第十二章 一赞（主文·论赞）＋双图 ls14-12-shishi / yili＋人物综述 renwu-xiaozixian
-- [ ] 第十三章 一合（主笔·南北分史合于一手）
+- [x] 第十三章 一合（主笔·南北分史合于一手）＋双图 ls14-13-shishi / yili＋人物综述 renwu-lishida
+- [ ] 第十四章 一互（主笔·南北互见）
