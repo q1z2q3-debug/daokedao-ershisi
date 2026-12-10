@@ -722,6 +722,8 @@
 - [x] 人物综述 长孙无忌（五蕴皆空）renwu-zhangsunwuji.html
 - [x] 第二十一章 一乐（主制·开皇乐议与何妥）juan13-21-yiyue.html｜双图 ls13-21-shishi、ls13-21-yili
 - [x] 人物综述 何妥（五蕴皆空）renwu-hetuo.html
+- [x] 第二十二章 一历（主制·皇极历与刘焯）juan13-22-yili.html｜双图 ls13-22-shishi、ls13-22-yili
+- [x] 人物综述 刘焯（五蕴皆空）renwu-liuzhuo.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
