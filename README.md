@@ -674,6 +674,9 @@
 - [x] 人物综述 颜之推（原页补「在齐之业」，v0.9.107）renwu-yanzhitui.html
 - [x] 第二十九章 一耨（主文·《齐民要术》）juan11-29-yinou.html｜双图 ls11-29-shishi、ls11-29-yili
 - [x] 人物综述 贾思勰（五蕴皆空）renwu-jiasixie.html
+- [x] 第三十章 李百药叙事（主文·收卷）juan11-30-narr.html｜双图 ls11-30-shishi、ls11-30-yili
+- [x] 人物综述 李百药（五蕴皆空）renwu-libaiyao.html
+- [x] **第十一卷《北齐书》三十章全成（v1.0.48）**
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
