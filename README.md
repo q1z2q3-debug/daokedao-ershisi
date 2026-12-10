@@ -694,6 +694,8 @@
 - [x] 人物综述 长孙平（五蕴皆空）renwu-zhangsunping.html
 - [x] 第七章 一渠（主制·运河与阎毗）juan13-07-yiqu.html｜双图 ls13-07-shishi、ls13-07-yili
 - [x] 人物综述 阎毗（五蕴皆空）renwu-yanpi.html
+- [x] 第八章 一柱（主势·长孙晟与突厥）juan13-08-yizhu.html｜双图 ls13-08-shishi、ls13-08-yili
+- [x] 人物综述 长孙晟（五蕴皆空）renwu-zhangsunsheng.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
