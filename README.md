@@ -758,4 +758,5 @@
 - [x] 第五章 一弑（主事·少主之废与弑）＋双图 ls14-05-shishi / yili＋人物综述 renwu-xuxianzhi
 - [x] 第六章 一降（主事·陈后主出降）＋双图 ls14-06-shishi / yili＋人物综述 renwu-chenshubao
 - [x] 第七章 一诗（主文·陶潜与谢灵运）＋双图 ls14-07-shishi / yili＋人物综述 renwu-taoqian
-- [ ] 第八章 一文（主文·颜延之与江淹）
+- [x] 第八章 一文（主文·颜延之与江淹）＋双图 ls14-08-shishi / yili＋人物综述 renwu-jiangyan
+- [ ] 第九章 一隐（主文·隐逸传）
