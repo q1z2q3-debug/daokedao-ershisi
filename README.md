@@ -738,6 +738,10 @@
 - [x] 人物综述 薛道衡（五蕴皆空）renwu-xuedaoheng.html
 - [x] 第二十九章 一儒（主文·太学与刘炫）juan13-29-yiru.html｜双图 ls13-29-shishi、ls13-29-yili
 - [x] 人物综述 刘炫（五蕴皆空）renwu-liuxuan.html
+- [x] 第三十章 魏征叙事（主笔·史论与谏疏，卷终）juan13-30-weizheng-xushi.html｜双图 ls13-30-shishi、ls13-30-yili
+- [x] 人物综述 魏征（五蕴皆空）renwu-weizheng.html
+
+第十三卷《隋书》三十章全毕（v1.0.56）。
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
