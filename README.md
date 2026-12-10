@@ -812,4 +812,5 @@
 - [x] 第二十一章 一官（主制·侨置官号）＋双图 ls14-21-shishi / yili＋人物综述 renwu-shenyue
 - [x] 第二十二章 一籍（主制·土断）＋双图 ls14-22-shishi / yili＋人物综述 renwu-yuwanzhi
 - [x] 第二十三章 一税（主制·户调百役）＋双图 ls14-23-shishi / yili＋人物综述 renwu-xiaoziliang
-- [ ] 第二十四章 一律（主制·南朝律）
+- [x] 第二十四章 一律（主制·南朝律）＋双图 ls14-24-shishi / yili＋人物综述 renwu-caifadu
+- [ ] 第二十五章 一学（主制·国学四学）

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 八议与官当：门内之刑</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="120" width="200" height="70" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="170" y="150" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">士族　有官有资</text>
+<text x="170" y="174" font-size="7.8" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">八议　官当　赎</text>
+<rect x="490" y="120" width="200" height="70" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="590" y="150" font-size="10.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">庶人　无官无财</text>
+<text x="590" y="174" font-size="7.8" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">依律本条</text>
+<line x1="170" y1="196" x2="170" y2="242" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="590" y1="196" x2="590" y2="242" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="70" y="246" width="200" height="66" fill="#F7F4EE" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="170" y="274" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">议减　当抵　财赎</text>
+<text x="170" y="296" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">刑可移于阶与财</text>
+<rect x="490" y="246" width="200" height="66" fill="#F7F4EE" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="590" y="274" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">加杖　徒　流</text>
+<text x="590" y="296" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">刑止于身</text>
+<text x="380" y="222" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">同一罪　两路径</text>
+<text x="380" y="344" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">八议在律，则律非尽平；不平而书之于律，则不平为法</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">律之善，在使人知所避</text>
+</svg>
