@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">图二 · 一事两书：同一事，裂为两辞</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="150" y="116" width="190" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="245" y="146" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">西　持「帝」</text>
+<text x="245" y="172" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">长安｜宇文泰</text>
+<text x="245" y="194" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名在「旧京」</text>
+<rect x="400" y="116" width="200" height="104" fill="#F7F4EE" stroke="#994433" stroke-width="1.3"/>
+<text x="500" y="146" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">东　持「都」「众」</text>
+<text x="500" y="172" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">邺｜高欢</text>
+<text x="500" y="194" font-size="9" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">实在「仓」「籍」</text>
+<rect x="320" y="262" width="120" height="40" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="288" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">同一事</text>
+<line x1="245" y1="220" x2="345" y2="262" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="500" y1="220" x2="435" y2="262" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="345" y1="320" x2="270" y2="352" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="415" y1="320" x2="490" y2="352" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="180" y="352" width="110" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="235" y="374" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">东书·魏书</text>
+<rect x="470" y="352" width="110" height="34" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="525" y="374" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">西书·周书</text>
+<text x="380" y="410" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不校则从一，校则见二</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">正统之裂，非裂于地，裂于「记」</text>
+</svg>

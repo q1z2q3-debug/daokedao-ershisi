@@ -611,3 +611,5 @@
 - [x] 人物综述 高欢（五蕴皆空）renwu-gaohuan.html
 - [x] 第二章 一鼓（主势·高欢、高乾）juan11-02-yigu.html｜双图 figs/ls11-02-shishi、ls11-02-yili
 - [x] 人物综述 高乾（五蕴皆空）renwu-gaoqian.html
+- [x] 第三章 一迁（主制·孝静帝、高欢）juan11-03-yiqian.html｜双图 ls11-03-shishi、ls11-03-yili
+- [x] 人物综述 高隆之（五蕴皆空）renwu-gaolongzhi.html
