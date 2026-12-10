@@ -695,4 +695,5 @@
 - [x] 第十八章 一陵（主事·江陵之役）＋双图 ls12-18-shishi / yili＋人物综述 renwu-xiaoyi
 - [x] 第十九章 一齐（主势·建德灭齐）＋双图 ls12-19-shishi / yili＋人物综述 renwu-gaowei
 - [x] 第二十章 一禅（主制·禅代之礼）＋双图 ls12-20-shishi / yili＋人物综述 renwu-yangjian
-- [ ] 第二十一章 一赋（主文·庾信）
+- [x] 第二十一章 一赋（主文·庾信与《哀江南赋》）＋双图 ls12-21-shishi / yili＋人物综述 renwu-yuxin
+- [ ] 第二十二章 一碑（主文·王褒）
