@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 三补：以纪、以传、以他书</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="52" y="100" width="176" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="140" y="128" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">以纪补志</text>
+<text x="140" y="156" font-size="8.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一诏一令即志一条</text>
+<text x="140" y="184" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">制度自见</text>
+<rect x="292" y="100" width="176" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="128" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">以传补志</text>
+<text x="380" y="156" font-size="8.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一人之传即一代之制</text>
+<text x="380" y="184" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">职官刑律</text>
+<rect x="532" y="100" width="176" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="620" y="128" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">以他书补志</text>
+<text x="620" y="156" font-size="8.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">律历地理取隋志</text>
+<text x="620" y="184" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">补而不僭</text>
+<text x="380" y="248" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">三补相承，阙者可读而不必伪</text>
+<line x1="60" y1="284" x2="700" y2="284" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="316" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">阙</text>
+<text x="126" y="316" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">宁阙其志，不伪造其制——阙处正是读法所起</text>
+<text x="96" y="366" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">补</text>
+<text x="126" y="366" font-size="10" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">补者注明所出，补而不夺其断</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">读者即其补者</text>
+</svg>
