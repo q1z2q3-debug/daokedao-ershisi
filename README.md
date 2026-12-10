@@ -613,3 +613,5 @@
 - [x] 人物综述 高乾（五蕴皆空）renwu-gaoqian.html
 - [x] 第三章 一迁（主制·孝静帝、高欢）juan11-03-yiqian.html｜双图 ls11-03-shishi、ls11-03-yili
 - [x] 人物综述 高隆之（五蕴皆空）renwu-gaolongzhi.html
+- [x] 第四章 一都（主制·高欢、高澄）juan11-04-yidu.html｜双图 ls11-04-shishi、ls11-04-yili
+- [x] 人物综述 封隆之（五蕴皆空）renwu-fenglongzhi.html
