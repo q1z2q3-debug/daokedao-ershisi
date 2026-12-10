@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 禁碑之下，名之所归</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="120" y="112" width="520" height="52" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="134" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">晋有碑禁，宋齐沿之：名不轻出于路</text>
+<text x="380" y="154" font-size="7.6" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">禁者非禁其名，是限其名之所立</text>
+<line x1="200" y1="172" x2="200" y2="212" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="380" y1="172" x2="380" y2="212" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="560" y1="172" x2="560" y2="212" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="125" y="216" width="150" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="200" y="244" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">墓志</text>
+<text x="200" y="268" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">贵者</text>
+<text x="200" y="294" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">石藏于土，不经兵火</text>
+<rect x="305" y="216" width="150" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="380" y="244" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">造像</text>
+<text x="380" y="268" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">卑者</text>
+<text x="380" y="294" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">发愿附名，最平等之物</text>
+<rect x="485" y="216" width="150" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="560" y="244" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">史传</text>
+<text x="560" y="268" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">官修</text>
+<text x="560" y="294" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名在纸上，随书存亡</text>
+<text x="380" y="356" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">求名于路者速朽，求名于土与佛者反久</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">史讳而待校，石质而可校</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 三类石：碑—志—造像</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="47" y="126" width="186" height="124" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="140" y="158" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">碑</text>
+<text x="140" y="190" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">立之于路</text>
+<text x="140" y="218" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">禁则少　瘗鹤铭</text>
+<rect x="287" y="126" width="186" height="124" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="158" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">墓志</text>
+<text x="380" y="190" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">藏之于土</text>
+<text x="380" y="218" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">贵者有之</text>
+<rect x="527" y="126" width="186" height="124" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="620" y="158" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">造像</text>
+<text x="620" y="190" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">附之于佛</text>
+<text x="620" y="218" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">卑者亦得列名</text>
+<text x="380" y="286" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不立名于路，而立名于墓与像：其文短，其数少，而名年官可校</text>
+<line x1="60" y1="316" x2="700" y2="316" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="346" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">证</text>
+<text x="138" y="346" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">史书某王之薨年，石书其葬月；二者相合则可定</text>
+<text x="96" y="384" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">疑</text>
+<text x="138" y="384" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">石与史异，则两存之；异处最可观，因其处即讳之所在</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">石不讳，故可校</text>
+</svg>

@@ -820,4 +820,5 @@
 - [x] 第二十五章 一学（主制·国学四学）＋双图 ls14-25-shishi / yili＋人物综述 renwu-leicizong
 - [x] 第二十六章 一义（主义·一部南史褒贬何在）＋双图 ls14-26-shishi / yili＋人物综述 renwu-yaocha
 - [x] 第二十七章 一疑（主疑·纪年与增删）＋双图 ls14-27-shishi / yili＋人物综述 renwu-wujun2
-- [ ] 第二十八章 一石（主笔·碑志石刻）
+- [x] 第二十八章 一石（主笔·碑志石刻）＋双图 ls14-28-shishi / yili＋人物综述 renwu-taohongjing
+- [ ] 第二十九章 一谱（主笔·无志无表）
