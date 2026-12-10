@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 名与职离：一人数官</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="68" y="126" width="164" height="118" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="156" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">加官</text>
+<text x="150" y="186" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">已有职而更授</text>
+<text x="150" y="216" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名益而其任不改</text>
+<rect x="298" y="126" width="164" height="118" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="156" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">赠官</text>
+<text x="380" y="186" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">身后追授</text>
+<text x="380" y="216" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名与身俱去</text>
+<rect x="528" y="126" width="164" height="118" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="610" y="156" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">板授</text>
+<text x="610" y="186" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">权宜之授</text>
+<text x="610" y="216" font-size="7.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">权授多则真授轻</text>
+<text x="380" y="278" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一人而数官，官号愈多，事权愈分；分则无一人任其事</text>
+<line x1="60" y1="306" x2="700" y2="306" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="338" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">清</text>
+<text x="138" y="338" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">清官以门第取，浊官以劳绩取；同位而异途</text>
+<text x="96" y="376" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">禄</text>
+<text x="138" y="376" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">官多而禄薄，禄薄则取于民；取于民者，其制自坏</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">名器滥，则人争名而不事其事</text>
+</svg>
