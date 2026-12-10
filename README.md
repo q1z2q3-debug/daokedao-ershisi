@@ -754,6 +754,8 @@
 - [x] 人物综述 卢玄 renwu-luxuan.html
 - [x] 第四章 一门（主体·家传之体与门荫）juan15-04-yimen.html｜双图 ls15-04-shishi、ls15-04-yili
 - [x] 人物综述 李冲 renwu-lichong.html（卷十原页＋卷十五「后段补记」）
+- [x] 第五章 一庄（主势·坞壁与宗主）juan15-05-yizhuang.html｜双图 ls15-05-shishi、ls15-05-yili
+- [x] 人物综述 李元忠 renwu-liyuanzhong.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
