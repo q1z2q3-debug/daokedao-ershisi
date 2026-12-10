@@ -710,6 +710,8 @@
 - [x] 人物综述 来护儿（五蕴皆空）renwu-laihuer.html
 - [x] 第十五章 一血（主事·江都之变与宇文化及）juan13-15-yixue.html｜双图 ls13-15-shishi、ls13-15-yili
 - [x] 人物综述 宇文化及（五蕴皆空）renwu-yuwenhuaji.html
+- [x] 第十六章 一粟（主事·洛口仓与李密）juan13-16-yisu.html｜双图 ls13-16-shishi、ls13-16-yili
+- [x] 人物综述 李密（五蕴皆空）renwu-limi.html
 
 ## 第十二卷《周书》（v1.0.26 起，三十章已立目）
 - [x] 纲目 gangmu12.html（三十章：一戍起首，一谱收卷）
