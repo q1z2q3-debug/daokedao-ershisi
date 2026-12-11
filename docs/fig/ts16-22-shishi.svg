@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 三面之势：西—北—东北</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="330" y="192" width="100" height="50" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<text x="380" y="222" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">唐</text>
+<rect x="75" y="110" width="150" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="134" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">吐蕃</text>
+<text x="150" y="156" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">陷河陇　入长安</text>
+<text x="150" y="174" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">西面</text>
+<rect x="305" y="96" width="150" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="120" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">回纥</text>
+<text x="380" y="142" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">助兵复京　绢马</text>
+<text x="380" y="160" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">北面</text>
+<rect x="535" y="110" width="150" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="610" y="134" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">契丹</text>
+<text x="610" y="156" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">幽州之患　奚</text>
+<text x="610" y="174" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">东北</text>
+<line x1="225" y1="146" x2="330" y2="205" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="380" y1="170" x2="380" y2="190" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="535" y1="146" x2="450" y2="205" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="282" font-size="9.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">三面皆强，而唐以一面之兵应三面之患</text>
+<line x1="60" y1="306" x2="700" y2="306" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="336" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">交</text>
+<text x="138" y="336" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">盟于清水、盟于长庆；战和相间，交得其隙则安</text>
+<text x="96" y="374" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">价</text>
+<text x="138" y="374" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">绢马岁以万计：财出于民，输于外而盟在其上</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">其强以唐之乱，其索以唐之急</text>
+</svg>
