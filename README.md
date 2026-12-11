@@ -899,3 +899,4 @@
 - [x] 第一章 一增（主体·进书表与欧阳修）＋双图 xt17-01-shishi / yili＋人物综述 renwu-ouyangxiu
 - [x] 第二章 一省（主体·列传与宋祁）＋双图 xt17-02-shishi / yili＋人物综述 renwu-songqi
 - [x] 第三章 一谱（主体·宰相世系表与曾公亮）＋双图 xt17-03-shishi / yili＋人物综述 renwu-zenggongliang
+- [x] 第四章 一志（主体·兵仪选三志与吕夏卿）＋双图 xt17-04-shishi / yili＋人物综述 renwu-lvxiaqing
