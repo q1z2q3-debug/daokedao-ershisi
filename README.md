@@ -898,7 +898,8 @@
 - [x] 第十七章 一详（笔·详近略远之变）＋双图 ts16-17-shishi / yili＋人物综述 renwu-duyou
 - [x] 第十八章 一疏（笔·疏密之失）＋双图 ts16-18-shishi / yili＋人物综述 renwu-lijifu
 - [x] 第十九章 一秦（势·关陇与关中）＋双图 ts16-19-shishi / yili＋人物综述 renwu-changsunwuji
-- [ ] 第二十章 一河（势·河朔三镇）
+- [x] 第二十章 一河（势·河朔三镇）＋双图 ts16-20-shishi / yili＋人物综述 renwu-tianchengsi
+- [ ] 第二十一章 一漕（势·江淮漕运）
 
 ## 第十七卷《新唐书》（v1.0.87·三十章立目）
 
@@ -924,3 +925,4 @@
 - [x] 第二十章 一方（主文·方技传与孙思邈）＋双图 xt17-20-shishi / yili＋人物综述 renwu-sunsimiao
 - [x] 第二十一章 一戚（主文·外戚传与武承嗣）＋双图 xt17-21-shishi / yili＋人物综述 renwu-wuchengsi
 - [x] 第二十二章 一主（主文·诸帝公主传与太平公主）＋双图 xt17-22-shishi / yili＋人物综述 renwu-taipinggongzhu
+- [x] 第二十三章 一夷（主文·四夷传与松赞干布）＋双图 xt17-23-shishi / yili＋人物综述 renwu-songzangganbu
