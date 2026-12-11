@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 八年之乱：起—溃—复</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="80" y1="212" x2="700" y2="212" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<line x1="120" y1="204" x2="120" y2="220" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="120" y="238" font-size="8.2" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">天宝十四载</text>
+<line x1="300" y1="204" x2="300" y2="220" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="300" y="238" font-size="8.2" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">十五载</text>
+<line x1="450" y1="204" x2="450" y2="220" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="450" y="238" font-size="8.2" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">至德二载</text>
+<line x1="650" y1="204" x2="650" y2="220" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="650" y="238" font-size="8.2" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">宝应元年</text>
+<rect x="130" y="110" width="150" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="205" y="134" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">起</text>
+<text x="205" y="154" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">范阳举兵</text>
+<text x="205" y="170" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名清君侧</text>
+<rect x="330" y="88" width="150" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="405" y="112" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">溃</text>
+<text x="405" y="132" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">潼关失守</text>
+<text x="405" y="148" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">奔蜀　马嵬</text>
+<rect x="560" y="110" width="150" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="635" y="134" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">复</text>
+<text x="635" y="154" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">灵武即位</text>
+<text x="635" y="170" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">借回纥　复两京</text>
+<line x1="190" y1="176" x2="190" y2="208" stroke="#7C6D5C" stroke-width="0.8"/>
+<line x1="390" y1="176" x2="390" y2="208" stroke="#7C6D5C" stroke-width="0.8"/>
+<line x1="540" y1="176" x2="540" y2="208" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="380" y="292" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">八年之间，历三帝、四战、两京再陷；其起有名，其溃有关，其复有借</text>
+<line x1="60" y1="322" x2="700" y2="322" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="352" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">借</text>
+<text x="138" y="352" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">借回纥之兵以复两京：复其地而增其债</text>
+<text x="96" y="390" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">叛</text>
+<text x="138" y="390" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">史思明降而复叛：降者不除其兵，故叛者复起</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">积于节度，成于募兵</text>
+</svg>

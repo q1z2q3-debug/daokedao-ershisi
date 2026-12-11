@@ -884,4 +884,5 @@
 - [x] 第三章 一阙（主体·晚唐阙略）＋双图 ts16-03-shishi / yili＋人物综述 renwu-liucan
 - [x] 第四章 一兴（主事·晋阳起兵至受禅）＋双图 ts16-04-shishi / yili＋人物综述 renwu-liuwenjing
 - [x] 第五章 一变（主事·玄武门）＋双图 ts16-05-shishi / yili＋人物综述 renwu-changhe
-- [ ] 第六章 一乱（主事·安史之乱）
+- [x] 第六章 一乱（主事·安史之乱）＋双图 ts16-06-shishi / yili＋人物综述 renwu-anlushan
+- [ ] 第七章 一诏（主文·诏敕入史）
