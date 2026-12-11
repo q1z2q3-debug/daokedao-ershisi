@@ -908,7 +908,9 @@
 - [x] 第二十七章 一法（制·律令格式与唐律疏议）＋双图 ts16-27-shishi / yili＋人物综述 renwu-direjie
 - [x] 第二十八章 一义（主义·读唐史之归）＋双图 ts16-28-shishi / yili＋人物综述 renwu-liuzongyuan
 - [x] 第二十九章 一疑（主疑·疑以回于体）＋双图 ts16-29-shishi / yili＋人物综述 renwu-jiawei
-- [ ] 第三十章 刘昫（文·五代修史之人，收卷）
+- [x] 第三十章 刘昫（主文·五代修史之人，收卷）＋双图 ts16-30-shishi / yili＋人物综述 renwu-zhaoying
+
+第十六卷《旧唐书》三十章全毕（v1.0.80）。
 
 ## 第十七卷《新唐书》（v1.0.87·三十章立目）
 
