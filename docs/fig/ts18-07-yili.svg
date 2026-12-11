@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker>
+</defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 材自下上，断自上而下</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="180" y="120" width="400" height="64" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="190" y="144" font-size="9.6" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">本纪</text>
+<text x="190" y="166" font-size="7.4" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">以帝为经　以日为纬　一代之纲</text>
+<rect x="180" y="250" width="400" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="190" y="274" font-size="9.6" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">实录</text>
+<text x="190" y="296" font-size="7.4" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">一朝一帝之实录　以日历为底</text>
+<rect x="180" y="380" width="400" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="190" y="404" font-size="9.6" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">日历 · 起居注</text>
+<text x="190" y="426" font-size="7.4" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">逐日之记　逐事之注　材之所自出</text>
+<line x1="300" y1="210" x2="300" y2="192" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="300" y1="340" x2="300" y2="322" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="320" y="212" font-size="7.6" fill="#5A5348" font-family="Noto Serif CJK SC, Songti SC, serif">材自下上</text>
+<text x="320" y="342" font-size="7.6" fill="#5A5348" font-family="Noto Serif CJK SC, Songti SC, serif">材自下上</text>
+<line x1="622" y1="196" x2="622" y2="436" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="632" y="320" font-size="7.6" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">断自上而下</text>
+<line x1="60" y1="486" x2="700" y2="486" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="512" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">读五代之纪，先问其实录存否</text>
+</svg>
