@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 十国之地：守其地者存其事</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="110" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="114" y="136" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">吴</text>
+<text x="114" y="156" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">淮南　扬州</text>
+<text x="114" y="172" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<rect x="196" y="110" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="254" y="136" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">南唐</text>
+<text x="254" y="156" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">江淮　金陵</text>
+<text x="254" y="172" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<rect x="336" y="110" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="394" y="136" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">吴越</text>
+<text x="394" y="156" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">两浙　杭州</text>
+<text x="394" y="172" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<rect x="476" y="110" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="534" y="136" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">前蜀</text>
+<text x="534" y="156" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">蜀　成都</text>
+<text x="534" y="172" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<rect x="616" y="110" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="674" y="136" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">后蜀</text>
+<text x="674" y="156" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">蜀　成都</text>
+<text x="674" y="172" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<rect x="56" y="204" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="114" y="230" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">南汉</text>
+<text x="114" y="250" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">岭南　广州</text>
+<text x="114" y="266" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<rect x="196" y="204" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="254" y="230" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">楚</text>
+<text x="254" y="250" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">湖南　潭州</text>
+<text x="254" y="266" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<rect x="336" y="204" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="394" y="230" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">闽</text>
+<text x="394" y="250" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">福建　福州</text>
+<text x="394" y="266" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<rect x="476" y="204" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="534" y="230" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">荆南</text>
+<text x="534" y="250" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">江陵　荆州</text>
+<text x="534" y="266" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<rect x="616" y="204" width="116" height="72" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="0.9"/>
+<text x="674" y="230" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">北汉</text>
+<text x="674" y="250" font-size="7" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">河东　太原</text>
+<text x="674" y="266" font-size="6.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入世袭／僭伪</text>
+<text x="380" y="316" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">地可以守，则人可以久；十国之所恃者，山川与水利而已</text>
+<line x1="60" y1="344" x2="700" y2="344" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="372" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">事大</text>
+<text x="146" y="372" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">称臣纳贡则得其安，亦失其名；名失而地存</text>
+<text x="96" y="404" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">先南</text>
+<text x="146" y="404" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">宋之削平先南后北：南取其财，北取其险</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">位降而其事实存</text>
+</svg>

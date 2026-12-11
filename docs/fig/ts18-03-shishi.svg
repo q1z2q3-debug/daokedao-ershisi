@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一杂三目：世袭—僭伪—外国</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="96" y="128" width="176" height="128" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="184" y="162" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">世袭</text>
+<text x="184" y="190" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">父子相继</text>
+<text x="184" y="208" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">据土自守</text>
+<text x="184" y="234" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">许其守</text>
+<text x="184" y="250" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不许其统</text>
+<rect x="300" y="128" width="176" height="128" fill="#F1ECE0" stroke="#994433" stroke-width="1.1"/>
+<text x="388" y="162" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">僭伪</text>
+<text x="388" y="190" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">称帝改元</text>
+<text x="388" y="208" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">与朝争名</text>
+<text x="388" y="234" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">夺其名</text>
+<text x="388" y="250" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不夺其事</text>
+<rect x="504" y="128" width="176" height="128" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="592" y="162" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">外国</text>
+<text x="592" y="190" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">四夷相始终</text>
+<text x="592" y="234" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">别其族</text>
+<text x="592" y="250" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不别其人</text>
+<text x="380" y="288" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">目定其位，传存其事，年附其时</text>
+<line x1="60" y1="318" x2="700" y2="318" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="348" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">降</text>
+<text x="138" y="348" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">同一王也，入世袭则近于藩，入僭伪则近于贼；目一易而名随之</text>
+<text x="96" y="384" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">存</text>
+<text x="138" y="384" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">年不列于纪则无统，而纪事仍在；统削而事不削</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">杂者非杂其事，是降其位</text>
+</svg>
