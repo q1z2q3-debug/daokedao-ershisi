@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 类目之序（先后即贵贱）</text>
+<line x1="180" y1="66" x2="580" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="66" y="152" width="112" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="122" y="188" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">儒学</text>
+<rect x="194" y="152" width="112" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="250" y="188" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">文苑</text>
+<rect x="322" y="152" width="112" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="378" y="188" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">良吏</text>
+<rect x="450" y="152" width="112" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="506" y="188" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">忠义</text>
+<rect x="578" y="152" width="112" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="634" y="188" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">孝友</text>
+<rect x="66" y="250" width="112" height="58" fill="#F7F4EE" stroke="#B9AF9E" stroke-width="1.0"/>
+<text x="122" y="286" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">隐逸</text>
+<rect x="194" y="250" width="112" height="58" fill="#F7F4EE" stroke="#B9AF9E" stroke-width="1.0"/>
+<text x="250" y="286" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">方伎</text>
+<rect x="322" y="250" width="112" height="58" fill="#F7F4EE" stroke="#B9AF9E" stroke-width="1.0"/>
+<text x="378" y="286" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">列女</text>
+<rect x="450" y="250" width="112" height="58" fill="#F7F4EE" stroke="#B9AF9E" stroke-width="1.0"/>
+<text x="506" y="286" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">酷吏</text>
+<rect x="578" y="250" width="112" height="58" fill="#F7F4EE" stroke="#B9AF9E" stroke-width="1.0"/>
+<text x="634" y="286" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">叛臣</text>
+<text x="380" y="330" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">上行为所重之目，下行为所轻之目；对者如良吏与酷吏，褒贬在目不在辞</text>
+<line x1="60" y1="352" x2="700" y2="352" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="382" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">序</text>
+<text x="138" y="382" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">一类一序，序以发凡：读类传当先读序</text>
+<text x="96" y="416" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">合</text>
+<text x="138" y="416" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">数人合为一卷，其所以合者，即其类之所以立</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">类传非传人，是传一种人</text>
+</svg>
