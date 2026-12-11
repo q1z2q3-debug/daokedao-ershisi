@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一修三段：诏—因—成</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="38" y="146" width="164" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="120" y="180" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">诏</text>
+<text x="120" y="206" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">开宝六年四月</text>
+<text x="120" y="224" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">诏修</text>
+<text x="120" y="242" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">薛居正监修</text>
+<text x="120" y="258" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">卢多逊等分撰</text>
+<rect x="298" y="146" width="164" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="180" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">因</text>
+<text x="380" y="206" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">五代实录</text>
+<text x="380" y="224" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">范质通录</text>
+<text x="380" y="242" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">录撮其要</text>
+<text x="380" y="258" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">史又撮其录</text>
+<rect x="558" y="146" width="164" height="120" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="640" y="180" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">成</text>
+<text x="640" y="206" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">开宝七年闰十月</text>
+<text x="640" y="224" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">表上</text>
+<text x="640" y="242" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一百五十卷</text>
+<text x="640" y="258" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">目录二卷</text>
+<line x1="206" y1="206" x2="224" y2="206" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="466" y1="206" x2="484" y2="206" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="304" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">自开局至进书，一年余；一代之史，速成如此</text>
+<line x1="60" y1="330" x2="700" y2="330" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="358" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">真</text>
+<text x="138" y="358" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">因实录则存其真，亦并其讳而存之</text>
+<text x="96" y="394" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">率</text>
+<text x="138" y="394" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">速成则易疏；疏者不在其错，在其略</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">其诏在宋，其材在五代</text>
+</svg>
