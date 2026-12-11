@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 唐律十二篇之次</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="96" y="110" width="132" height="66" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="162" y="144" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">名例</text>
+<text x="162" y="162" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第1篇</text>
+<rect x="256" y="110" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="322" y="144" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">卫禁</text>
+<text x="322" y="162" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第2篇</text>
+<rect x="416" y="110" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="482" y="144" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">职制</text>
+<text x="482" y="162" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第3篇</text>
+<rect x="576" y="110" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="642" y="144" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">户婚</text>
+<text x="642" y="162" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第4篇</text>
+<rect x="96" y="196" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="162" y="230" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">厩库</text>
+<text x="162" y="248" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第5篇</text>
+<rect x="256" y="196" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="322" y="230" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">擅兴</text>
+<text x="322" y="248" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第6篇</text>
+<rect x="416" y="196" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="482" y="230" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">贼盗</text>
+<text x="482" y="248" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第7篇</text>
+<rect x="576" y="196" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="642" y="230" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">斗讼</text>
+<text x="642" y="248" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第8篇</text>
+<rect x="96" y="282" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="162" y="316" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">诈伪</text>
+<text x="162" y="334" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第9篇</text>
+<rect x="256" y="282" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="322" y="316" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">杂律</text>
+<text x="322" y="334" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第10篇</text>
+<rect x="416" y="282" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="482" y="316" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">捕亡</text>
+<text x="482" y="334" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第11篇</text>
+<rect x="576" y="282" width="132" height="66" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="642" y="316" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">断狱</text>
+<text x="642" y="334" font-size="7" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">第12篇</text>
+<text x="380" y="392" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">先总后分，先内后外：名例统其则，断狱终其事</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">条可以增损，界不可以游移</text>
+</svg>

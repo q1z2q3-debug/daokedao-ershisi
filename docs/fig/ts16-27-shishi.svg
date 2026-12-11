@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 律令格式：四者之别</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="66" y="140" width="146" height="126" fill="#F7F4EE" stroke="#994433" stroke-width="1.1"/>
+<text x="139" y="176" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">律</text>
+<text x="139" y="206" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">正刑名</text>
+<text x="139" y="234" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">罪有定条</text>
+<text x="139" y="254" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif"></text>
+<rect x="222" y="140" width="146" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="295" y="176" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">令</text>
+<text x="295" y="206" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">设范制</text>
+<text x="295" y="234" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">制有定式</text>
+<text x="295" y="254" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif"></text>
+<rect x="378" y="140" width="146" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="451" y="176" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">格</text>
+<text x="451" y="206" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">禁违失</text>
+<text x="451" y="234" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">违有定禁</text>
+<text x="451" y="254" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif"></text>
+<rect x="534" y="140" width="146" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.1"/>
+<text x="607" y="176" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">式</text>
+<text x="607" y="206" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">轨物程事</text>
+<text x="607" y="234" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">事有定程</text>
+<text x="607" y="254" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif"></text>
+<text x="380" y="306" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">四者相须：律统其刑，令立其制，格禁其违，式轨其事</text>
+<line x1="60" y1="330" x2="700" y2="330" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="358" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">疏</text>
+<text x="138" y="358" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">永徽律疏三十卷，设问答以明律意；一解出，则天下断者同其解</text>
+<text x="96" y="392" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">破</text>
+<text x="138" y="392" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">一时之敕可破百年之律；破之既久，律为故纸而敕为实法</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">界明则民知所止，界混则吏得所操</text>
+</svg>
