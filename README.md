@@ -901,7 +901,8 @@
 - [x] 第二十章 一河（势·河朔三镇）＋双图 ts16-20-shishi / yili＋人物综述 renwu-tianchengsi
 - [x] 第二十一章 一漕（势·江淮漕运）＋双图 ts16-21-shishi / yili＋人物综述 renwu-liuyan
 - [x] 第二十二章 一狄（势·吐蕃回纥契丹）＋双图 ts16-22-shishi / yili＋人物综述 renwu-puguhuaien
-- [ ] 第二十三章 一府（制·府兵）
+- [x] 第二十三章 一府（制·府兵）＋双图 ts16-23-shishi / yili＋人物综述 renwu-zhangyue
+- [ ] 第二十四章 一租（制·租庸调）
 
 ## 第十七卷《新唐书》（v1.0.87·三十章立目）
 

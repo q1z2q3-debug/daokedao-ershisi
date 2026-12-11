@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一府三环：田—籍—番</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="305" y="90" width="150" height="76" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="116" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">田</text>
+<text x="380" y="140" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">丁授百亩　租庸调偿役</text>
+<rect x="140" y="300" width="150" height="76" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="215" y="326" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">籍</text>
+<text x="215" y="350" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">折冲府隶籍　团队列火</text>
+<rect x="470" y="300" width="150" height="76" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="545" y="326" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">番</text>
+<text x="545" y="350" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">远近定番　程满更代</text>
+<line x1="305" y1="146" x2="246" y2="296" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="292" y1="332" x2="462" y2="332" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="528" y1="290" x2="460" y2="118" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="240" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">养　·　统　·　用</text>
+<text x="380" y="418" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">三环相须：无田则籍空，无统则将专，无番则兵困</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">一制坏，则三制俱坏</text>
+</svg>
