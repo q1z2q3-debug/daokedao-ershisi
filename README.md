@@ -893,3 +893,7 @@
 - [x] 第十二章 一蕃（主文·四夷传）＋双图 ts16-12-shishi / yili＋人物综述 renwu-wencheng
 - [x] 第十三章 一赞（主文·史臣曰与赞）＋双图 ts16-13-shishi / yili＋人物综述 renwu-liuzhiji
 - [ ] 第十四章 一顺（笔·顺叙编年）
+
+## 第十七卷《新唐书》（v1.0.87·三十章立目）
+
+- [x] 第一章 一增（主体·进书表与欧阳修）＋双图 xt17-01-shishi / yili＋人物综述 renwu-ouyangxiu
