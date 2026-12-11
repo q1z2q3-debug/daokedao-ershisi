@@ -904,7 +904,8 @@
 - [x] 第二十三章 一府（制·府兵）＋双图 ts16-23-shishi / yili＋人物综述 renwu-zhangyue
 - [x] 第二十四章 一租（制·租庸调与两税）＋双图 ts16-24-shishi / yili＋人物综述 renwu-yangyan
 - [x] 第二十五章 一科（制·科举进士）＋双图 ts16-25-shishi / yili＋人物综述 renwu-baijuyi
-- [ ] 第二十六章 一省（制·三省六部与政事堂）
+- [x] 第二十六章 一省（制·三省六部与政事堂）＋双图 ts16-26-shishi / yili＋人物综述 renwu-fangxuanling
+- [ ] 第二十七章 一法（制·律令格式）
 
 ## 第十七卷《新唐书》（v1.0.87·三十章立目）
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 六部之掌</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="60" y="140" width="84" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="102" y="172" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">吏</text>
+<text x="102" y="200" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">铨选</text>
+<text x="102" y="222" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">勋封</text>
+<line x1="102" y1="252" x2="102" y2="120" stroke="#DCD5C8" stroke-width="0.7"/>
+<rect x="160" y="140" width="84" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="202" y="172" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">户</text>
+<text x="202" y="200" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">赋税</text>
+<text x="202" y="222" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">户口</text>
+<line x1="202" y1="252" x2="202" y2="120" stroke="#DCD5C8" stroke-width="0.7"/>
+<rect x="260" y="140" width="84" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="302" y="172" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">礼</text>
+<text x="302" y="200" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">祭祀</text>
+<text x="302" y="222" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">贡举</text>
+<line x1="302" y1="252" x2="302" y2="120" stroke="#DCD5C8" stroke-width="0.7"/>
+<rect x="360" y="140" width="84" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="402" y="172" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">兵</text>
+<text x="402" y="200" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">武选</text>
+<text x="402" y="222" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">甲仗</text>
+<line x1="402" y1="252" x2="402" y2="120" stroke="#DCD5C8" stroke-width="0.7"/>
+<rect x="460" y="140" width="84" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="502" y="172" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">刑</text>
+<text x="502" y="200" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">律令</text>
+<text x="502" y="222" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">按覆</text>
+<line x1="502" y1="252" x2="502" y2="120" stroke="#DCD5C8" stroke-width="0.7"/>
+<rect x="560" y="140" width="84" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="602" y="172" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">工</text>
+<text x="602" y="200" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">营缮</text>
+<text x="602" y="222" font-size="6.9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">河渠</text>
+<line x1="602" y1="252" x2="602" y2="120" stroke="#DCD5C8" stroke-width="0.7"/>
+<rect x="60" y="104" width="580" height="26" fill="none" stroke="#994433" stroke-width="0.8"/>
+<text x="350" y="121" font-size="9" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">尚书省　二十四司</text>
+<line x1="60" y1="300" x2="700" y2="300" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="330" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">分</text>
+<text x="138" y="330" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">曹各有属，事有专属；专则不诿，亦不举其一而废其余</text>
+<text x="96" y="368" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">合</text>
+<text x="138" y="368" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">中叶以后，衔日增而职日散；名愈尊则责愈不专</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">分职者形也，共议者神也</text>
+</svg>
