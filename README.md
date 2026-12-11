@@ -911,3 +911,4 @@
 - [x] 第十三章 一宦（主疑·宦官与高力士）＋双图 xt17-13-shishi / yili＋人物综述 renwu-gaolishi
 - [x] 第十四章 一奸（主疑·奸臣传与李林甫）＋双图 xt17-14-shishi / yili＋人物综述 renwu-lilinfu
 - [x] 第十五章 一叛（主疑·叛臣传与朱泚）＋双图 xt17-15-shishi / yili＋人物综述 renwu-zhupi
+- [x] 第十六章 一循（主文·循吏传与何易于）＋双图 xt17-16-shishi / yili＋人物综述 renwu-heyiyu

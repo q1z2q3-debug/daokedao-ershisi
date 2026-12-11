@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">图一 · 一循之势：县小—役急—自挽—弛禁—入传</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="55" y="150" width="115" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="112" y="178" font-size="11.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">县小</text>
+<text x="112" y="207" font-size="4.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">益昌在江畔，位卑权轻</text>
+<line x1="172" y1="182" x2="188" y2="182" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="190" y="150" width="115" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="247" y="178" font-size="11.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">役急</text>
+<text x="247" y="207" font-size="4.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">刺史乘春，役民挽舟</text>
+<line x1="307" y1="182" x2="323" y2="182" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="325" y="150" width="115" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="382" y="178" font-size="11.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">自挽</text>
+<text x="382" y="207" font-size="4.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">不役民而身自挽</text>
+<line x1="442" y1="182" x2="458" y2="182" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="460" y="150" width="115" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="517" y="178" font-size="11.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">弛禁</text>
+<text x="517" y="207" font-size="4.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">请弛榷茶以惠民</text>
+<line x1="577" y1="182" x2="593" y2="182" stroke="#7C6D5C" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="595" y="150" width="115" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="652" y="178" font-size="11.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">入传</text>
+<text x="652" y="207" font-size="4.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">书名循吏，民思其政</text>
+<text x="380" y="124" font-size="8.8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">循之要在政不在德</text>
+<rect x="120" y="300" width="205" height="60" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="222" y="326" font-size="11" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">安之势</text>
+<text x="222" y="348" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">政简则民不扰</text>
+<rect x="415" y="300" width="205" height="60" fill="#F7F4EE" stroke="#994433" stroke-width="1.3"/>
+<text x="517" y="326" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">名之势</text>
+<text x="517" y="348" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">德显则名易成</text>
+<text x="380" y="392" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">可实，可饰</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">政可安民，亦可要名</text>
+</svg>
