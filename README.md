@@ -918,3 +918,4 @@
 - [x] 第十七章 一女（主文·列女传与谢小娥）＋双图 xt17-17-shishi / yili＋人物综述 renwu-xiexiaoe
 - [x] 第十八章 一儒（主文·儒林传与颜师古）＋双图 xt17-18-shishi / yili＋人物综述 renwu-yanshigu
 - [x] 第十九章 一辞（主文·艺文与李白）＋双图 xt17-19-shishi / yili＋人物综述 renwu-libai
+- [x] 第二十章 一方（主文·方技传与孙思邈）＋双图 xt17-20-shishi / yili＋人物综述 renwu-sunsimiao
