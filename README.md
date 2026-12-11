@@ -914,3 +914,4 @@
 - [x] 第十五章 一叛（主疑·叛臣传与朱泚）＋双图 xt17-15-shishi / yili＋人物综述 renwu-zhupi
 - [x] 第十六章 一循（主文·循吏传与何易于）＋双图 xt17-16-shishi / yili＋人物综述 renwu-heyiyu
 - [x] 第十七章 一女（主文·列女传与谢小娥）＋双图 xt17-17-shishi / yili＋人物综述 renwu-xiexiaoe
+- [x] 第十八章 一儒（主文·儒林传与颜师古）＋双图 xt17-18-shishi / yili＋人物综述 renwu-yanshigu
