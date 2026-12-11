@@ -922,3 +922,4 @@
 - [x] 第十九章 一辞（主文·艺文与李白）＋双图 xt17-19-shishi / yili＋人物综述 renwu-libai
 - [x] 第二十章 一方（主文·方技传与孙思邈）＋双图 xt17-20-shishi / yili＋人物综述 renwu-sunsimiao
 - [x] 第二十一章 一戚（主文·外戚传与武承嗣）＋双图 xt17-21-shishi / yili＋人物综述 renwu-wuchengsi
+- [x] 第二十二章 一主（主文·诸帝公主传与太平公主）＋双图 xt17-22-shishi / yili＋人物综述 renwu-taipinggongzhu
