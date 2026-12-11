@@ -888,4 +888,5 @@
 - [x] 第七章 一诏（主文·诏敕入史）＋双图 ts16-07-shishi / yili＋人物综述 renwu-luzhi
 - [x] 第八章 一表（主文·章表奏议）＋双图 ts16-08-shishi / yili＋人物综述 renwu-weizheng
 - [x] 第九章 一赋（主文·诗赋入传）＋双图 ts16-09-shishi / yili＋人物综述 renwu-dufu
-- [ ] 第十章 一传（主文·列传之辞）
+- [x] 第十章 一传（主文·列传之辞）＋双图 ts16-10-shishi / yili＋人物综述 renwu-guozhiyi
+- [ ] 第十一章 一类（主文·类传之目）
