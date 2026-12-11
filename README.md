@@ -897,7 +897,8 @@
 - [x] 第十六章 一整（笔·国史原文整录）＋双图 ts16-16-shishi / yili＋人物综述 renwu-zhangzhaoyuan
 - [x] 第十七章 一详（笔·详近略远之变）＋双图 ts16-17-shishi / yili＋人物综述 renwu-duyou
 - [x] 第十八章 一疏（笔·疏密之失）＋双图 ts16-18-shishi / yili＋人物综述 renwu-lijifu
-- [ ] 第十九章 一秦（势·关陇与关中）
+- [x] 第十九章 一秦（势·关陇与关中）＋双图 ts16-19-shishi / yili＋人物综述 renwu-changsunwuji
+- [ ] 第二十章 一河（势·河朔三镇）
 
 ## 第十七卷《新唐书》（v1.0.87·三十章立目）
 
