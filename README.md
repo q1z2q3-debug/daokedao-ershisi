@@ -910,3 +910,4 @@
 - [x] 第十二章 一镇（主疑·方镇与田承嗣）＋双图 xt17-12-shishi / yili＋人物综述 renwu-tianchengsi
 - [x] 第十三章 一宦（主疑·宦官与高力士）＋双图 xt17-13-shishi / yili＋人物综述 renwu-gaolishi
 - [x] 第十四章 一奸（主疑·奸臣传与李林甫）＋双图 xt17-14-shishi / yili＋人物综述 renwu-lilinfu
+- [x] 第十五章 一叛（主疑·叛臣传与朱泚）＋双图 xt17-15-shishi / yili＋人物综述 renwu-zhupi
