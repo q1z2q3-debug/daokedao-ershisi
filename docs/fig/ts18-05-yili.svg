@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 亲—敛—近：三近合一</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="96" y="126" width="168" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="180" y="158" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">亲</text>
+<text x="180" y="186" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">河东牙兵</text>
+<text x="180" y="204" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">帐前银枪</text>
+<text x="180" y="230" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">制在亲　亲强而外轻</text>
+<rect x="296" y="126" width="168" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="158" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">敛</text>
+<text x="380" y="186" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">孔谦为租庸使</text>
+<text x="380" y="230" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">峻法括田　民怨军骄</text>
+<rect x="496" y="126" width="168" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="580" y="158" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">近</text>
+<text x="580" y="186" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">伶官得预政典州</text>
+<text x="580" y="230" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">制在近　法不行于外</text>
+<rect x="96" y="258" width="568" height="26" fill="#F1ECE0" stroke="#994433" stroke-width="0.9"/>
+<text x="380" y="276" font-size="9.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">三近合一　而取天下者不能守一宫</text>
+<line x1="60" y1="312" x2="700" y2="312" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="340" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">取</text>
+<text x="138" y="340" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">得者以勇：夹寨、柏乡、杨刘、入汴，皆非幸胜</text>
+<text x="96" y="376" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">守</text>
+<text x="138" y="376" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">守者以制：无制则所近者代制，故所取者随所近而失</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">有勇而无制，则所取者还以勇失之</text>
+</svg>
