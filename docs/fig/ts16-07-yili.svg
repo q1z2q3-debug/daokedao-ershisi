@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 丝与纶：上意—词臣—史官</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="65" y="130" width="170" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="150" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">上意</text>
+<text x="150" y="186" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">所欲告天下者</text>
+<text x="150" y="210" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">丝</text>
+<rect x="295" y="130" width="170" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">词臣</text>
+<text x="380" y="186" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">润色其辞</text>
+<text x="380" y="210" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">纶</text>
+<rect x="525" y="130" width="170" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="610" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">史官</text>
+<text x="610" y="186" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">裁取入书</text>
+<text x="610" y="210" font-size="8" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">綍</text>
+<line x1="240" y1="182" x2="260" y2="182" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="470" y1="182" x2="490" y2="182" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="282" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">王言如丝，其出如纶；言愈出而愈大，去其实亦愈远</text>
+<line x1="60" y1="312" x2="700" y2="312" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="342" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">求</text>
+<text x="138" y="342" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">求纶下之丝，不爱纶之华：不赏其文，而问其行</text>
+<text x="96" y="380" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">读</text>
+<text x="138" y="380" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">读其载，亦读其不载：诏所不载者，即其所讳</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">言出于上，文成于下</text>
+</svg>
