@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 详略之曲线：详远而略近</text>
+<line x1="210" y1="66" x2="550" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="90" y1="300" x2="670" y2="300" stroke="#7C6D5C" stroke-width="1.0"/>
+<line x1="90" y1="300" x2="90" y2="120" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="80" y="130" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">详</text>
+<text x="80" y="298" font-size="8" fill="#9A9186" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">略</text>
+<path d="M90,300 L170,152 L280,176 L390,214 L500,252 L610,278 L660,292" fill="none" stroke="#994433" stroke-width="1.6"/>
+<circle cx="170" cy="152" r="2.6" fill="#994433"/>
+<text x="170" y="142" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">初唐</text>
+<circle cx="280" cy="176" r="2.6" fill="#994433"/>
+<text x="280" y="166" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">盛唐</text>
+<circle cx="390" cy="214" r="2.6" fill="#994433"/>
+<text x="390" y="204" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">中唐</text>
+<circle cx="500" cy="252" r="2.6" fill="#994433"/>
+<text x="500" y="242" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">晚唐</text>
+<circle cx="610" cy="278" r="2.6" fill="#994433"/>
+<text x="610" y="268" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">唐末</text>
+<text x="380" y="326" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">唐国史、实录止于会昌以前：材在则详，材绝则略</text>
+<line x1="60" y1="346" x2="700" y2="346" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="374" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">数</text>
+<text x="138" y="374" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">某朝几卷、某朝几人：数者最直之证</text>
+<text x="96" y="406" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">痕</text>
+<text x="138" y="406" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">年阙、地阙、人阙：「失其官阀」「不知何许人」</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">详者有其材，略者无其材</text>
+</svg>
