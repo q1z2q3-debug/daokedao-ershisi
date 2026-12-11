@@ -886,4 +886,5 @@
 - [x] 第五章 一变（主事·玄武门）＋双图 ts16-05-shishi / yili＋人物综述 renwu-changhe
 - [x] 第六章 一乱（主事·安史之乱）＋双图 ts16-06-shishi / yili＋人物综述 renwu-anlushan
 - [x] 第七章 一诏（主文·诏敕入史）＋双图 ts16-07-shishi / yili＋人物综述 renwu-luzhi
-- [ ] 第八章 一表（主文·章表奏议）
+- [x] 第八章 一表（主文·章表奏议）＋双图 ts16-08-shishi / yili＋人物综述 renwu-weizheng
+- [ ] 第九章 一赋（主文·诗赋入传）
