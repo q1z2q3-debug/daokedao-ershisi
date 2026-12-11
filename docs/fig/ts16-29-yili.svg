@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 疑之四度</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<line x1="92" y1="112" x2="712" y2="112" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="92" y="104" font-size="8" fill="#5A5348" font-family="Noto Serif CJK SC, Songti SC, serif">信</text>
+<text x="700" y="104" font-size="8" fill="#5A5348" font-family="Noto Serif CJK SC, Songti SC, serif">疑</text>
+<rect x="92" y="140" width="140" height="112" fill="#F1ECE0" fill-opacity="0.86" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="162" y="170" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">有据</text>
+<text x="162" y="198" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">本纪、志、传三处相合</text>
+<text x="162" y="240" font-size="7.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">可据</text>
+<line x1="162" y1="112" x2="162" y2="136" stroke="#D6CEBE" stroke-width="0.8"/>
+<rect x="92" y="124" width="140" height="8" fill="#994433" fill-opacity="0.69"/>
+<rect x="247" y="140" width="140" height="112" fill="#F1ECE0" fill-opacity="0.62" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="317" y="170" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">旁证</text>
+<text x="317" y="198" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一说为主</text>
+<text x="317" y="218" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">别书可参</text>
+<text x="317" y="240" font-size="7.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">两存</text>
+<line x1="317" y1="112" x2="317" y2="136" stroke="#D6CEBE" stroke-width="0.8"/>
+<rect x="247" y="124" width="140" height="8" fill="#994433" fill-opacity="0.50"/>
+<rect x="402" y="140" width="140" height="112" fill="#F1ECE0" fill-opacity="0.38" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="472" y="170" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">孤证</text>
+<text x="472" y="198" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">仅一书一见</text>
+<text x="472" y="240" font-size="7.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">标而不削</text>
+<line x1="472" y1="112" x2="472" y2="136" stroke="#D6CEBE" stroke-width="0.8"/>
+<rect x="402" y="124" width="140" height="8" fill="#994433" fill-opacity="0.30"/>
+<rect x="557" y="140" width="140" height="112" fill="#F1ECE0" fill-opacity="0.16" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="627" y="170" font-size="11.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">无据</text>
+<text x="627" y="198" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">补者以意填之</text>
+<text x="627" y="240" font-size="7.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">辨其伪</text>
+<line x1="627" y1="112" x2="627" y2="136" stroke="#D6CEBE" stroke-width="0.8"/>
+<rect x="557" y="124" width="140" height="8" fill="#994433" fill-opacity="0.13"/>
+<line x1="60" y1="290" x2="700" y2="290" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="320" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">法</text>
+<text x="138" y="320" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">异者两存　阙者标之　衍者削之　伪者辨之</text>
+<text x="96" y="358" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">守</text>
+<text x="138" y="358" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">孤说不即削，待后来可复考；疑而无度则废书</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">多闻阙疑，慎言其余</text>
+</svg>
