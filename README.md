@@ -927,3 +927,4 @@
 - [x] 第二十一章 一戚（主文·外戚传与武承嗣）＋双图 xt17-21-shishi / yili＋人物综述 renwu-wuchengsi
 - [x] 第二十二章 一主（主文·诸帝公主传与太平公主）＋双图 xt17-22-shishi / yili＋人物综述 renwu-taipinggongzhu
 - [x] 第二十三章 一夷（主文·四夷传与松赞干布）＋双图 xt17-23-shishi / yili＋人物综述 renwu-songzangganbu
+- [x] 第二十四章 一五（主疑·五行志与一行）＋双图 xt17-24-shishi / yili＋人物综述 renwu-yixing
