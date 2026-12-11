@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 门与位：宫城北门之枢</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="120" y="108" width="520" height="150" fill="#F7F4EE" stroke="#D6CEBE" stroke-width="0.9"/>
+<text x="380" y="130" font-size="8.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">宫　城</text>
+<rect x="300" y="140" width="160" height="40" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="380" y="165" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">太极殿（高祖）</text>
+<rect x="140" y="200" width="150" height="40" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="215" y="225" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">东宫（建成）</text>
+<rect x="470" y="200" width="150" height="40" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="0.8"/>
+<text x="545" y="225" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">天策府（世民）</text>
+<rect x="300" y="278" width="160" height="46" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<text x="380" y="302" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">玄武门</text>
+<text x="380" y="318" font-size="7.4" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">北门守将　掌开阖</text>
+<line x1="380" y1="180" x2="380" y2="274" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="246" font-size="7.6" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入朝之路</text>
+<text x="380" y="356" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">门开则秦兵入，门闭则东宫全：一二人之择，定半日之局</text>
+<text x="380" y="386" font-size="9" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">府重则逼储，储弱则门重；门一开阖，而制皆易主</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">得门者得先</text>
+</svg>
