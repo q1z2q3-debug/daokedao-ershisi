@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 名与笔：署者—倡者—执笔者</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="132" width="196" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="168" y="164" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">倡</text>
+<text x="168" y="190" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">赵莹</text>
+<text x="168" y="212" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">天福六年</text>
+<text x="168" y="230" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">奏请开局</text>
+<text x="168" y="248" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">始</text>
+<rect x="290" y="132" width="196" height="126" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="388" y="164" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">署</text>
+<text x="388" y="190" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">刘昫</text>
+<text x="388" y="212" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">开运二年</text>
+<text x="388" y="230" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">监修表进</text>
+<text x="388" y="248" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名</text>
+<rect x="510" y="132" width="196" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="608" y="164" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">笔</text>
+<text x="608" y="190" font-size="8.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">张昭远　贾纬　赵熙</text>
+<text x="608" y="212" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">分卷执笔</text>
+<text x="608" y="230" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">纪志传各主</text>
+<text x="608" y="248" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">实</text>
+<line x1="268" y1="192" x2="286" y2="192" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="488" y1="192" x2="506" y2="192" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="292" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名可归一人，笔不可归一人；混之，则读者以名论书</text>
+<line x1="60" y1="318" x2="700" y2="318" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="348" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">例</text>
+<text x="138" y="348" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">官修之史，例题监修之名；例者，非一人之私，是官修之体</text>
+<text x="96" y="386" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">手</text>
+<text x="138" y="386" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">同书之中，文气不一律、体例有小异，则知笔出数手</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">知署与作之别，则可以读一切官修之史</text>
+</svg>
