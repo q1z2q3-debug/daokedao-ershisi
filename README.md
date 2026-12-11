@@ -946,4 +946,5 @@
 - [x] 第三章 一杂（主体·十国与诸镇）＋双图 ts18-03-shishi / yili＋人物综述 renwu-qianliu
 - [x] 第四章 一梁（主事·朱温起于汴）＋双图 ts18-04-shishi / yili＋人物综述 renwu-zhuwen
 - [x] 第五章 一唐（主事·庄宗灭梁）＋双图 ts18-05-shishi / yili＋人物综述 renwu-licunxu
-- [ ] 第六章 一晋（主事·割燕云而称儿）
+- [x] 第六章 一晋（主事·割燕云而称儿）＋双图 ts18-06-shishi / yili＋人物综述 renwu-shijingtang
+- [ ] 第七章 一纪（主文·纪体之立）
