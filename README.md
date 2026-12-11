@@ -944,4 +944,5 @@
 - [x] 第一章 一修（主体·宋初诏修五代史）＋双图 ts18-01-shishi / yili＋人物综述 renwu-fanzhi
 - [x] 第二章 一断（主体·各朝各为正统）＋双图 ts18-02-shishi / yili＋人物综述 renwu-fengdao
 - [x] 第三章 一杂（主体·十国与诸镇）＋双图 ts18-03-shishi / yili＋人物综述 renwu-qianliu
-- [ ] 第四章 一梁（主事·朱温起于汴）
+- [x] 第四章 一梁（主事·朱温起于汴）＋双图 ts18-04-shishi / yili＋人物综述 renwu-zhuwen
+- [ ] 第五章 一唐（主事·庄宗灭梁）
