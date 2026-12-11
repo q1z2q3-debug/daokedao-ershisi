@@ -907,3 +907,4 @@
 - [x] 第九章 一艺（主体·艺文志与韦述）＋双图 xt17-09-shishi / yili＋人物综述 renwu-weishu
 - [x] 第十章 一礼（主体·礼乐志与张说）＋双图 xt17-10-shishi / yili＋人物综述 renwu-zhangshuo
 - [x] 第十一章 一刑（主体·刑法志与徐有功）＋双图 xt17-11-shishi / yili＋人物综述 renwu-xuyougong
+- [x] 第十二章 一镇（主疑·方镇与田承嗣）＋双图 xt17-12-shishi / yili＋人物综述 renwu-tianchengsi
