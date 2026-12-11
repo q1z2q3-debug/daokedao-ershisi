@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 河朔三镇：魏博—成德—卢龙</text>
+<line x1="190" y1="66" x2="570" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="104" y="130" width="152" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="180" y="162" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">魏博</text>
+<text x="180" y="192" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">田氏　后罗氏</text>
+<text x="180" y="218" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">牙兵最盛</text>
+<rect x="304" y="130" width="152" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="162" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">成德</text>
+<text x="380" y="192" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">王氏</text>
+<text x="380" y="218" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">扼井陉之口</text>
+<rect x="504" y="130" width="152" height="110" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="580" y="162" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">卢龙</text>
+<text x="580" y="192" font-size="8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">李氏　后朱氏</text>
+<text x="580" y="218" font-size="7.6" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">幽州之兵</text>
+<text x="380" y="278" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">自安史降将分授：名属朝廷，实同列国，历百五十年</text>
+<line x1="60" y1="308" x2="700" y2="308" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="338" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">始</text>
+<text x="138" y="338" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">其始以赏功：史朝义既平，以其降将分领三镇</text>
+<text x="96" y="376" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">固</text>
+<text x="138" y="376" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">其固以牙兵：牙兵得废立，兵为主而帅为客</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">其成以世袭，其固以牙兵</text>
+</svg>
