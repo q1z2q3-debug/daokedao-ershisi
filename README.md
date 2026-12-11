@@ -902,3 +902,4 @@
 - [x] 第四章 一志（主体·兵仪选三志与吕夏卿）＋双图 xt17-04-shishi / yili＋人物综述 renwu-lvxiaqing
 - [x] 第五章 一兵（主体·兵志与李光弼）＋双图 xt17-05-shishi / yili＋人物综述 renwu-liguangbi
 - [x] 第六章 一选（主体·选举志与杨绾）＋双图 xt17-06-shishi / yili＋人物综述 renwu-yangwan
+- [x] 第七章 一货（主体·食货志与刘晏）＋双图 xt17-07-shishi / yili＋人物综述 renwu-liuyan
