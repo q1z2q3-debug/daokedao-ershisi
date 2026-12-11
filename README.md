@@ -948,3 +948,4 @@
 - [x] 第五章 一唐（主事·庄宗灭梁）＋双图 ts18-05-shishi / yili＋人物综述 renwu-licunxu
 - [x] 第六章 一晋（主事·割燕云而称儿）＋双图 ts18-06-shishi / yili＋人物综述 renwu-shijingtang
 - [ ] 第七章 一纪（主文·纪体之立）
+- [x] 第二十五章 一历（主疑·历志与李淳风）＋双图 xt17-25-shishi / yili＋人物综述 renwu-lichunfeng
