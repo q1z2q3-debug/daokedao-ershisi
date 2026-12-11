@@ -890,4 +890,5 @@
 - [x] 第九章 一赋（主文·诗赋入传）＋双图 ts16-09-shishi / yili＋人物综述 renwu-dufu
 - [x] 第十章 一传（主文·列传之辞）＋双图 ts16-10-shishi / yili＋人物综述 renwu-guozhiyi
 - [x] 第十一章 一类（主文·类传之目）＋双图 ts16-11-shishi / yili＋人物综述 renwu-laijunchen
-- [ ] 第十二章 一蕃（主文·四夷传）
+- [x] 第十二章 一蕃（主文·四夷传）＋双图 ts16-12-shishi / yili＋人物综述 renwu-wencheng
+- [ ] 第十三章 一赞（主文·史臣曰）

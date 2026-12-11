@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 四传之分：东夷—西戎—南蛮—北狄</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="105" y="132" width="150" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="180" y="166" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">东夷</text>
+<text x="180" y="198" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">高丽　百济　新罗　日本</text>
+<text x="180" y="228" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">海东之国</text>
+<rect x="305" y="132" width="150" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="166" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">西戎</text>
+<text x="380" y="198" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">吐蕃　吐谷浑　党项</text>
+<text x="380" y="228" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">河陇以西</text>
+<rect x="505" y="132" width="150" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="580" y="166" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">南蛮</text>
+<text x="580" y="198" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">南诏　林邑　真腊</text>
+<text x="580" y="228" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">岭南以南</text>
+<rect x="86" y="262" width="588" height="34" fill="none" stroke="#B9AF9E" stroke-width="0.8"/>
+<text x="380" y="284" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">北狄：突厥　回纥　契丹　室韦　靺鞨——居其北，而记载最详，以其关华最切</text>
+<line x1="60" y1="318" x2="700" y2="318" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="348" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">记</text>
+<text x="138" y="348" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">世系、朝贡、战和：三者皆非蕃所自记，出于使者、译人、边吏</text>
+<text x="96" y="386" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">俗</text>
+<text x="138" y="386" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">居处饮食婚葬：俗者，非其政，是其生</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">其文似蕃，其笔实华</text>
+</svg>
