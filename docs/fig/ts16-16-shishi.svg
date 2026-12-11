@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 整录三层：迹—缝—讹</text>
+<line x1="210" y1="66" x2="550" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="82" y="136" width="176" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="170" y="168" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">迹</text>
+<text x="170" y="198" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">称谓　纪年　避讳</text>
+<text x="170" y="224" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一字不改，其源可指</text>
+<rect x="292" y="136" width="176" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="168" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">缝</text>
+<text x="380" y="198" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一段终　一段起</text>
+<text x="380" y="224" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">气不相属，最见拼接</text>
+<rect x="502" y="136" width="176" height="112" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="590" y="168" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">讹</text>
+<text x="590" y="198" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">年错　名错　沿旧</text>
+<text x="590" y="224" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">沿者非不能校，是不校</text>
+<text x="380" y="282" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">本纪整录诏敕，列传整录行状家传，志整录前史旧志：层异而袭同</text>
+<line x1="60" y1="314" x2="700" y2="314" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="344" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">改</text>
+<text x="138" y="344" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">改者少而关键：改称谓、删一节、补一语——改处即修史者之意</text>
+<text x="96" y="382" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">断</text>
+<text x="138" y="382" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">唐末无国史可袭，则不得不自撰：自撰处，其文最疏</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">其真者旧史之真，其误者旧史之误</text>
+</svg>

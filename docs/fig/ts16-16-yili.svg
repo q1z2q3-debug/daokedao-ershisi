@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 述而不作：存真与存讳</text>
+<line x1="210" y1="66" x2="550" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="125" y="132" width="150" height="108" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="164" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">旧史</text>
+<text x="200" y="194" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其真　其讳</text>
+<text x="200" y="220" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">材之所自</text>
+<rect x="305" y="132" width="150" height="108" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="164" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">新史</text>
+<text x="380" y="194" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">述而不作</text>
+<text x="380" y="220" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不改为笔</text>
+<rect x="485" y="132" width="150" height="108" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="560" y="164" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">读者</text>
+<text x="560" y="194" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以旧讳为新论</text>
+<text x="560" y="220" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">最易之失</text>
+<line x1="283" y1="186" x2="301" y2="186" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="463" y1="186" x2="481" y2="186" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="278" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">述而不作，其长在存，其短亦在存：存者并其讳而存之</text>
+<line x1="60" y1="308" x2="700" y2="308" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="338" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">辨</text>
+<text x="138" y="338" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">先辨其缝：何处是旧，何处是新。旧者考其时，新者考其人</text>
+<text x="96" y="376" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">问</text>
+<text x="138" y="376" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">是史之廉，还是史之怠？廉者存人，怠者省己</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">缝处一辨，则廉怠自见</text>
+</svg>
