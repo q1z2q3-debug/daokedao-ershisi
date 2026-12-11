@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 诗赋入传三例：李白—杜甫—元白</text>
+<line x1="220" y1="66" x2="540" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="110" y="132" width="160" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="190" y="166" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">李白</text>
+<text x="190" y="196" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">传简而诗不录</text>
+<text x="190" y="224" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名满天下，传止数行</text>
+<rect x="300" y="132" width="160" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="166" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">杜甫</text>
+<text x="380" y="196" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">诗略举，事为主</text>
+<text x="380" y="224" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以诗名而传以人事</text>
+<rect x="490" y="132" width="160" height="116" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="570" y="166" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">元白</text>
+<text x="570" y="196" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">诗多入传</text>
+<text x="570" y="224" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">人以诗传，诗亦以人传</text>
+<text x="380" y="286" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一问题出：史录诗，是为诗，还是为观其世？</text>
+<line x1="60" y1="316" x2="700" y2="316" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="346" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">体</text>
+<text x="138" y="346" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">古赋尚辞，律赋尚律，文赋尚意；一代之好尚，即一代之文</text>
+<text x="96" y="384" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">择</text>
+<text x="138" y="384" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">非全录，是择录；择者之意，过于录者之辞</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">史为事设，不为诗设</text>
+</svg>
