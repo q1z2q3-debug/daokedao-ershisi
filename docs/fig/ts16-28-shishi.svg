@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 唐之五环</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="328" y="76" width="104" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="98" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">田籍</text>
+<text x="380" y="117" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">养兵与税</text>
+<rect x="471" y="180" width="104" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="523" y="202" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">兵将</text>
+<text x="523" y="221" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">内重外轻</text>
+<rect x="416" y="347" width="104" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="468" y="369" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">人文</text>
+<text x="468" y="388" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">取人之本</text>
+<rect x="240" y="347" width="104" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="292" y="369" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">议驳</text>
+<text x="292" y="388" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">制政之器</text>
+<rect x="185" y="180" width="104" height="52" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="237" y="202" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">律界</text>
+<text x="237" y="221" font-size="7.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">守法之界</text>
+<line x1="417" y1="129" x2="485" y2="179" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="514" y1="233" x2="477" y2="346" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="416" y1="373" x2="344" y2="373" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="283" y1="346" x2="246" y2="233" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="275" y1="179" x2="343" y2="129" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="256" font-size="10" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">相须</text>
+<text x="380" y="418" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">五环相衔，一环扣一环；扣合则庸主亦足以守成</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">唐之兴不在明君，在制相须</text>
+</svg>
