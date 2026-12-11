@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 两税之转：本在丁 → 本在资</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="96" y="132" width="230" height="140" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="211" y="160" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">旧　租庸调</text>
+<text x="211" y="186" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以丁身为本</text>
+<text x="211" y="210" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">租、庸、调三目</text>
+<text x="211" y="234" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">籍三年一造</text>
+<text x="211" y="258" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">丁逃则税虚</text>
+<rect x="434" y="132" width="230" height="140" fill="#F7F4EE" stroke="#994433" stroke-width="1.2"/>
+<text x="549" y="160" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">新　两税法</text>
+<text x="549" y="186" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以资产为宗</text>
+<text x="549" y="210" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">户无主客　见居为簿</text>
+<text x="549" y="234" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">人无丁中　贫富为差</text>
+<text x="549" y="258" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">量出制入　夏秋两征</text>
+<line x1="326" y1="202" x2="428" y2="202" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="377" y="194" font-size="8" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">建中元年</text>
+<line x1="60" y1="300" x2="700" y2="300" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="330" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">得</text>
+<text x="138" y="330" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">目减而简，简则可久；一岁之入倍于旧</text>
+<text x="96" y="368" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">失</text>
+<text x="138" y="368" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">并目而附加日繁；资可匿则税不均</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">易其本，则一代之财与政俱易</text>
+</svg>
