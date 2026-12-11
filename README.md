@@ -892,7 +892,8 @@
 - [x] 第十一章 一类（主文·类传之目）＋双图 ts16-11-shishi / yili＋人物综述 renwu-laijunchen
 - [x] 第十二章 一蕃（主文·四夷传）＋双图 ts16-12-shishi / yili＋人物综述 renwu-wencheng
 - [x] 第十三章 一赞（主文·史臣曰与赞）＋双图 ts16-13-shishi / yili＋人物综述 renwu-liuzhiji
-- [ ] 第十四章 一顺（笔·顺叙编年）
+- [x] 第十四章 一顺（笔·顺叙编年）＋双图 ts16-14-shishi / yili＋人物综述 renwu-wujing
+- [ ] 第十五章 一互（笔·本纪列传互见）
 
 ## 第十七卷《新唐书》（v1.0.87·三十章立目）
 

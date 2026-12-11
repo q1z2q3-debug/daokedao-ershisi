@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 年—月—日：三级相系</text>
+<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="125" y="140" width="150" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="172" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">年</text>
+<text x="200" y="200" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">改元　正月　闰</text>
+<text x="200" y="224" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一举而统绪明</text>
+<rect x="305" y="140" width="150" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="172" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">月</text>
+<text x="380" y="200" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以月系年</text>
+<text x="380" y="224" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一月为一节</text>
+<rect x="485" y="140" width="150" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="560" y="172" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">日</text>
+<text x="560" y="200" font-size="7.8" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以日系月　干支</text>
+<text x="560" y="224" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一日为一事</text>
+<line x1="285" y1="192" x2="303" y2="192" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="465" y1="192" x2="483" y2="192" stroke="#7C6D5C" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="278" font-size="9.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">如绳贯珠：时先事后者，非事轻，是时不可易</text>
+<line x1="60" y1="306" x2="700" y2="306" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="336" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">简</text>
+<text x="138" y="336" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">一代之事尽于二十卷：择其关国者，去其繁</text>
+<text x="96" y="374" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">阙</text>
+<text x="138" y="374" font-size="9.5" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">不书日、不书地、不书人，皆有其故：阙处即笔</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">其文如历：历不载因果，只载日月</text>
+</svg>
