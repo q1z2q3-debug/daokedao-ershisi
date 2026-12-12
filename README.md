@@ -953,7 +953,8 @@
 - [x] 第十章 一杂传（主文·不可系者）＋双图 ts18-10-shishi / yili＋人物综述 renwu-gaojixing
 - [x] 第十一章 一录（主文·实录之录）＋双图 ts18-11-shishi / yili＋人物综述 renwu-wangyucheng
 - [x] 第十二章 一诰（主文·诏诰之文）＋双图 ts18-12-shishi / yili＋人物综述 renwu-hening
-- [ ] 第十三章 一谶（主文·谶纬之辞）
+- [x] 第十三章 一谶（主文·谶纬之辞）＋双图 ts18-13-shishi / yili＋人物综述 renwu-wangpu-zhou
+- [ ] 第十四章 一速（主笔·速成之笔）
 - [x] 第二十五章 一历（主疑·历志与李淳风）＋双图 xt17-25-shishi / yili＋人物综述 renwu-lichunfeng
 - [x] 第二十六章 一职（主制·百官志与陆贽）＋双图 xt17-26-shishi / yili＋人物综述 renwu-luzhi
 - [x] 第二十七章 一赞（主笔·论赞与刘知几）＋双图 xt17-27-shishi / yili＋人物综述 renwu-liuzhiji

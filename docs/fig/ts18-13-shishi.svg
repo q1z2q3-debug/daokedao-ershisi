@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一谶三段：出—传—验</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="38" y="140" width="172" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="124" y="174" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">出</text>
+<text x="124" y="208" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">童谣木牌</text>
+<text x="124" y="228" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">石刻梦语</text>
+<text x="124" y="248" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">多在人疑之际</text>
+<rect x="294" y="140" width="172" height="126" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="174" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">传</text>
+<text x="380" y="208" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">众口相传</text>
+<text x="380" y="228" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">韵语渐定</text>
+<text x="380" y="248" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">传者不详其人</text>
+<rect x="550" y="140" width="172" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="636" y="174" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">验</text>
+<text x="636" y="208" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">点检作天子</text>
+<text x="636" y="228" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">陈桥果应</text>
+<text x="636" y="248" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">后事之合</text>
+<line x1="210" y1="202" x2="226" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="466" y1="202" x2="482" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="300" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其出在疑，其传在口，其验在后</text>
+<line x1="60" y1="326" x2="700" y2="326" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="354" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">隐</text>
+<text x="138" y="354" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">「点检」者官名，非人名；不著其姓，则人人可当之，而终归一人</text>
+<text x="96" y="390" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">果</text>
+<text x="138" y="390" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">书「果验」则谶成史实，书「或云」则谶存疑：一字之别而信疑分</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">谶者，后验之文</text>
+</svg>

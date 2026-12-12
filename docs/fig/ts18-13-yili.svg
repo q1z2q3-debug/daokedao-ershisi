@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 一辞两受：文与神</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="230" y="100" width="300" height="56" fill="#F1ECE0" stroke="#994433" stroke-width="1.2"/>
+<text x="380" y="124" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">一辞　隐语韵语</text>
+<text x="380" y="142" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不著姓名　不著年月</text>
+<line x1="300" y1="160" x2="230" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="460" y1="160" x2="530" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<rect x="80" y="206" width="270" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="215" y="232" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">君子以为文</text>
+<text x="215" y="252" font-size="7.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">史馆载之而不信</text>
+<text x="215" y="274" font-size="8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">谶止为史料</text>
+<rect x="410" y="206" width="270" height="96" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="545" y="232" font-size="10" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">百姓以为神</text>
+<text x="545" y="252" font-size="7.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">闾巷传之而不已</text>
+<text x="545" y="274" font-size="8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">谶终成其神</text>
+<text x="380" y="330" font-size="9.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一辞而两受：此其能动人，亦其不可为据</text>
+<line x1="60" y1="352" x2="700" y2="352" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="380" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">用</text>
+<text x="138" y="380" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">谶不自验，用之者使之验：一人用之以自代，则谶为其阶</text>
+<text x="96" y="412" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">禁</text>
+<text x="138" y="412" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">禁而愈传，讳而愈显：故谶之禁，常为谶之助</text>
+<line x1="60" y1="456" x2="700" y2="456" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="482" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">不问其验，问其谁用之</text>
+</svg>
