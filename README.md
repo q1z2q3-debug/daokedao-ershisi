@@ -963,7 +963,8 @@
 - [x] 第二十章 一河（主势·黄河之势）＋双图 ts18-20-shishi / yili＋人物综述 renwu-liuxun
 - [x] 第二十一章 一燕（主势·燕云之势）＋双图 ts18-21-shishi / yili＋人物综述 renwu-liuzhiyuan
 - [x] 第二十二章 一镇（主势·藩镇之势）＋双图 ts18-22-shishi / yili＋人物综述 renwu-guowei
-- [ ] 第二十三章 一军（制五·禁军之制）
+- [x] 第二十三章 一军（主制·禁军之制）＋双图 ts18-23-shishi / yili＋人物综述 renwu-zhangyongde
+- [ ] 第二十四章 一使（主制·枢密使与使职）
 - [x] 第二十五章 一历（主疑·历志与李淳风）＋双图 xt17-25-shishi / yili＋人物综述 renwu-lichunfeng
 - [x] 第二十六章 一职（主制·百官志与陆贽）＋双图 xt17-26-shishi / yili＋人物综述 renwu-luzhi
 - [x] 第二十七章 一赞（主笔·论赞与刘知几）＋双图 xt17-27-shishi / yili＋人物综述 renwu-liuzhiji
