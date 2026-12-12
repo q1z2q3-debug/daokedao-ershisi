@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一杂传三段：处国—处人—处名</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="38" y="140" width="172" height="126" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="124" y="174" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">处国</text>
+<text x="124" y="208" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">世袭僭伪</text>
+<text x="124" y="228" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">外国</text>
+<text x="124" y="248" font-size="7.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">十国不入本纪</text>
+<rect x="294" y="140" width="172" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="174" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">处人</text>
+<text x="380" y="208" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">历仕者</text>
+<text x="380" y="228" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">系于终仕</text>
+<text x="380" y="248" font-size="7.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一传而五朝备</text>
+<rect x="550" y="140" width="172" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="636" y="174" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">处名</text>
+<text x="636" y="208" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">无系者</text>
+<text x="636" y="228" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以「附」存</text>
+<text x="636" y="248" font-size="7.3" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">位不列而事不没</text>
+<line x1="210" y1="202" x2="226" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="466" y1="202" x2="482" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="300" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其国以目分，其人以终系，其名以附存</text>
+<line x1="60" y1="326" x2="700" y2="326" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="354" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">贬</text>
+<text x="138" y="354" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">书「僭」书「自」，其名不正；名不正者，其位不高</text>
+<text x="96" y="390" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">容</text>
+<text x="138" y="390" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">十国之事、历仕之政，非此一目无所归；无所归则亡</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">杂者非杂其人，是杂其位</text>
+</svg>

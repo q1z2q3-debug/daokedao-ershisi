@@ -950,7 +950,8 @@
 - [x] 第七章 一纪（主文·纪体之立）＋双图 ts18-07-shishi / yili＋人物综述 renwu-lifang
 - [x] 第八章 一志（主文·十志之统）＋双图 ts18-08-shishi / yili＋人物综述 renwu-wangpu
 - [x] 第九章 一传（主文·类传之分）＋双图 ts18-09-shishi / yili＋人物综述 renwu-jingxiang
-- [ ] 第十章 一杂传（主文·不可系者）
+- [x] 第十章 一杂传（主文·不可系者）＋双图 ts18-10-shishi / yili＋人物综述 renwu-gaojixing
+- [ ] 第十一章 一录（主文·实录之录）
 - [x] 第二十五章 一历（主疑·历志与李淳风）＋双图 xt17-25-shishi / yili＋人物综述 renwu-lichunfeng
 - [x] 第二十六章 一职（主制·百官志与陆贽）＋双图 xt17-26-shishi / yili＋人物综述 renwu-luzhi
 - [x] 第二十七章 一赞（主笔·论赞与刘知几）＋双图 xt17-27-shishi / yili＋人物综述 renwu-liuzhiji
@@ -958,3 +959,6 @@
 - [x] 第二十九章 一读（主笔·考异之读与钱大昕）＋双图 xt17-29-shishi / yili＋人物综述 renwu-qian-da-xin
 - [x] 第三十章 一断（主笔·全书之断与欧阳修，卷终）＋双图 xt17-30-shishi / yili＋人物综述回先生renwu-ouyangxiu（后段补记）
 - [x] 第十七卷《新唐书》三十章全部完成 · v1.1.16
+
+## 第十九卷《新五代史》（v1.1.17·三十章立目）
+- [x] 纲目三十章立目（gangmu19.html）：一呜起首，三十章以「两史对读」收卷
