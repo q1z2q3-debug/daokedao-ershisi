@@ -956,3 +956,5 @@
 - [x] 第二十七章 一赞（主笔·论赞与刘知几）＋双图 xt17-27-shishi / yili＋人物综述 renwu-liuzhiji
 - [x] 第二十八章 一疑（主疑·纠谬与吴缜）＋双图 xt17-28-shishi / yili＋人物综述 renwu-wuzhen
 - [x] 第二十九章 一读（主笔·考异之读与钱大昕）＋双图 xt17-29-shishi / yili＋人物综述 renwu-qian-da-xin
+- [x] 第三十章 一断（主笔·全书之断与欧阳修，卷终）＋双图 xt17-30-shishi / yili＋人物综述回先生renwu-ouyangxiu（后段补记）
+- [x] 第十七卷《新唐书》三十章全部完成 · v1.1.16
