@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一汴三段：起于汴—都于汴—困于汴</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="38" y="140" width="172" height="126" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="124" y="174" font-size="12.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">起于汴</text>
+<text x="124" y="210" font-size="7.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">宣武一镇</text>
+<text x="124" y="230" font-size="7.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">收四方亡命</text>
+<text x="124" y="254" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其起以地之便</text>
+<rect x="294" y="140" width="172" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="174" font-size="12.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">都于汴</text>
+<text x="380" y="210" font-size="7.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">梁晋汉周都之</text>
+<text x="380" y="230" font-size="7.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">独后唐都洛</text>
+<text x="380" y="254" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其都以运之利</text>
+<rect x="550" y="140" width="172" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="636" y="174" font-size="12.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">困于汴</text>
+<text x="636" y="210" font-size="7.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">城不以山河为固</text>
+<text x="636" y="230" font-size="7.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">而以兵为固</text>
+<text x="636" y="254" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其困以险之无</text>
+<line x1="210" y1="202" x2="226" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="466" y1="202" x2="482" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="300" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">四达之冲，非守之固；水陆辐辏，无一山可倚</text>
+<line x1="60" y1="326" x2="700" y2="326" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="354" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">聚</text>
+<text x="138" y="354" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">四方之财、之兵、之人皆聚一处：聚则强，而聚者亦为众矢之的</text>
+<text x="96" y="390" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">脆</text>
+<text x="138" y="390" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">漕一断则都困，兵一散则城空：其强在一时之聚，其弱在一线之断</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">恃兵之国，终为兵所制</text>
+</svg>
