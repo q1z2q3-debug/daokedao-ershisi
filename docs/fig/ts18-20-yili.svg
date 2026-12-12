@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 水之三用：界—兵—命</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="126" width="196" height="150" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="154" y="162" font-size="12.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">界</text>
+<text x="154" y="192" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">限敌骑</text>
+<text x="154" y="212" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">渡与不渡定胜负</text>
+<text x="154" y="258" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">可倚</text>
+<rect x="292" y="126" width="196" height="150" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="390" y="162" font-size="12.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">兵</text>
+<text x="390" y="192" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">凿堤灌敌</text>
+<text x="390" y="212" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">伤敌亦伤其民</text>
+<text x="390" y="258" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">可畏</text>
+<rect x="528" y="126" width="196" height="150" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="626" y="162" font-size="12.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">命</text>
+<text x="626" y="192" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">漕粟给都</text>
+<text x="626" y="212" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">河改则漕废</text>
+<text x="626" y="258" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不可恃</text>
+<line x1="256" y1="200" x2="286" y2="200" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="492" y1="200" x2="522" y2="200" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="300" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一水而三用：用异则势异，势异则笔亦异</text>
+<line x1="60" y1="326" x2="700" y2="326" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="356" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《孟子·告子下》白圭曰「丹之治水也愈于禹」，孟子斥之曰「以邻国为壑」</text>
+<text x="96" y="386" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">决河限敌，正是以壑予邻：壑不必邻，壑即其民；水不必敌，水即其田</text>
+<text x="96" y="418" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">河之为势，在其不可定：不可定，故可倚而不可恃</text>
+<line x1="60" y1="452" x2="700" y2="452" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="478" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">以水为兵者，伤敌亦伤其民</text>
+</svg>
