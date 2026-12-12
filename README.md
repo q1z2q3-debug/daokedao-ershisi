@@ -949,7 +949,8 @@
 - [x] 第六章 一晋（主事·割燕云而称儿）＋双图 ts18-06-shishi / yili＋人物综述 renwu-shijingtang
 - [x] 第七章 一纪（主文·纪体之立）＋双图 ts18-07-shishi / yili＋人物综述 renwu-lifang
 - [x] 第八章 一志（主文·十志之统）＋双图 ts18-08-shishi / yili＋人物综述 renwu-wangpu
-- [ ] 第九章 一传（主文·类传之分）
+- [x] 第九章 一传（主文·类传之分）＋双图 ts18-09-shishi / yili＋人物综述 renwu-jingxiang
+- [ ] 第十章 一杂传（主文·不可系者）
 - [x] 第二十五章 一历（主疑·历志与李淳风）＋双图 xt17-25-shishi / yili＋人物综述 renwu-lichunfeng
 - [x] 第二十六章 一职（主制·百官志与陆贽）＋双图 xt17-26-shishi / yili＋人物综述 renwu-luzhi
 - [x] 第二十七章 一赞（主笔·论赞与刘知几）＋双图 xt17-27-shishi / yili＋人物综述 renwu-liuzhiji
