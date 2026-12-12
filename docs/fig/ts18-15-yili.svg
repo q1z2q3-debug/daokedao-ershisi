@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 以字逆事：讳词与实事</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<text x="200" y="102" font-size="9.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">讳　词</text>
+<text x="560" y="102" font-size="9.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">实　事</text>
+<rect x="90" y="120" width="220" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="154" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">暴崩</text>
+<rect x="450" y="120" width="220" height="56" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="560" y="154" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">弑　或被兵所及</text>
+<line x1="316" y1="148" x2="442" y2="148" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="379" y="142" font-size="7.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">易字</text>
+<rect x="90" y="196" width="220" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="230" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">逊位</text>
+<rect x="450" y="196" width="220" height="56" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="560" y="230" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">废　或幽于别宫</text>
+<line x1="316" y1="224" x2="442" y2="224" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="379" y="218" font-size="7.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">易字</text>
+<rect x="90" y="272" width="220" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="200" y="306" font-size="12" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="4">班师</text>
+<rect x="450" y="272" width="220" height="56" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="560" y="306" font-size="9.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">败绩　或全军覆没</text>
+<line x1="316" y1="300" x2="442" y2="300" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="379" y="294" font-size="7.4" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">易字</text>
+<line x1="60" y1="352" x2="700" y2="352" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="380" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">移</text>
+<text x="138" y="380" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">讳于纪者移书于传，讳于本朝者移书他朝：非不书，是不书于此</text>
+<text x="96" y="412" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">缝</text>
+<text x="138" y="412" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">「或云」「莫知其由」：既不能直书，又不忍尽灭，则留一线</text>
+<line x1="60" y1="456" x2="700" y2="456" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="482" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">讳存则史不全，讳尽去则史不文</text>
+</svg>
