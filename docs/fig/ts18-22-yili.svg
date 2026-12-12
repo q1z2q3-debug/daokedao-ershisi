@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 镇之循环：拥帅—为君—酬功—兵变</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="180" y="120" width="140" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="250" y="155" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">拥　帅</text>
+<rect x="400" y="120" width="140" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="470" y="155" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">为　君</text>
+<rect x="400" y="330" width="140" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="470" y="365" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">酬　功</text>
+<rect x="180" y="330" width="140" height="58" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="250" y="365" font-size="11.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">兵　变</text>
+<line x1="322" y1="149" x2="396" y2="149" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<line x1="470" y1="184" x2="470" y2="322" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<line x1="396" y1="359" x2="322" y2="359" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<line x1="250" y1="322" x2="250" y2="184" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="360" y="140" font-size="7.6" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">牙兵拥立</text>
+<text x="484" y="248" font-size="7.6" fill="#5A5348" font-family="Noto Serif CJK SC, Songti SC, serif">分镇赏功</text>
+<text x="360" y="352" font-size="7.6" fill="#5A5348" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">厚养爪牙</text>
+<text x="236" y="248" font-size="7.6" fill="#5A5348" text-anchor="end" font-family="Noto Serif CJK SC, Songti SC, serif">反噬其主</text>
+<text x="360" y="264" font-size="13" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">一　镇</text>
+<line x1="60" y1="418" x2="700" y2="418" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="444" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《汉书·贾谊传》「众建诸侯而少其力」：本为制之，而五代分镇者只分名号</text>
+<text x="96" y="472" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">一环既合，则国与镇同其命运</text>
+</svg>
