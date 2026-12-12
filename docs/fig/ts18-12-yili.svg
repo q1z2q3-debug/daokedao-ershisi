@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 一诰四环：草—宣—奉—及民</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="305" y="104" width="150" height="56" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="380" y="128" font-size="10.5" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">草诏</text>
+<text x="380" y="146" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">词臣　翰林学士</text>
+<rect x="520" y="234" width="150" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="595" y="258" font-size="10.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">宣行</text>
+<text x="595" y="276" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">门下　中书</text>
+<rect x="305" y="364" width="150" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="388" font-size="10.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">奉行</text>
+<text x="380" y="406" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">有司　州县</text>
+<rect x="210" y="234" width="150" height="56" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="285" y="258" font-size="10.5" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">及民</text>
+<text x="285" y="276" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">蠲租　赈饥</text>
+<line x1="458" y1="166" x2="514" y2="228" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="516" y1="296" x2="458" y2="358" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="302" y1="358" x2="352" y2="296" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="352" y1="222" x2="306" y2="172" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="440" y="252" font-size="16" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">诰</text>
+<text x="440" y="272" font-size="7.4" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">告也</text>
+<text x="440" y="322" font-size="7.2" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一环断　则诰为空文</text>
+<line x1="60" y1="440" x2="700" y2="440" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="466" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">告而能行则诰为重，告而不行则诰为文</text>
+</svg>
