@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 收卷三事：诏修—分撰—进书</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="38" y="140" width="172" height="126" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="124" y="176" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">诏　修</text>
+<text x="124" y="214" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">开宝六年四月</text>
+<text x="124" y="234" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">宰执监修</text>
+<text x="124" y="258" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其名在监修</text>
+<rect x="294" y="140" width="172" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="176" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">分　撰</text>
+<text x="380" y="214" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">五人各分一朝</text>
+<text x="380" y="234" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">据实录而修</text>
+<text x="380" y="258" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其手在分撰</text>
+<rect x="550" y="140" width="172" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="636" y="176" font-size="12" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">进　书</text>
+<text x="636" y="214" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">七年闰十月</text>
+<text x="636" y="234" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">百五十卷</text>
+<text x="636" y="258" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其凭在表</text>
+<line x1="210" y1="202" x2="226" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="466" y1="202" x2="482" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="302" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名署一人，笔分数手：「等撰」二字，即其全书之实</text>
+<line x1="60" y1="326" x2="700" y2="326" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="354" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">总</text>
+<text x="138" y="354" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">监修定体例、分卷帙、裁去取；纲在监修，目在各人</text>
+<text x="96" y="390" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">署</text>
+<text x="138" y="390" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">名署于表、于卷首：名归一人，而后世之议亦归一人</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">署当则众手可统，署不当则一人代众受责</text>
+</svg>
