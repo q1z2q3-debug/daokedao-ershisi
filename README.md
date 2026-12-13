@@ -965,7 +965,8 @@
 - [x] 第二十二章 一镇（主势·藩镇之势）＋双图 ts18-22-shishi / yili＋人物综述 renwu-guowei
 - [x] 第二十三章 一军（主制·禁军之制）＋双图 ts18-23-shishi / yili＋人物综述 renwu-zhangyongde
 - [x] 第二十四章 一使（主制·使职与枢密）＋双图 ts18-24-shishi / yili＋人物综述 renwu-guochongtao
-- [ ] 第二十五章 一租（主制·两税与征敛）
+- [x] 第二十五章 一租（主制·两税与征敛）＋双图 ts18-25-shishi / yili＋人物综述 renwu-wangzhang
+- [ ] 第二十六章 一选（主制·科举与铨选）
 - [x] 第二十五章 一历（主疑·历志与李淳风）＋双图 xt17-25-shishi / yili＋人物综述 renwu-lichunfeng
 - [x] 第二十六章 一职（主制·百官志与陆贽）＋双图 xt17-26-shishi / yili＋人物综述 renwu-luzhi
 - [x] 第二十七章 一赞（主笔·论赞与刘知几）＋双图 xt17-27-shishi / yili＋人物综述 renwu-liuzhiji

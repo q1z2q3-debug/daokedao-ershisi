@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 一斛之旅：正额—加耗—折纳—支移</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="126" width="148" height="120" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="130" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">正　额</text>
+<text x="130" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">亩有则　户有等</text>
+<text x="130" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名之数也</text>
+<line x1="208" y1="186" x2="225" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="228" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="302" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">加　耗</text>
+<text x="302" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">省耗　鼠雀耗</text>
+<text x="302" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">斛外加升</text>
+<line x1="380" y1="186" x2="397" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="400" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="474" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">折　纳</text>
+<text x="474" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">钱折物　物折钱</text>
+<text x="474" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">低昂在吏</text>
+<line x1="552" y1="186" x2="569" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="572" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="646" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">支　移</text>
+<text x="646" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">移此输彼</text>
+<text x="646" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">道远费重</text>
+<text x="380" y="276" font-size="9.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一斛出门，四过其关；名一而实倍，非一日之加，是四累之成</text>
+<line x1="60" y1="300" x2="700" y2="300" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="330" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《论语·颜渊》有若对哀公「百姓足，君孰与不足？百姓不足，君孰与足？」</text>
+<text x="96" y="360" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">五代反之：先计君之足，后问民之足；取愈精则国愈贫</text>
+<text x="96" y="392" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">故问其耗之名目：额轻耗重则轻者为饵，额重耗少则重者可量</text>
+<line x1="60" y1="436" x2="700" y2="436" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="462" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">取之有度则血行，取之无度则血竭而国亦枯</text>
+</svg>
