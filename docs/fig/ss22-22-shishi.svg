@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一边三事：镇—饷—讳</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="126" width="196" height="130" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="154" y="160" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">镇</text>
+<text x="154" y="188" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">九边万里</text>
+<text x="154" y="206" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">辽东为重</text>
+<text x="154" y="224" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">卫所关隘</text>
+<text x="154" y="240" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其形</text>
+<line x1="256" y1="190" x2="285" y2="190" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="292" y="126" width="196" height="130" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="390" y="160" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">饷</text>
+<text x="390" y="188" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">岁数百万</text>
+<text x="390" y="206" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">太仓之半</text>
+<text x="390" y="224" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">加派而竭</text>
+<text x="390" y="240" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其力</text>
+<line x1="492" y1="190" x2="521" y2="190" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="528" y="126" width="196" height="130" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="626" y="160" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">讳</text>
+<text x="626" y="188" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">建州之事</text>
+<text x="626" y="206" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">万历至崇祯</text>
+<text x="626" y="224" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">书之甚略</text>
+<text x="626" y="240" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其隐</text>
+<text x="380" y="278" font-size="9.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">镇立则边有形，饷给则边有力，讳深则边有隐</text>
+<line x1="60" y1="300" x2="700" y2="300" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="330" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《孙子·谋攻》：上兵伐谋，其次伐交，其次伐兵，其下攻城</text>
+<text x="96" y="360" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">饷出于屯则边自固，饷出于加派则边与国俱困</text>
+<text x="96" y="392" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">疑在两端：画内外之界，抑掩内外之势</text>
+<line x1="60" y1="436" x2="700" y2="436" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="462" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">以镇叙边，以饷叙困，以略叙讳</text>
+</svg>
