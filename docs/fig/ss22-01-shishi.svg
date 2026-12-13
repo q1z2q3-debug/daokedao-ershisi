@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 两诏三朝：初诏—再局—刊成</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="38" y="132" width="172" height="140" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="124" y="168" font-size="11.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">初　诏</text>
+<text x="124" y="200" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">顺治二年</text>
+<text x="124" y="218" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">天下未定</text>
+<text x="124" y="236" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">开局无成</text>
+<text x="124" y="262" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其名</text>
+<rect x="294" y="132" width="172" height="140" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="380" y="168" font-size="11.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">再　局</text>
+<text x="380" y="200" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">康熙十八年</text>
+<text x="380" y="218" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">鸿博征士</text>
+<text x="380" y="236" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">万斯同立例</text>
+<text x="380" y="262" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其实</text>
+<rect x="550" y="132" width="172" height="140" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="636" y="168" font-size="11.6" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">刊　成</text>
+<text x="636" y="200" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">乾隆四年</text>
+<text x="636" y="218" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">三百三十二卷</text>
+<text x="636" y="236" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">三朝屡修</text>
+<text x="636" y="262" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其定</text>
+<line x1="210" y1="202" x2="226" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="466" y1="202" x2="482" y2="202" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="304" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一书之成，系于三主之志：六十年间，局开而复合，稿成而屡改</text>
+<line x1="60" y1="326" x2="700" y2="326" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="354" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">统</text>
+<text x="138" y="354" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">清以异族入主，须一书以证其承明之统</text>
+<text x="96" y="390" font-size="10" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">网</text>
+<text x="138" y="390" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">康雍乾间文网日密：密则讳生，讳生则稿屡改</text>
+<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="470" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">局开则材集而例立，局虚则诏为一纸之文</text>
+</svg>
