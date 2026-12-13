@@ -969,7 +969,8 @@
 - [x] 第二十六章 一选（主制·科举与铨选）＋双图 ts18-26-shishi / yili＋人物综述 renwu-zhaoshangjiao
 - [x] 第二十七章 一律（主制·刑律与断狱）＋双图 ts18-27-shishi / yili＋人物综述 renwu-shihongzhao
 - [x] 第二十八章 一义（主义·五代之得失）＋双图 ts18-28-shishi / yili＋人物综述 renwu-chairong
-- [ ] 第二十九章 一疑（疑·回于体）
+- [x] 第二十九章 一疑（疑·回于体）＋双图 ts18-29-shishi / yili＋人物综述 renwu-luduoxun
+- [ ] 第三十章 薛居正（文八·收卷）
 - [x] 第二十五章 一历（主疑·历志与李淳风）＋双图 xt17-25-shishi / yili＋人物综述 renwu-lichunfeng
 - [x] 第二十六章 一职（主制·百官志与陆贽）＋双图 xt17-26-shishi / yili＋人物综述 renwu-luzhi
 - [x] 第二十七章 一赞（主笔·论赞与刘知几）＋双图 xt17-27-shishi / yili＋人物综述 renwu-liuzhiji
