@@ -1098,3 +1098,4 @@
 - [x] 第二章 一纪（主文·本纪二十五卷）juan23-02-yiji.html＋双图 ss23-02-shishi / yili＋人物综述 吴廷燮
 - [x] 第三章 一志（主文·志一百四十二卷）juan23-03-yizhi.html＋双图 ss23-03-shishi / yili＋人物综述 王树枏
 - [x] 第四章 一表（主文·表五十三卷）juan23-04-yibiao.html＋双图 ss23-04-shishi / yili＋人物综述 唐邦治
+- [x] 卷二十二第二十四章 一厂（主制·厂卫与诏狱）＋双图 ss22-24-shishi / yili＋人物综述 刘瑾（v1.2.24）
