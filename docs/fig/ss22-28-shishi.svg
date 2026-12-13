@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一义三段：得—失—所以</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="120" width="242" height="64" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="82" y="160" font-size="13" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">得</text>
+<text x="124" y="146" font-size="8.2" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">复汉家之统</text>
+<text x="124" y="168" font-size="7.2" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">废丞相、定赋役，其始之得</text>
+<rect x="470" y="120" width="232" height="64" fill="none" stroke="#D6CEBE" stroke-width="0.9"/>
+<rect x="56" y="198" width="242" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="82" y="238" font-size="13" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">失</text>
+<text x="124" y="224" font-size="8.2" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">加派·召募·资格</text>
+<text x="124" y="246" font-size="7.2" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">三者皆非初制，而皆为初制所许</text>
+<rect x="470" y="198" width="232" height="64" fill="none" stroke="#D6CEBE" stroke-width="0.9"/>
+<rect x="56" y="276" width="242" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="82" y="316" font-size="13" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">所以</text>
+<text x="124" y="302" font-size="8.2" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">制以「防」立</text>
+<text x="124" y="324" font-size="7.2" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">防久则滞，滞则不得改</text>
+<rect x="470" y="276" width="232" height="64" fill="none" stroke="#D6CEBE" stroke-width="0.9"/>
+<text x="586" y="157" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其始：以复以定</text>
+<text x="586" y="235" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其末：三非初制</text>
+<text x="586" y="313" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其中：同一制也</text>
+<line x1="302" y1="152" x2="440" y2="152" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<line x1="302" y1="230" x2="440" y2="230" stroke="#5A5348" stroke-width="0.9" marker-end="url(#ah)"/>
+<text x="380" y="368" font-size="9.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">得与失同一制，非二事</text>
+<line x1="60" y1="386" x2="700" y2="386" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="410" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《周易·系辞下》：穷则变，变则通，通则久</text>
+<text x="96" y="432" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">可变则贤者有为，不可变则贤者亦无所施</text>
+<line x1="60" y1="452" x2="700" y2="452" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="476" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">明之大事，一制到底</text>
+</svg>
