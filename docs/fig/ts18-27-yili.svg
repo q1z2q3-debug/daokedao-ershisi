@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 断狱之路：案—款—覆—决</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="130" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">案　发</text>
+<text x="130" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">捕　系</text>
+<text x="130" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不问证</text>
+<line x1="208" y1="186" x2="225" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="228" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="302" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">狱　款</text>
+<text x="302" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">拷　讯</text>
+<text x="302" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">辞成于吏</text>
+<line x1="380" y1="186" x2="397" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="400" y="126" width="148" height="120" fill="#F1ECE0" stroke="#994433" stroke-width="1.0"/>
+<text x="474" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">覆　奏</text>
+<text x="474" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">三司相维</text>
+<text x="474" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">常废</text>
+<line x1="552" y1="186" x2="569" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="572" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="646" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">处　决</text>
+<text x="646" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">斩　族　决杖</text>
+<text x="646" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一言而决</text>
+<text x="380" y="276" font-size="9.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">四节之中，「覆」最虚：虚则三司之维，止于纸上</text>
+<line x1="60" y1="300" x2="700" y2="300" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="330" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《论语·为政》「道之以政，齐之以刑，民免而无耻。」</text>
+<text x="96" y="360" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">五代并政与刑为一：以刑立政，以政饰刑，民免于刑而不免于死</text>
+<text x="96" y="392" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">故问其覆：覆存则断者有忌，覆废则断者无忌</text>
+<line x1="60" y1="436" x2="700" y2="436" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="462" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">律之存亡，不在条文之多寡，而在覆奏之一节</text>
+</svg>
