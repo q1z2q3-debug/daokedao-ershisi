@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 官与职分：本官—差遣</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="70" y="112" width="270" height="180" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="205" y="144" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">本　官</text>
+<text x="205" y="172" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以叙位　以定俸</text>
+<text x="205" y="196" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">尚书　侍郎　仆射</text>
+<text x="205" y="234" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">有其位而无其事</text>
+<text x="205" y="258" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名为寄禄</text>
+<rect x="420" y="112" width="270" height="180" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="555" y="144" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">差　遣</text>
+<text x="555" y="172" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以任事　以责成</text>
+<text x="555" y="196" font-size="8.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">判　知　充　权</text>
+<text x="555" y="234" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">有其事而无其位</text>
+<text x="555" y="258" font-size="8.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名为使职</text>
+<line x1="348" y1="202" x2="412" y2="202" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<text x="380" y="190" font-size="8" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一人两系</text>
+<text x="380" y="330" font-size="9" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">官有常员，差无常设：实权在差，虚名在官</text>
+<line x1="60" y1="352" x2="700" y2="352" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="380" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《左传·成公二年》「唯器与名，不可以假人」：予以一名，则予一权</text>
+<text x="96" y="408" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">使职者，名与器之合：权既假人，则其政亦随人而去</text>
+<text x="96" y="436" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">宰相为备位：近者得信，专者得权，差者得实，三合而外庭为空</text>
+<line x1="60" y1="458" x2="700" y2="458" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="484" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">权假于人，政亦随人而去</text>
+</svg>
