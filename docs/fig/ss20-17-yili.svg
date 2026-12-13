@@ -1,22 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
-<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#7C6D5C"/></marker></defs>
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
 <rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
 <rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
-<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="3">图二 · 曲与伪</text>
-<line x1="230" y1="66" x2="530" y2="66" stroke="#994433" stroke-width="1.0"/>
-<rect x="60" y="118" width="270" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
-<rect x="430" y="118" width="270" height="104" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
-<text x="195" y="152" font-size="16" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">曲 · 可辨</text>
-<text x="195" y="180" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">('择字而事移', '并读他篇则实见')</text>
-<text x="565" y="152" font-size="16" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">伪 · 不可辨</text>
-<text x="565" y="180" font-size="11" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">('独据一字为断', '曲者成信')</text>
-<rect x="60" y="256" width="270" height="104" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
-<rect x="430" y="256" width="270" height="104" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
-<text x="195" y="290" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">辨</text>
-<text x="565" y="290" font-size="15" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">断</text>
-<line x1="195" y1="222" x2="195" y2="256" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="4,4"/>
-<line x1="565" y1="222" x2="565" y2="256" stroke="#7C6D5C" stroke-width="1.0" stroke-dasharray="4,4"/>
-<text x="380" y="392" font-size="14" fill="#7C6D5C" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif">讳者史之曲非史之伪</text>
-<line x1="60" y1="444" x2="700" y2="444" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
-<text x="380" y="470" font-size="13" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Noto Serif SC, Songti SC, serif" letter-spacing="1">读讳不以一字为断</text>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 讳之四术：不书—移置—改称—追断</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="130" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">不　书</text>
+<text x="130" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">削其文</text>
+<text x="130" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不并存异说</text>
+<line x1="208" y1="186" x2="225" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="228" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="302" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">移　置</text>
+<text x="302" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">移其位</text>
+<text x="302" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">入于类传</text>
+<line x1="380" y1="186" x2="397" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="400" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="474" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">改　称</text>
+<text x="474" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">易其名</text>
+<text x="474" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">幸／狩／巡</text>
+<line x1="552" y1="186" x2="569" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="572" y="126" width="148" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="646" y="158" font-size="11" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">追　断</text>
+<text x="646" y="186" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">补以后事</text>
+<text x="646" y="204" font-size="7.3" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">是非遂定</text>
+<text x="380" y="276" font-size="9.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">四术皆存其事而曲其文：故事存文亡，读者见文之亡，不见事之存</text>
+<line x1="60" y1="300" x2="700" y2="300" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="330" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《左传·宣公二年》孔子曰：「董狐，古之良史也，书法不隐。」</text>
+<text x="96" y="360" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">不隐者，非尽去其讳，是不以讳为实：讳在而读者知之</text>
+<text x="96" y="392" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">故问其隐之可识：识则讳为缝，不识则讳为墙</text>
+<line x1="60" y1="436" x2="700" y2="436" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="462" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">讳不隐其事，隐其名</text>
 </svg>
