@@ -1115,3 +1115,4 @@
 - [x] 第十二章 一河（主文·治河与河运一体）juan23-12-yihe.html＋双图 ss23-12-shishi / yili＋人物综述 靳辅
 - [x] 第十三章 一赋（主文·滋生人丁与地丁）juan23-13-yifu.html＋双图 ss23-13-shishi / yili＋人物综述 李维钧
 - [x] 第十四章 一刑（主文·律与例）juan23-14-yixing.html＋双图 ss23-14-shishi / yili＋人物综述 沈家本
+- [x] 卷二十二第十六章 一曲（主笔·曲笔与史权）＋双图 ss22-16-shishi / yili＋人物综述 焦芳（v1.2.16）
