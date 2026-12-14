@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Songti SC,Noto Serif CJK SC,STSong,serif">
+<rect width="760" height="540" fill="#F7F4EE"/>
+<rect x="10" y="16" width="740" height="508" fill="none" stroke="#D6CEBE" stroke-width="1.2"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="380.0" y="56" font-size="19" fill="#25211D" text-anchor="middle" letter-spacing="2">一笔之五段</text>
+<text x="380.0" y="76" font-size="11.5" fill="#5A5348" text-anchor="middle" letter-spacing="1">事（起—承—入—授—笔）</text>
+<line x1="60" y1="88" x2="700" y2="88" stroke="#994433" stroke-width="1.1"/>
+<rect x="60" y="104" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="137" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">起</text>
+<text x="172" y="136" font-size="12.5" fill="#25211D">察仕陈为史官，撰梁陈二史之草</text>
+<rect x="60" y="172" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="205" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">承</text>
+<text x="172" y="204" font-size="12.5" fill="#25211D">父姚僧垣先有撰录，察续其业</text>
+<rect x="60" y="240" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="273" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">入</text>
+<text x="172" y="272" font-size="12.5" fill="#25211D">陈亡入隋，隋文帝命续其书，未成而卒</text>
+<rect x="60" y="308" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="341" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">授</text>
+<text x="172" y="340" font-size="12.5" fill="#25211D">子思廉承其稿，唐初乃成，二书列于正史</text>
+<rect x="60" y="376" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="409" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">笔</text>
+<text x="172" y="408" font-size="12.5" fill="#25211D">陈书之辞多出察手，其评语亦其笔</text>
+<line x1="60" y1="466" x2="700" y2="466" stroke="#D6CEBE" stroke-width="0.8" stroke-dasharray="4 5"/>
+<text x="380.0" y="486" font-size="11" fill="#994433" text-anchor="middle" letter-spacing="1">史成于家，非一人之力</text>
+</svg>
