@@ -1145,3 +1145,4 @@
 - [x] 第七章 一雠（主文·雠校之责）juan24-07-yichou.html＋双图 ss24-07-shishi / yili＋人物综述 司马康
 - [x] 第八章 一简（主文·约繁为简）juan24-08-yijian.html＋双图 ss24-08-shishi / yili＋人物综述 荀悦
 - [x] 第九章 一闰（主文·正统与闰位）juan24-09-yirun.html＋双图 ss24-09-shishi / yili＋人物综述 习凿齿
+- [x] 第十章 一音（主文·音注与辨误）juan24-10-yiyin.html＋双图 ss24-10-shishi / yili＋人物综述 胡三省
