@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Songti SC,Noto Serif CJK SC,STSong,serif">
+<rect width="760" height="540" fill="#F7F4EE"/>
+<rect x="10" y="16" width="740" height="508" fill="none" stroke="#D6CEBE" stroke-width="1.2"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="380.0" y="56" font-size="19" fill="#25211D" text-anchor="middle" letter-spacing="2">一服之五段</text>
+<text x="380.0" y="76" font-size="11.5" fill="#5A5348" text-anchor="middle" letter-spacing="1">事（来—用—裁—行—余）</text>
+<line x1="60" y1="88" x2="700" y2="88" stroke="#994433" stroke-width="1.1"/>
+<rect x="60" y="104" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="137.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">来</text>
+<text x="172" y="136.0" font-size="12.5" fill="#25211D">王肃自齐奔魏，王导之后，熟于南朝典制</text>
+<rect x="60" y="172" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="205.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">用</text>
+<text x="172" y="204.0" font-size="12.5" fill="#25211D">帝见而器之，肃为制官品、定冠服</text>
+<rect x="60" y="240" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="273.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">裁</text>
+<text x="172" y="272.0" font-size="12.5" fill="#25211D">冕旒采其旧而损其繁，五等之服各有所系</text>
+<rect x="60" y="308" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="341.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">行</text>
+<text x="172" y="340.0" font-size="12.5" fill="#25211D">太和之世朝服一新，旧人颇有不适</text>
+<rect x="60" y="376" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="409.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">余</text>
+<text x="172" y="408.0" font-size="12.5" fill="#25211D">肃尚公主宠遇日隆，南人目为叛人</text>
+<line x1="60" y1="466" x2="700" y2="466" stroke="#D6CEBE" stroke-width="0.8" stroke-dasharray="4 5"/>
+<text x="380.0" y="486" font-size="11" fill="#994433" text-anchor="middle" letter-spacing="1">因者其体，裁者其文</text>
+</svg>

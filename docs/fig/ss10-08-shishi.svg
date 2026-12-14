@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Songti SC,Noto Serif CJK SC,STSong,serif">
+<rect width="760" height="540" fill="#F7F4EE"/>
+<rect x="10" y="16" width="740" height="508" fill="none" stroke="#D6CEBE" stroke-width="1.2"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="380.0" y="56" font-size="19" fill="#25211D" text-anchor="middle" letter-spacing="2">一迁之五段</text>
+<text x="380.0" y="76" font-size="11.5" fill="#5A5348" text-anchor="middle" letter-spacing="1">事（谋—发—陈—定—余）</text>
+<line x1="60" y1="88" x2="700" y2="88" stroke="#994433" stroke-width="1.1"/>
+<rect x="60" y="104" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="137.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">谋</text>
+<text x="172" y="136.0" font-size="12.5" fill="#25211D">帝欲迁都，恐群臣不从，乃议大举伐齐</text>
+<rect x="60" y="172" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="205.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">发</text>
+<text x="172" y="204.0" font-size="12.5" fill="#25211D">太和十七年发平城，步骑三十余万至洛阳</text>
+<rect x="60" y="240" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="273.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">陈</text>
+<text x="172" y="272.0" font-size="12.5" fill="#25211D">戎服执鞭言欲南进，群臣叩马谏，澄等不可</text>
+<rect x="60" y="308" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="341.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">定</text>
+<text x="172" y="340.0" font-size="12.5" fill="#25211D">帝言：不南则迁；众无以对，遂定都洛阳</text>
+<rect x="60" y="376" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="409.0" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">余</text>
+<text x="172" y="408.0" font-size="12.5" fill="#25211D">旧族多不乐，太子恂谋北还而被废</text>
+<line x1="60" y1="466" x2="700" y2="466" stroke="#D6CEBE" stroke-width="0.8" stroke-dasharray="4 5"/>
+<text x="380.0" y="486" font-size="11" fill="#994433" text-anchor="middle" letter-spacing="1">权可行一时，信不可假一事</text>
+</svg>
