@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="832" viewBox="0 0 1100 832" font-family="Songti SC,Noto Serif CJK SC,serif">
 <rect width="1100" height="832" fill="#F7F4EE"/>
 <text x="56" y="54" font-size="26" fill="#25211D">二十四史读本　全仓成章核验</text>
-<text x="56" y="82" font-size="14" fill="#5A5348">二十四部纪传，每卷三十章立目；格为章，色判其配件齐否　（核于 2026-12-14）</text>
+<text x="56" y="82" font-size="14" fill="#5A5348">二十四部纪传，每卷三十章立目；格为章，色判其配件齐否　（复校于 2026-12-14）</text>
 <line x1="56" y1="96" x2="1044" y2="96" stroke="#994433" stroke-width="1.4"/>
 <text x="56" y="120" font-size="13.5" fill="#5A5348">卷</text>
 <text x="165.0" y="120" font-size="10" fill="#8A8172" text-anchor="middle">1</text>
@@ -116,7 +116,7 @@
 <rect x="571.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="601.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="631.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="661.5" y="194" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="661.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="691.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="721.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="751.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
@@ -125,9 +125,9 @@
 <rect x="841.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="871.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="901.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="931.5" y="194" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="961.5" y="194" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="991.5" y="194" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="931.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="961.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="991.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="1021.5" y="194" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <text x="1064" y="207" font-size="11" fill="#5A5348">30/30　齐0</text>
 <text x="56" y="233" font-size="12.5" fill="#25211D">卷04　三国志</text>
@@ -139,47 +139,47 @@
 <rect x="301.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="331.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="361.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="391.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="421.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="451.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="481.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="511.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="391.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="421.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="451.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="481.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="511.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="541.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="571.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="601.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="601.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="631.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="661.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="691.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="721.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="751.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="781.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="811.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="841.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="871.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="661.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="691.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="721.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="751.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="781.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="811.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="841.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="871.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="901.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="931.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="961.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="991.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="1021.5" y="220" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="931.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="961.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="991.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="1021.5" y="220" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <text x="1064" y="233" font-size="11" fill="#5A5348">30/30　齐0</text>
 <text x="56" y="259" font-size="12.5" fill="#25211D">卷05　晋书</text>
 <rect x="151.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="181.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="211.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="241.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="271.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="301.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="331.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="361.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="391.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="421.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="451.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="481.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="511.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="541.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="181.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="211.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="241.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="271.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="301.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="331.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="361.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="391.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="421.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="451.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="481.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="511.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="541.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="571.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="601.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="631.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="631.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="661.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="691.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="721.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
@@ -188,11 +188,11 @@
 <rect x="811.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="841.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="871.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="901.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="901.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="931.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="961.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="991.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
-<rect x="1021.5" y="246" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="991.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
+<rect x="1021.5" y="246" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <text x="1064" y="259" font-size="11" fill="#5A5348">30/30　齐0</text>
 <text x="56" y="285" font-size="12.5" fill="#25211D">卷06　宋书</text>
 <rect x="151.5" y="272" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
@@ -224,7 +224,7 @@
 <rect x="931.5" y="272" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="961.5" y="272" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <rect x="991.5" y="272" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
-<rect x="1021.5" y="272" width="27" height="18" fill="#994433" opacity="0.95"/>
+<rect x="1021.5" y="272" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
 <text x="1064" y="285" font-size="11" fill="#5A5348">30/30　齐0</text>
 <text x="56" y="311" font-size="12.5" fill="#25211D">卷07　南齐书</text>
 <rect x="151.5" y="298" width="27" height="18" fill="#B08A3E" opacity="0.95"/>
@@ -770,15 +770,15 @@
 <rect x="991.5" y="714" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
 <rect x="1021.5" y="714" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
 <text x="1064" y="727" font-size="11" fill="#5A5348">30/30　齐30</text>
-<text x="56" y="753" font-size="12.5" fill="#25211D">卷24　续</text>
+<text x="56" y="753" font-size="12.5" fill="#25211D">卷24　在写</text>
 <rect x="151.5" y="740" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
-<rect x="181.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
-<rect x="211.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
-<rect x="241.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
-<rect x="271.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
-<rect x="301.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
-<rect x="331.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
-<rect x="361.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
+<rect x="181.5" y="740" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
+<rect x="211.5" y="740" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
+<rect x="241.5" y="740" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
+<rect x="271.5" y="740" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
+<rect x="301.5" y="740" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
+<rect x="331.5" y="740" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
+<rect x="361.5" y="740" width="27" height="18" fill="#5C7A52" opacity="0.95"/>
 <rect x="391.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
 <rect x="421.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
 <rect x="451.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
@@ -801,9 +801,9 @@
 <rect x="961.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
 <rect x="991.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
 <rect x="1021.5" y="740" width="27" height="18" fill="#D6CEBE" opacity="0.5"/>
-<text x="1064" y="753" font-size="11" fill="#5A5348">1/30　齐1</text>
+<text x="1064" y="753" font-size="11" fill="#5A5348">8/30　齐8</text>
 <rect x="56" y="788" width="12" height="12" fill="#5C7A52"/><text x="76" y="799" font-size="12" fill="#5A5348">章页＋人物综述＋双图俱全</text>
 <rect x="286" y="788" width="12" height="12" fill="#B08A3E"/><text x="306" y="799" font-size="12" fill="#5A5348">有综述，双图未配（卷一至十旧体例本无图）</text>
 <rect x="626" y="788" width="12" height="12" fill="#994433"/><text x="646" y="799" font-size="12" fill="#5A5348">缺人物综述</text>
-<text x="56" y="822" font-size="12" fill="#5A5348">仓内章页 691，人物综述页 593；卷二十二三十章俱齐（30/30）。</text>
+<text x="56" y="822" font-size="12" fill="#5A5348">卷一至二十三：三十章俱齐、综述俱备；卷二十四为并行线在写之卷。</text>
 </svg>
