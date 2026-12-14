@@ -1107,3 +1107,5 @@
 - [x] 第七章 一藩（主势·三藩之乱）juan23-07-yifan.html＋双图 ss23-07-shishi / yili＋人物综述 米思翰
 - [x] 第八章 一岛（主势·台湾与海禁）juan23-08-yidao.html＋双图 ss23-08-shishi / yili＋人物综述 施琅
 - [x] 第九章 一漠（主势·朔漠会盟与准部）juan23-09-yimo.html＋双图 ss23-09-shishi / yili＋人物综述 费扬古
+- [x] 卷二十二第十二章 一阉（主文·阉党之录）＋双图 ss22-12-shishi / yili＋人物综述 魏忠贤（v1.2.12）
+- [x] 第十章 一藏（主势·驻藏与掣签）juan23-10-yizang.html＋双图 ss23-10-shishi / yili＋人物综述 延信
