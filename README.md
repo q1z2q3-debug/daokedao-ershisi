@@ -1148,3 +1148,4 @@
 - [x] 第十章 一音（主文·音注与辨误）juan24-10-yiyin.html＋双图 ss24-10-shishi / yili＋人物综述 胡三省
 - [x] 第十一章 一纲（主文·纲目之体）juan24-11-yigang.html＋双图 ss24-11-shishi / yili＋人物综述 朱熹
 - [x] 第十二章 一末（主文·纪事本末之体）juan24-12-yimo.html＋双图 ss24-12-shishi / yili＋人物综述 袁枢
+- [x] 第十三章 一地（主文·地理之释）juan24-13-yidi.html＋双图 ss24-13-shishi / yili＋人物综述 王应麟
