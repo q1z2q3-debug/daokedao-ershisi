@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一类三事：立—入—出</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="126" width="196" height="132" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="154" y="160" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">立</text>
+<text x="154" y="192" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以行分类</text>
+<text x="154" y="210" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">不以位分</text>
+<text x="154" y="228" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">循吏儒林忠义</text>
+<text x="154" y="246" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其目</text>
+<line x1="256" y1="190" x2="285" y2="190" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="292" y="126" width="196" height="132" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="390" y="160" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">入</text>
+<text x="390" y="192" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一身两行</text>
+<text x="390" y="210" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">择其重者</text>
+<text x="390" y="228" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">余见他传</text>
+<text x="390" y="246" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其归</text>
+<line x1="492" y1="190" x2="521" y2="190" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="528" y="126" width="196" height="132" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="626" y="160" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">出</text>
+<text x="626" y="192" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">类末附传</text>
+<text x="626" y="210" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">亲属相连</text>
+<text x="626" y="228" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">类不孤</text>
+<text x="626" y="246" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其例</text>
+<text x="380" y="284" font-size="9.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">立以行分，入以重择，出以附连</text>
+<line x1="60" y1="304" x2="700" y2="304" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="332" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《论语·卫灵公》：不以言举人，不以人废言</text>
+<text x="96" y="360" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">据实则类为镜，据虚则类为榜</text>
+<text x="96" y="388" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">疑在两端：纳人之筐，抑评人之榜</text>
+<line x1="60" y1="436" x2="700" y2="436" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="462" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">类为书之骨，亦为评之始</text>
+</svg>
