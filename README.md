@@ -1126,3 +1126,4 @@
 - [x] 第二十二章 一译（主文·译名之难）juan23-22-yiyi.html＋双图 ss23-22-shishi / yili＋人物综述 严复
 - [x] 第二十三章 一科（主文·科举之渐）juan23-23-yike.html＋双图 ss23-23-shishi / yili＋人物综述 张之洞
 - [x] 第二十四章 一轨（主文·轨距之通）juan23-24-yigui.html＋双图 ss23-24-shishi / yili＋人物综述 詹天佑
+- [x] 第二十五章 一租（主文·租界之画）juan23-25-yizu.html＋双图 ss23-25-shishi / yili＋人物综述 宫慕久
