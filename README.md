@@ -1129,3 +1129,4 @@
 - [x] 第二十五章 一租（主文·租界之画）juan23-25-yizu.html＋双图 ss23-25-shishi / yili＋人物综述 宫慕久
 - [x] 第二十六章 一军（主文·营制之属）juan23-26-yijun.html＋双图 ss23-26-shishi / yili＋人物综述 曾国藩
 - [x] 第二十七章 一革（主文·取士之途）juan23-27-yige.html＋双图 ss23-27-shishi / yili＋人物综述 张謇
+- [x] 卷二十二第二十章 一漕（主事·漕运与河工）＋双图 ss22-20-shishi / yili＋人物综述 陈瑄（v1.2.20）
