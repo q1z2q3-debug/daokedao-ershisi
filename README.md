@@ -1128,3 +1128,4 @@
 - [x] 第二十四章 一轨（主文·轨距之通）juan23-24-yigui.html＋双图 ss23-24-shishi / yili＋人物综述 詹天佑
 - [x] 第二十五章 一租（主文·租界之画）juan23-25-yizu.html＋双图 ss23-25-shishi / yili＋人物综述 宫慕久
 - [x] 第二十六章 一军（主文·营制之属）juan23-26-yijun.html＋双图 ss23-26-shishi / yili＋人物综述 曾国藩
+- [x] 第二十七章 一革（主文·取士之途）juan23-27-yige.html＋双图 ss23-27-shishi / yili＋人物综述 张謇
