@@ -1146,3 +1146,4 @@
 - [x] 第八章 一简（主文·约繁为简）juan24-08-yijian.html＋双图 ss24-08-shishi / yili＋人物综述 荀悦
 - [x] 第九章 一闰（主文·正统与闰位）juan24-09-yirun.html＋双图 ss24-09-shishi / yili＋人物综述 习凿齿
 - [x] 第十章 一音（主文·音注与辨误）juan24-10-yiyin.html＋双图 ss24-10-shishi / yili＋人物综述 胡三省
+- [x] 第十一章 一纲（主文·纲目之体）juan24-11-yigang.html＋双图 ss24-11-shishi / yili＋人物综述 朱熹
