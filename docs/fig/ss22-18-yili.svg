@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 三势相因：酬—守—继</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="120" width="250" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="86" y="146" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">酬功之势</text>
+<text x="86" y="168" font-size="6.8" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">功多不可尽官，以券易报</text>
+<line x1="308" y1="152" x2="346" y2="152" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="348" y="120" width="232" height="64" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="464" y="158" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">故授世券</text>
+<rect x="56" y="204" width="250" height="64" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="86" y="230" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">守边之势</text>
+<text x="86" y="252" font-size="6.8" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">地远难制，任其世守</text>
+<line x1="308" y1="236" x2="346" y2="236" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="348" y="204" width="232" height="64" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="464" y="242" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">故世镇一方</text>
+<rect x="56" y="288" width="250" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="86" y="314" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">久任之势</text>
+<text x="86" y="336" font-size="6.8" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">才难世继，位不可虚</text>
+<line x1="308" y1="320" x2="346" y2="320" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="348" y="288" width="232" height="64" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="464" y="326" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">故嗣承其位</text>
+<text x="380" y="392" font-size="9.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">酬则授券，守则世镇，继则承嗣</text>
+<line x1="60" y1="412" x2="700" y2="412" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="432" font-size="9.0" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">三制：铁券以许免、谱牒以定嗣、世镇以久任</text>
+<line x1="60" y1="460" x2="700" y2="460" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="484" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">一姓之名，与一方之事相终始</text>
+</svg>
