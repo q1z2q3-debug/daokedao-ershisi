@@ -1121,3 +1121,4 @@
 - [x] 第十七章 一市（主文·一口之市）juan23-17-yishi.html＋双图 ss23-17-shishi / yili＋人物综述 洪任辉
 - [x] 第十八章 一师（主文·经师之传）juan23-18-yishi.html＋双图 ss23-18-shishi / yili＋人物综述 段玉裁
 - [x] 第十九章 一舰（主文·铁舰与港）juan23-19-yijian.html＋双图 ss23-19-shishi / yili＋人物综述 丁汝昌
+- [x] 第二十章 一约（主文·界约之文）juan23-20-yiyue.html＋双图 ss23-20-shishi / yili＋人物综述 索额图
