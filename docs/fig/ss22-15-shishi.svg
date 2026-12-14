@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一讳三事：名—分—避</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="126" width="196" height="126" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="154" y="158" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="8">名</text>
+<text x="154" y="188" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">皇考抑本生</text>
+<text x="154" y="207" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">一字之差</text>
+<text x="154" y="226" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">统嗣之别</text>
+<text x="154" y="244" font-size="7.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其始</text>
+<line x1="256" y1="190" x2="285" y2="190" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="292" y="126" width="196" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="390" y="158" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="8">分</text>
+<text x="390" y="188" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">庙制祭礼封号</text>
+<text x="390" y="207" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">随称而改</text>
+<text x="390" y="226" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">分定则序不乱</text>
+<text x="390" y="244" font-size="7.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其中</text>
+<line x1="492" y1="190" x2="521" y2="190" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="528" y="126" width="196" height="126" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="626" y="158" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="8">避</text>
+<text x="626" y="188" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">御名缺笔改字</text>
+<text x="626" y="207" font-size="7.4" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">有例可循</text>
+<text x="626" y="226" font-size="6.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">避立则笔不失礼</text>
+<text x="626" y="244" font-size="7.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其末</text>
+<text x="380" y="282" font-size="9.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">名定则分定，分定则笔随之</text>
+<line x1="60" y1="302" x2="700" y2="302" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="330" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《论语·子路》：名不正则言不顺，言不顺则事不成</text>
+<text x="96" y="358" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">分立于礼则讳为敬，分立从势则讳为谄</text>
+<text x="96" y="386" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">疑在两端：敬之名，抑势之名</text>
+<line x1="60" y1="436" x2="700" y2="436" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="462" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">号立则统定，统定则天下之笔随之</text>
+</svg>
