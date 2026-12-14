@@ -1139,3 +1139,4 @@
 - [x] 第一章 一编（主文·编年之体）juan24-01-yibian.html＋双图 ss24-01-shishi / yili＋人物综述 司马光
 - [x] 第二章 一鉴（主文·赐名之用）juan24-02-yijian.html＋双图 ss24-02-shishi / yili＋人物综述 宋神宗
 - [x] 第三章 一长（主文·长编之法）juan24-03-yichang.html＋双图 ss24-03-shishi / yili＋人物综述 刘恕
+- [x] 第四章 一丛（主文·分纂之笔）juan24-04-yicong.html＋双图 ss24-04-shishi / yili＋人物综述 刘攽
