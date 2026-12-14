@@ -1141,3 +1141,4 @@
 - [x] 第三章 一长（主文·长编之法）juan24-03-yichang.html＋双图 ss24-03-shishi / yili＋人物综述 刘恕
 - [x] 第四章 一丛（主文·分纂之笔）juan24-04-yicong.html＋双图 ss24-04-shishi / yili＋人物综述 刘攽
 - [x] 第五章 一唐（主文·唐纪之严）juan24-05-yitang.html＋双图 ss24-05-shishi / yili＋人物综述 范祖禹
+- [x] 第六章 一历（主文·朔闰之定）juan24-06-yili.html＋双图 ss24-06-shishi / yili＋人物综述 刘羲叟
