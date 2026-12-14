@@ -1152,3 +1152,4 @@
 - [x] 第十四章 一补（主文·补阙之例）juan24-14-yibu.html＋双图 ss24-14-shishi / yili＋人物综述 严衍
 - [x] 第十五章 一续（主文·续书之接）juan24-15-yixu.html＋双图 ss24-15-shishi / yili＋人物综述 毕沅
 - [x] 第十六章 一论（主文·因事而推）juan24-16-yilun.html＋双图 ss24-16-shishi / yili＋人物综述 王夫之
+- [x] 第十七章 一辩（主文·注家之辩）juan24-17-yibian.html＋双图 ss24-17-shishi / yili＋人物综述 钱大昕
