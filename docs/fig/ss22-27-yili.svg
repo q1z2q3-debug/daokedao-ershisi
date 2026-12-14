@@ -2,30 +2,29 @@
 <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
 <rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
 <rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
-<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 三势相因：严—宽—乱</text>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图二 · 三势相因：严—密—胜</text>
 <line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
-<rect x="56" y="126" width="196" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
-<text x="154" y="158" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">严</text>
-<text x="154" y="192" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">重典治乱</text>
-<text x="154" y="212" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">律尊而例少</text>
-<text x="154" y="232" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">人不敢犯</text>
-<line x1="256" y1="186" x2="285" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
-<rect x="292" y="126" width="196" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
-<text x="390" y="158" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">宽</text>
-<text x="390" y="192" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">治平既久</text>
-<text x="390" y="212" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">例增而律缓</text>
-<text x="390" y="232" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以例求脱</text>
-<line x1="492" y1="186" x2="521" y2="186" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
-<rect x="528" y="126" width="196" height="120" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
-<text x="626" y="158" font-size="13" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">乱</text>
-<text x="626" y="192" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">厂卫诏狱</text>
-<text x="626" y="212" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">法外有法</text>
-<text x="626" y="232" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">律为例掩</text>
-<text x="380" y="276" font-size="9.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">严则律尊，宽则例重，乱则法外有法</text>
-<line x1="60" y1="300" x2="700" y2="300" stroke="#D6CEBE" stroke-width="0.8"/>
-<text x="96" y="330" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">三制：三法司会审、秋审朝审复核、锦衣卫诏狱</text>
-<text x="96" y="362" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">会审存则拟有复核，会审废则拟出一人之口</text>
-<text x="96" y="394" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">疑在两端：定罪之式，抑制人之器</text>
-<line x1="60" y1="436" x2="700" y2="436" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
-<text x="380" y="462" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">一律为经，以例见弊，以传见平</text>
+<rect x="56" y="120" width="250" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="86" y="146" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">重典之势</text>
+<text x="86" y="168" font-size="7.0" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">开国治乱世以严</text>
+<line x1="308" y1="152" x2="346" y2="152" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="348" y="120" width="232" height="64" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="464" y="158" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">故律外有例</text>
+<rect x="56" y="204" width="250" height="64" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="86" y="230" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">侦伺之势</text>
+<text x="86" y="252" font-size="7.0" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">厂卫侦事，人不敢言</text>
+<line x1="308" y1="236" x2="346" y2="236" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="348" y="204" width="232" height="64" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="464" y="242" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">故人不敢言</text>
+<rect x="56" y="288" width="250" height="64" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="86" y="314" font-size="10.5" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="2">党狱之势</text>
+<text x="86" y="336" font-size="7.0" fill="#9A9186" font-family="Noto Serif CJK SC, Songti SC, serif">一党既胜，以狱治敌</text>
+<line x1="308" y1="320" x2="346" y2="320" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="348" y="288" width="232" height="64" fill="#F1ECE0" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="464" y="326" font-size="8.2" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">故狱词随胜者之意</text>
+<text x="380" y="392" font-size="9.0" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">严则生例，密则生狱，胜则生诬</text>
+<line x1="60" y1="412" x2="700" y2="412" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="432" font-size="9.0" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">三制：三法司共谳、朝审会决、廷杖由内</text>
+<line x1="60" y1="460" x2="700" y2="460" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="484" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">专则权一而断不可问</text>
 </svg>
