@@ -1160,3 +1160,4 @@
 
 - [x] 纲目 gangmu25.html（十六章立目）
 - [x] 第一章 一典（主文·典制之始）juan25-01-yidian.html＋双图 ss25-01-shishi / yili＋人物综述 杜佑
+- [x] 第二章 一序（主文·书首之序）juan25-02-yixu.html＋双图 ss25-02-shishi / yili＋人物综述 李翰
