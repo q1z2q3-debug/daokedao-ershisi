@@ -1150,3 +1150,4 @@
 - [x] 第十二章 一末（主文·纪事本末之体）juan24-12-yimo.html＋双图 ss24-12-shishi / yili＋人物综述 袁枢
 - [x] 第十三章 一地（主文·地理之释）juan24-13-yidi.html＋双图 ss24-13-shishi / yili＋人物综述 王应麟
 - [x] 第十四章 一补（主文·补阙之例）juan24-14-yibu.html＋双图 ss24-14-shishi / yili＋人物综述 严衍
+- [x] 第十五章 一续（主文·续书之接）juan24-15-yixu.html＋双图 ss24-15-shishi / yili＋人物综述 毕沅
