@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 z" fill="#5A5348"/></marker></defs>
+<rect x="10" y="16" width="740" height="508" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#DCD5C8" stroke-width="0.8"/>
+<text x="380" y="52" font-size="15" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="3">图一 · 一赋三事：并—折—额</text>
+<line x1="200" y1="66" x2="560" y2="66" stroke="#994433" stroke-width="1.0"/>
+<rect x="56" y="126" width="196" height="132" fill="#F7F4EE" stroke="#994433" stroke-width="1.0"/>
+<text x="154" y="160" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">并</text>
+<text x="154" y="192" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">田赋丁役杂泛</text>
+<text x="154" y="210" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">合为一条</text>
+<text x="154" y="228" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">计亩而征</text>
+<text x="154" y="246" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其简</text>
+<line x1="256" y1="190" x2="285" y2="190" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="292" y="126" width="196" height="132" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="390" y="160" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">折</text>
+<text x="390" y="192" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以银代物</text>
+<text x="390" y="210" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">以银代役</text>
+<text x="390" y="228" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">输易费省</text>
+<text x="390" y="246" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其便</text>
+<line x1="492" y1="190" x2="521" y2="190" stroke="#994433" stroke-width="1.0" marker-end="url(#ah)"/>
+<rect x="528" y="126" width="196" height="132" fill="#F7F4EE" stroke="#7C6D5C" stroke-width="1.0"/>
+<text x="626" y="160" font-size="14" fill="#994433" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="6">额</text>
+<text x="626" y="192" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">总计县数</text>
+<text x="626" y="210" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">均摊于亩</text>
+<text x="626" y="228" font-size="7.6" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">岁有常供</text>
+<text x="626" y="246" font-size="7.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">其定</text>
+<text x="380" y="284" font-size="9.2" fill="#9A9186" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif">并以简目，折以便输，额以定数</text>
+<line x1="60" y1="304" x2="700" y2="304" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="96" y="332" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">《论语·颜渊》：哀公问年饥用不足，有若对曰盍彻乎</text>
+<text x="96" y="360" font-size="9.3" fill="#25211D" font-family="Noto Serif CJK SC, Songti SC, serif">可守则轻者不逃、重者不怨；不可守则轻亦为苛</text>
+<text x="96" y="388" font-size="9.3" fill="#994433" font-family="Noto Serif CJK SC, Songti SC, serif">疑在两端：均民之负担，抑便国之征收</text>
+<line x1="60" y1="436" x2="700" y2="436" stroke="#7C6D5C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<text x="380" y="462" font-size="12.5" fill="#25211D" text-anchor="middle" font-family="Noto Serif CJK SC, Songti SC, serif" letter-spacing="1">并折以救弊，加派以自坏</text>
+</svg>
