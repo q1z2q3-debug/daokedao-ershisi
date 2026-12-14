@@ -1131,3 +1131,4 @@
 - [x] 第二十七章 一革（主文·取士之途）juan23-27-yige.html＋双图 ss23-27-shishi / yili＋人物综述 张謇
 - [x] 卷二十二第二十章 一漕（主事·漕运与河工）＋双图 ss22-20-shishi / yili＋人物综述 陈瑄（v1.2.20）
 - [x] 第二十八章 一遗（主文·旧号之存）juan23-28-yiyi2.html＋双图 ss23-28-shishi / yili＋人物综述 王国维
+- [x] 第二十九章 一疑（主文·稿本之疑）juan23-29-yiyi.html＋双图 ss23-29-shishi / yili＋人物综述 缪荃孙
