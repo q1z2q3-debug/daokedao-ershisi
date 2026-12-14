@@ -1119,3 +1119,4 @@
 - [x] 第十五章 一学（主文·学校与学田）juan23-15-yixue.html＋双图 ss23-15-shishi / yili＋人物综述 张伯行
 - [x] 第十六章 一狱（主文·文字之狱）juan23-16-yiyu.html＋双图 ss23-16-shishi / yili＋人物综述 岳锺琪
 - [x] 第十七章 一市（主文·一口之市）juan23-17-yishi.html＋双图 ss23-17-shishi / yili＋人物综述 洪任辉
+- [x] 第十八章 一师（主文·经师之传）juan23-18-yishi.html＋双图 ss23-18-shishi / yili＋人物综述 段玉裁
