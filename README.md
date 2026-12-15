@@ -1193,3 +1193,4 @@
 - [x] 第十章 一辑（主文·永乐大典）juan26-10-yiji.html＋双图 ss26-10-shishi / yili＋人物综述 解缙
 - [x] 第十一章 一汇（主文·古今图书集成）juan26-11-yihui.html＋双图 ss26-11-shishi / yili＋人物综述 陈梦雷
 - [x] 第十二章 一索（主文·群书考索）juan26-12-yisuo.html＋双图 ss26-12-shishi / yili＋人物综述 章如愚
+- [x] 第十三章 一珮（主文·佩文韵府）juan26-13-yipei.html＋双图 ss26-13-shishi / yili＋人物综述 张玉书
