@@ -1169,3 +1169,4 @@
 - [x] 第八章 一通（主文·文献通考）juan25-08-yitong.html＋双图 ss25-08-shishi / yili＋人物综述 马端临
 - [x] 第九章 一续（主文·续考补门）juan25-09-yixu.html＋双图 ss25-09-shishi / yili＋人物综述 王圻
 - [x] 第十章 一目（主文·四库提要）juan25-10-yimu.html＋双图 ss25-10-shishi / yili＋人物综述 纪昀
+- [x] 第十一章 一议（主文·释通之辨）juan25-11-yiyi.html＋双图 ss25-11-shishi / yili＋人物综述 章学诚
