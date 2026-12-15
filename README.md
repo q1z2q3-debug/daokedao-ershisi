@@ -1194,3 +1194,6 @@
 - [x] 第十一章 一汇（主文·古今图书集成）juan26-11-yihui.html＋双图 ss26-11-shishi / yili＋人物综述 陈梦雷
 - [x] 第十二章 一索（主文·群书考索）juan26-12-yisuo.html＋双图 ss26-12-shishi / yili＋人物综述 章如愚
 - [x] 第十三章 一珮（主文·佩文韵府）juan26-13-yipei.html＋双图 ss26-13-shishi / yili＋人物综述 张玉书
+- [x] 第十四章 一蒙（主文·蒙求）juan26-14-yimeng.html＋双图 ss26-14-shishi / yili＋人物综述 李瀚
+- [x] 第十五章 一喻（主文·喻林）juan26-15-yuyu.html＋双图 ss26-15-shishi / yili＋人物综述 徐元太
+- [x] 第十六章 一辨（主文·四库提要辨证）juan26-16-yibian.html＋双图 ss26-16-shishi / yili＋人物综述 余嘉锡（卷终）
