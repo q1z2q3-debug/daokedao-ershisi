@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Songti SC,Noto Serif CJK SC,STSong,serif">
+<rect width="760" height="540" fill="#F7F4EE"/>
+<rect x="10" y="16" width="740" height="508" fill="none" stroke="#D6CEBE" stroke-width="1.2"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="380.0" y="56" font-size="19" fill="#25211D" text-anchor="middle" letter-spacing="2">一台之五段</text>
+<text x="380.0" y="76" font-size="11.5" fill="#5A5348" text-anchor="middle" letter-spacing="1">事（闭—守—乏—疑—陷）</text>
+<line x1="60" y1="88" x2="700" y2="88" stroke="#994433" stroke-width="1.1"/>
+<rect x="60" y="104" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="137" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">闭</text>
+<text x="172" y="136" font-size="12.5" fill="#25211D">城闭，四郊之民入保，入者众则食者众</text>
+<rect x="60" y="172" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="205" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">守</text>
+<text x="172" y="204" font-size="12.5" fill="#25211D">羊侃昼夜巡，亲当矢石，主将不离面则众不疑上</text>
+<rect x="60" y="240" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="273" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">乏</text>
+<text x="172" y="272" font-size="12.5" fill="#25211D">粮渐尽，马亦杀，可数之物最易见底</text>
+<rect x="60" y="308" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="341" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">疑</text>
+<text x="172" y="340" font-size="12.5" fill="#25211D">有议降者，有议走者，议起则守者先自分</text>
+<rect x="60" y="376" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="409" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">陷</text>
+<text x="172" y="408" font-size="12.5" fill="#25211D">侃先卒，城终不守，一将之死为一城之分</text>
+<line x1="60" y1="466" x2="700" y2="466" stroke="#D6CEBE" stroke-width="0.8" stroke-dasharray="4 5"/>
+<text x="380.0" y="486" font-size="11" fill="#994433" text-anchor="middle" letter-spacing="1">粮先见底，心后见底</text>
+</svg>
