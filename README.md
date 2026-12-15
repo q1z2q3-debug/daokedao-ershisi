@@ -1188,3 +1188,4 @@
 - [x] 第五章 一御（主文·太平御览）juan26-05-yiyu.html＋双图 ss26-05-shishi / yili＋人物综述 李昉
 - [x] 第六章 一龟（主文·册府元龟）juan26-06-yigui.html＋双图 ss26-06-shishi / yili＋人物综述 王钦若
 - [x] 第七章 一赋（主文·事类赋）juan26-07-yifu.html＋双图 ss26-07-shishi / yili＋人物综述 吴淑
+- [x] 第八章 一韵（主文·韵府群玉）juan26-08-yiyun.html＋双图 ss26-08-shishi / yili＋人物综述 阴时夫
