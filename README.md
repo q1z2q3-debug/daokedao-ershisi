@@ -1165,3 +1165,4 @@
 - [x] 第四章 一类（主文·会要之聚）juan25-04-yilei.html＋双图 ss25-04-shishi / yili＋人物综述 苏冕
 - [x] 第五章 一断（主文·断限之论）juan25-05-yiduan.html＋双图 ss25-05-shishi / yili＋人物综述 刘知几
 - [x] 第六章 一录（主文·书录著目）juan25-06-yilu.html＋双图 ss25-06-shishi / yili＋人物综述 陈振孙
+- [x] 第七章 一略（主文·通志二十略）juan25-07-yilue.html＋双图 ss25-07-shishi / yili＋人物综述 郑樵
