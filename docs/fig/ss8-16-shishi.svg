@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Songti SC,Noto Serif CJK SC,STSong,serif">
+<rect width="760" height="540" fill="#F7F4EE"/>
+<rect x="10" y="16" width="740" height="508" fill="none" stroke="#D6CEBE" stroke-width="1.2"/>
+<rect x="22" y="28" width="716" height="484" fill="none" stroke="#D6CEBE" stroke-width="0.8"/>
+<text x="380.0" y="56" font-size="19" fill="#25211D" text-anchor="middle" letter-spacing="2">一书之五段</text>
+<text x="380.0" y="76" font-size="11.5" fill="#5A5348" text-anchor="middle" letter-spacing="1">事（积—攻—立—行—争）</text>
+<line x1="60" y1="88" x2="700" y2="88" stroke="#994433" stroke-width="1.1"/>
+<rect x="60" y="104" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="137" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">积</text>
+<text x="172" y="136" font-size="12.5" fill="#25211D">东宫聚文士，编选之类，日以拟作为课，群既成须一名</text>
+<rect x="60" y="172" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="205" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">攻</text>
+<text x="172" y="204" font-size="12.5" fill="#25211D">书中斥京师文体儒钝拘挛，攻者不攻其人攻其法</text>
+<rect x="60" y="240" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="273" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">立</text>
+<text x="172" y="272" font-size="12.5" fill="#25211D">倡吟咏情性放荡，一语立则群有所归</text>
+<rect x="60" y="308" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="341" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">行</text>
+<text x="172" y="340" font-size="12.5" fill="#25211D">东宫之文行于时，诸王效之，上所好即体</text>
+<rect x="60" y="376" width="96" height="54" fill="#F1ECE0" stroke="#D6CEBE" stroke-width="0.6"/>
+<text x="108.0" y="409" font-size="14" fill="#994433" text-anchor="middle" letter-spacing="2">争</text>
+<text x="172" y="408" font-size="12.5" fill="#25211D">后之论者或以亡国之音归之，争在文与国之间</text>
+<line x1="60" y1="466" x2="700" y2="466" stroke="#D6CEBE" stroke-width="0.8" stroke-dasharray="4 5"/>
+<text x="380.0" y="486" font-size="11" fill="#994433" text-anchor="middle" letter-spacing="1">三分在论，七分在位与群</text>
+</svg>
