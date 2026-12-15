@@ -1164,3 +1164,4 @@
 - [x] 第三章 一源（主文·政典所因）juan25-03-yiyuan.html＋双图 ss25-03-shishi / yili＋人物综述 刘秩
 - [x] 第四章 一类（主文·会要之聚）juan25-04-yilei.html＋双图 ss25-04-shishi / yili＋人物综述 苏冕
 - [x] 第五章 一断（主文·断限之论）juan25-05-yiduan.html＋双图 ss25-05-shishi / yili＋人物综述 刘知几
+- [x] 第六章 一录（主文·书录著目）juan25-06-yilu.html＋双图 ss25-06-shishi / yili＋人物综述 陈振孙
