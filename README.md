@@ -1197,3 +1197,18 @@
 - [x] 第十四章 一蒙（主文·蒙求）juan26-14-yimeng.html＋双图 ss26-14-shishi / yili＋人物综述 李瀚（renwu-lihan-meng.html）
 - [x] 第十五章 一喻（主文·喻林）juan26-15-yuyu.html＋双图 ss26-15-shishi / yili＋人物综述 徐元太
 - [x] 第十六章 一辨（主文·四库提要辨证）juan26-16-yibian.html＋双图 ss26-16-shishi / yili＋人物综述 余嘉锡（卷终）
+
+## 第二十七卷《辽史》三十章（v1.6.01 起）
+
+- [x] 第一章 一镔铁（主体·太祖纪）juan27-01-bintie.html＋双图 ss27-01-shishi / yili＋人物综述 耶律阿保机
+- [x] 第二章 一盐池（主势·太祖纪）juan27-02-yanchi.html＋双图 ss27-02＋人物综述 耶律曷鲁
+- [x] 第三章 一柴册（主制·礼志）juan27-03-chaice.html＋双图 ss27-03＋人物综述 述律平
+- [x] 第四章 一皇都（主制·地理志）juan27-04-huangdu.html＋双图 ss27-04＋人物综述 韩延徽
+- [x] 第五章 一帐（主疑·太祖纪）juan27-05-yizhang.html＋双图 ss27-05
+- [ ] 第六章至第三十章（二十六章待续，纲目见 gangmu28 前卷 gangmu27.html）
+
+## 第二十八卷《金史》三十章（v1.7.01 起）
+
+正史收官卷：二十四史至此二十三部已成，金史为最后一部。
+
+- [x] 第一章 一谋克（主体·兵志/太祖纪）juan28-01-mouke.html＋双图 ss28-01-shishi / yili＋人物综述 完颜阿骨打（renwu-wanyanaguda.html）
