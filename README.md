@@ -1189,3 +1189,4 @@
 - [x] 第六章 一龟（主文·册府元龟）juan26-06-yigui.html＋双图 ss26-06-shishi / yili＋人物综述 王钦若
 - [x] 第七章 一赋（主文·事类赋）juan26-07-yifu.html＋双图 ss26-07-shishi / yili＋人物综述 吴淑
 - [x] 第八章 一韵（主文·韵府群玉）juan26-08-yiyun.html＋双图 ss26-08-shishi / yili＋人物综述 阴时夫
+- [x] 第九章 一函（主文·渊鉴类函）juan26-09-yihan.html＋双图 ss26-09-shishi / yili＋人物综述 张英
