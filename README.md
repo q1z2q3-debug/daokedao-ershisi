@@ -1167,3 +1167,4 @@
 - [x] 第六章 一录（主文·书录著目）juan25-06-yilu.html＋双图 ss25-06-shishi / yili＋人物综述 陈振孙
 - [x] 第七章 一略（主文·通志二十略）juan25-07-yilue.html＋双图 ss25-07-shishi / yili＋人物综述 郑樵
 - [x] 第八章 一通（主文·文献通考）juan25-08-yitong.html＋双图 ss25-08-shishi / yili＋人物综述 马端临
+- [x] 第九章 一续（主文·续考补门）juan25-09-yixu.html＋双图 ss25-09-shishi / yili＋人物综述 王圻
