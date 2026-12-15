@@ -1191,3 +1191,4 @@
 - [x] 第八章 一韵（主文·韵府群玉）juan26-08-yiyun.html＋双图 ss26-08-shishi / yili＋人物综述 阴时夫
 - [x] 第九章 一函（主文·渊鉴类函）juan26-09-yihan.html＋双图 ss26-09-shishi / yili＋人物综述 张英
 - [x] 第十章 一辑（主文·永乐大典）juan26-10-yiji.html＋双图 ss26-10-shishi / yili＋人物综述 解缙
+- [x] 第十一章 一汇（主文·古今图书集成）juan26-11-yihui.html＋双图 ss26-11-shishi / yili＋人物综述 陈梦雷
