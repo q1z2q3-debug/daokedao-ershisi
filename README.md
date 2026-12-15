@@ -1212,3 +1212,4 @@
 正史收官卷：二十四史至此二十三部已成，金史为最后一部。
 
 - [x] 第一章 一谋克（主体·兵志/太祖纪）juan28-01-mouke.html＋双图 ss28-01-shishi / yili＋人物综述 完颜阿骨打（renwu-wanyanaguda.html）
+- [x] 第二章 一甲（主势·兵志/岳飞传）juan28-02-yijia.html＋双图 ss28-02-shishi / yili＋人物综述 完颜宗弼（renwu-wanyanzongbi.html）
