@@ -1174,3 +1174,6 @@
 - [x] 第十三章 一地（主文·方舆纪要）juan25-13-yidi.html＋双图 ss25-13-shishi / yili＋人物综述 顾祖禹
 - [x] 第十四章 一边（主文·海国图志）juan25-14-yibian.html＋双图 ss25-14-shishi / yili＋人物综述 魏源
 - [x] 第十五章 一论（主文·日知录）juan25-15-yilun.html＋双图 ss25-15-shishi / yili＋人物综述 顾炎武
+- [x] 第十六章 一法（主文·历史研究法·卷终）juan25-16-yifa.html＋双图 ss25-16-shishi / yili＋人物综述 梁启超
+
+## 第二十五卷《通典》十六章已毕（v1.4.16）
