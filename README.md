@@ -1172,3 +1172,4 @@
 - [x] 第十一章 一议（主文·释通之辨）juan25-11-yiyi.html＋双图 ss25-11-shishi / yili＋人物综述 章学诚
 - [x] 第十二章 一礼（主文·五礼通考）juan25-12-yili.html＋双图 ss25-12-shishi / yili＋人物综述 秦蕙田
 - [x] 第十三章 一地（主文·方舆纪要）juan25-13-yidi.html＋双图 ss25-13-shishi / yili＋人物综述 顾祖禹
+- [x] 第十四章 一边（主文·海国图志）juan25-14-yibian.html＋双图 ss25-14-shishi / yili＋人物综述 魏源
