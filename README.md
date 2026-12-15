@@ -1192,3 +1192,4 @@
 - [x] 第九章 一函（主文·渊鉴类函）juan26-09-yihan.html＋双图 ss26-09-shishi / yili＋人物综述 张英
 - [x] 第十章 一辑（主文·永乐大典）juan26-10-yiji.html＋双图 ss26-10-shishi / yili＋人物综述 解缙
 - [x] 第十一章 一汇（主文·古今图书集成）juan26-11-yihui.html＋双图 ss26-11-shishi / yili＋人物综述 陈梦雷
+- [x] 第十二章 一索（主文·群书考索）juan26-12-yisuo.html＋双图 ss26-12-shishi / yili＋人物综述 章如愚
