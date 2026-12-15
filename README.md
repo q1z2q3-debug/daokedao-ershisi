@@ -1185,3 +1185,4 @@
 - [x] 第二章 一钞（主文·北堂书钞）juan26-02-yichao.html＋双图 ss26-02-shishi / yili＋人物综述 虞世南
 - [x] 第三章 一记（主文·初学记）juan26-03-yiji.html＋双图 ss26-03-shishi / yili＋人物综述 徐坚
 - [x] 第四章 一帖（主文·白氏六帖）juan26-04-yitie.html＋双图 ss26-04-shishi / yili＋人物综述 白居易
+- [x] 第五章 一御（主文·太平御览）juan26-05-yiyu.html＋双图 ss26-05-shishi / yili＋人物综述 李昉
