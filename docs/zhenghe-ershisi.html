@@ -54,7 +54,7 @@ details.grp table{margin:0;border-top:1px solid var(--line)}
 <div class="wrap">
   <div class="top">润泽说　道可道之读史　·　二十四史整合审计报告</div>
   <h1>二十四史整合审计与推进序</h1>
-  <div class="subtitle">审计快照 2026-12-16 21:05:24 +0800　·　数据全部由四份审计 JSON 程序化注入</div>
+  <div class="subtitle">审计快照 2026-12-16 21:19:25 +0800　·　数据全部由四份审计 JSON 程序化注入</div>
   <div class="rule"></div>
 
   <div class="band">一　一页结论</div>
@@ -1020,6 +1020,7 @@ details.grp table{margin:0;border-top:1px solid var(--line)}
     <tr><td>PNG（dev.to 外链用）</td><td class="n">633</td><td class="n">879</td><td class="n gap">0</td></tr>
   </tbody></table>
   <p class="note">章页正文引用的 SVG/PNG 零缺失；151 章未在正文引用 fig（卷 1–5 整 150 章 ＋ 卷 11 一章）；480 个 fig 文件卷号为单位数（ss6–ss9）。前缀归属：ss→卷 6–10/20–28，ls→11–15，ts→16/18，xt→17/19。</p>
+  <p class="note">PNG 口径说明：缺口按「章级正文引用」计，633 对应应有双图对；实有 PNG 879 个多于 633，系含旧渲染留存图与额外配图，不构成缺口，勿与双图对口径混算。</p>
   <div class="src">数据源：40_fig_devto.json · fig.expected_pairs / svg_total / png_total / missing_pairs / missing_png / chapters_no_fig_ref / digit_width_inconsistent / prefix_owner_inferred</div>
 
   <div class="band">八　dev.to 台账对账</div>
@@ -1032,21 +1033,22 @@ details.grp table{margin:0;border-top:1px solid var(--line)}
     <tr><td>台账有而 md 无</td><td class="n">0</td></tr>
     <tr><td>canonical 同篇更新</td><td>沈约（编号 30/56）；欧阳修（编号 200/280）</td></tr>
   </tbody></table>
-  <h2>线上抽样 20 页状态</h2>
-  <table><thead><tr><th>页面</th><th>状态</th></tr></thead><tbody><tr><td class="f">index.html</td><td class="ok">200</td></tr><tr><td class="f">gangmu.html</td><td class="bad">503</td></tr><tr><td class="f">gangmu2.html</td><td class="ok">200</td></tr><tr><td class="f">gangmu10.html</td><td class="ok">200</td></tr><tr><td class="f">gangmu15.html</td><td class="ok">200</td></tr><tr><td class="f">gangmu20.html</td><td class="ok">200</td></tr><tr><td class="f">gangmu23.html</td><td class="bad">503</td></tr><tr><td class="f">gangmu24.html</td><td class="bad">503</td></tr><tr><td class="f">gangmu27.html</td><td class="ok">200</td></tr><tr><td class="f">gangmu28.html</td><td class="ok">200</td></tr><tr><td class="f">juan1-01-hongmen.html</td><td class="ok">200</td></tr><tr><td class="f">juan13-30-weizheng-xushi.html</td><td class="bad">503</td></tr><tr><td class="f">juan23-30-jinliang.html</td><td class="ok">200</td></tr><tr><td class="f">juan27-01-bintie.html</td><td class="ok">200</td></tr><tr><td class="f">juan27-30-tuotuo.html</td><td class="bad">000</td></tr><tr><td class="f">juan28-01-mouke.html</td><td class="ok">200</td></tr><tr><td class="f">juan28-13-ling.html</td><td class="bad">503</td></tr><tr><td class="f">renwu-tuotuo.html</td><td class="bad">000</td></tr><tr><td class="f">renwu-qinhui.html</td><td class="ok">200</td></tr><tr><td class="f">fig/ss27-30-yili.svg</td><td class="bad">503</td></tr></tbody></table>
-  <div class="src">数据源：40_fig_devto.json · devto；online_check.json · results（503/000 为 Pages 缓存/冷启动，收口段全量复校）</div>
+  <h2>线上抽样 20 页状态（终态为重试后）</h2>
+  <table><thead><tr><th>页面</th><th>首轮</th><th>终态（重试后）</th></tr></thead><tbody><tr><td class="f">index.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">fanli.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">gangmu.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">gangmu23.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">gangmu27.html</td><td class="bad">503</td><td class="ok">200</td></tr><tr><td class="f">gangmu28.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">juan1-01-hongmen.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">juan2-02-suwu.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">juan7-01-rongfu.html</td><td class="bad">503</td><td class="ok">200</td></tr><tr><td class="f">juan13-30-weizheng-xushi.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">juan27-30-tuotuo.html</td><td class="bad">503</td><td class="ok">200</td></tr><tr><td class="f">juan28-13-ling.html</td><td class="bad">503</td><td class="ok">200</td></tr><tr><td class="f">renwu-qinhui.html</td><td class="bad">503</td><td class="ok">200</td></tr><tr><td class="f">renwu-ahema.html</td><td class="bad">503</td><td class="ok">200</td></tr><tr><td class="f">renwu-tuotuo.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">renwu-ligang-bianjing.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">fubian-banben.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">fubian-cunmu.html</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">fig/ls11-02-shishi.svg</td><td class="ok">200</td><td class="ok">200</td></tr><tr><td class="f">fig/ss27-30-yili.svg</td><td class="bad">503</td><td class="ok">200</td></tr></tbody></table>
+  <div class="src">数据源：online_check2.json · results（仅抽本地真实存在文件，非存在路径已剔除；首轮 503/000 为 Pages 冷启动，终态全部 200）</div>
 
   <div class="band">九　修复清单（blocker → major → minor → info）</div>
   <p>findings 合计 <b>4039</b> 条：blocker 1 · major 513 · minor 3284 · info 241。每条含文件、问题、改法与工作量（S 单文件文字级 / M 章节级 / L 新写成稿）。</p>
+  <p class="note">口径澄清：真正的缺章仅 <b>17 条</b>（全在卷二十八《金史》，另有 blocker 汇总 1 条）；归入「人物页缺节·节序不合」的 658 条（major 306 ＋ minor 352）是人物页五蕴八节不齐/节序不合，<b>不是缺章</b>，不得计为缺章数。</p>
   <h2>blocker（1 条）</h2>
   <table class="fix"><thead><tr><th>编号</th><th>卷/章</th><th>文件</th><th>问题</th><th>改法</th><th>量</th></tr></thead><tbody><tr>
       <td class="f">C-001</td><td>卷 28 —</td>
       <td class="f">gangmu28.html</td><td>实有章页 13 个，缺 17 章（第14–30章未开）</td>
       <td>按纲目续作 juan28-14 至 juan28-30（一正隆/一大定/一推排/一郊/一女真字/一进士/一明昌/一交钞/一界壕/一乣军/一卫绍/一南迁/一九公/一哀/一蔡/一遗/脱脱叙事），每章配 ss28-NN 双图与 PNG。</td><td class="sz">L</td>
     </tr></tbody></table>
-  <h2>major（513 条，按类型展开）</h2>
+  <h2>major（513 条，按归一类型展开）</h2>
   <details class="grp">
-      <summary>缺失章节 · 323 条</summary>
+      <summary>缺失章节（卷二十八） · 17 条</summary>
       <table class="fix"><thead><tr><th>编号</th><th>卷/章</th><th>文件</th><th>问题</th><th>改法</th><th>量</th></tr></thead><tbody><tr>
       <td class="f">A-1301</td><td>卷 28 14</td>
       <td class="f"></td><td>实有：juan28-14 章页缺失</td>
@@ -1115,1230 +1117,1233 @@ details.grp table{margin:0;border-top:1px solid var(--line)}
       <td class="f">A-1317</td><td>卷 28 30</td>
       <td class="f"></td><td>实有：juan28-30 章页缺失</td>
       <td>补写该章页；未完成条目须在纲目改回未完成标记</td><td class="sz">L</td>
-    </tr><tr>
+    </tr></tbody></table>
+    </details><details class="grp">
+      <summary>人物页缺节·节序不合 · 306 条</summary>
+      <table class="fix"><thead><tr><th>编号</th><th>卷/章</th><th>文件</th><th>问题</th><th>改法</th><th>量</th></tr></thead><tbody><tr>
       <td class="f">B-004</td><td>卷 10 —</td>
       <td class="f">renwu-anlushan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-013</td><td>卷 10 —</td>
       <td class="f">renwu-ashina.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-021</td><td>卷 3 10-班超定远</td>
       <td class="f">renwu-banchao.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-028</td><td>卷 2 —</td>
       <td class="f">renwu-bangu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-039</td><td>卷 2 —</td>
       <td class="f">renwu-bingji.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-047</td><td>卷 10 —</td>
       <td class="f">renwu-caifadu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-054</td><td>卷 3 14-蔡伦造纸</td>
       <td class="f">renwu-cailun.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-061</td><td>卷 3 26-蔡邕之死</td>
       <td class="f">renwu-caiyong.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-068</td><td>卷 4 01-官渡对</td>
       <td class="f">renwu-caocao.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;人物再读·袁绍&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-075</td><td>卷 10 —</td>
       <td class="f">renwu-caojie.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-082</td><td>卷 4 19-高平陵</td>
       <td class="f">renwu-caoshuang.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-089</td><td>卷 10 —</td>
       <td class="f">renwu-chairong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-096</td><td>卷 10 —</td>
       <td class="f">renwu-changhe.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-103</td><td>卷 10 —</td>
       <td class="f">renwu-changsunwuji.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-116</td><td>卷 3 21-陈蕃扫天下</td>
       <td class="f">renwu-chenfan.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-125</td><td>卷 9 —</td>
       <td class="f">renwu-chenqian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-133</td><td>卷 4 08-九品中正</td>
       <td class="f">renwu-chenqun.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-145</td><td>卷 4 29-陈寿叙事</td>
       <td class="f">renwu-chenshou.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-152</td><td>卷 10 —</td>
       <td class="f">renwu-chenshubao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-161</td><td>卷 9 —</td>
       <td class="f">renwu-chenxu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-168</td><td>卷 10 —</td>
       <td class="f">renwu-chenxuan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-178</td><td>卷 3 09-明帝感梦</td>
       <td class="f">renwu-chuwangying.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-192</td><td>卷 15 02-一望</td>
       <td class="f">renwu-cuihao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;后段补记卷十五·一望&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-199</td><td>卷 7 —</td>
       <td class="f">renwu-cuihuijing.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-206</td><td>卷 6 —</td>
       <td class="f">renwu-daifaxing.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-219</td><td>卷 4 20-阴平偷渡</td>
       <td class="f">renwu-dengai.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-226</td><td>卷 7 —</td>
       <td class="f">renwu-dengwan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-235</td><td>卷 10 —</td>
       <td class="f">renwu-direjie.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-241</td><td>卷 2 —</td>
       <td class="f">renwu-dixin.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-247</td><td>卷 2 —</td>
       <td class="f">renwu-dongfangshuo.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-254</td><td>卷 7 —</td>
       <td class="f">renwu-donghunhou.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-266</td><td>卷 3 25-董卓废立</td>
       <td class="f">renwu-dongzhuo.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-273</td><td>卷 3 12-燕然勒石</td>
       <td class="f">renwu-douxian.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-281</td><td>卷 10 —</td>
       <td class="f">renwu-douzhengu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-290</td><td>卷 10 —</td>
       <td class="f">renwu-dufu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-297</td><td>卷 10 —</td>
       <td class="f">renwu-duguxin.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-309</td><td>卷 10 —</td>
       <td class="f">renwu-duyu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-316</td><td>卷 2 —</td>
       <td class="f">renwu-duzhou.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-323</td><td>卷 15 07-一马</td>
       <td class="f">renwu-erzhurong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;后段补记卷十五·一马&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-331</td><td>卷 10 —</td>
       <td class="f">renwu-fangxuanling.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-348</td><td>卷 3 19-范滂别母</td>
       <td class="f">renwu-fanpang.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-360</td><td>卷 10 —</td>
       <td class="f">renwu-fanzhi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-370</td><td>卷 10 —</td>
       <td class="f">renwu-fengdao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;新史补记三事&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-380</td><td>卷 3 03-云台二十八将</td>
       <td class="f">renwu-fengyi.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-387</td><td>卷 5 23-一钵青莲</td>
       <td class="f">renwu-fotucheng.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-394</td><td>卷 5 27-投鞭断流</td>
       <td class="f">renwu-fujian.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-401</td><td>卷 9 —</td>
       <td class="f">renwu-fuzai.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-408</td><td>卷 10 —</td>
       <td class="f">renwu-ganbao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-415</td><td>卷 3 11-甘英临海</td>
       <td class="f">renwu-ganying.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-426</td><td>卷 10 —</td>
       <td class="f">renwu-gaogong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-437</td><td>卷 10 —</td>
       <td class="f">renwu-gaojixing.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-448</td><td>卷 10 —</td>
       <td class="f">renwu-gaowei.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-456</td><td>卷 5 21-抱朴子</td>
       <td class="f">renwu-gehong.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-463</td><td>卷 6 —</td>
       <td class="f">renwu-gongdi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-471</td><td>卷 2 —</td>
       <td class="f">renwu-gongsu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;四行&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-478</td><td>卷 2 —</td>
       <td class="f">renwu-gongyu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-485</td><td>卷 3 01-昆阳之战</td>
       <td class="f">renwu-guangwu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-493</td><td>卷 4 28-管宁木榻</td>
       <td class="f">renwu-guanning.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-500</td><td>卷 4 11-水淹七军</td>
       <td class="f">renwu-guanyu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-508</td><td>卷 10 —</td>
       <td class="f">renwu-guochongtao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-515</td><td>卷 2 —</td>
       <td class="f">renwu-guojie.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-523</td><td>卷 3 22-郭泰品题</td>
       <td class="f">renwu-guotai.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-530</td><td>卷 10 —</td>
       <td class="f">renwu-guowei.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-537</td><td>卷 10 —</td>
       <td class="f">renwu-guoyuanping.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-544</td><td>卷 10 —</td>
       <td class="f">renwu-guozhiyi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-555</td><td>卷 27 —</td>
       <td class="f">renwu-handarang.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-577</td><td>卷 27 —</td>
       <td class="f">renwu-hanyanhui.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-584</td><td>卷 10 —</td>
       <td class="f">renwu-hanyu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-591</td><td>卷 27 —</td>
       <td class="f">renwu-hanzhigu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-598</td><td>卷 10 —</td>
       <td class="f">renwu-hebayue.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-606</td><td>卷 3 24-何进召兵</td>
       <td class="f">renwu-hejin.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-613</td><td>卷 7 —</td>
       <td class="f">renwu-hendi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-620</td><td>卷 10 —</td>
       <td class="f">renwu-hening.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-629</td><td>卷 9 —</td>
       <td class="f">renwu-heruobi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-641</td><td>卷 9 —</td>
       <td class="f">renwu-houzhen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-650</td><td>卷 3 07-桓谭非谶</td>
       <td class="f">renwu-huanta.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-657</td><td>卷 4 27-华佗麻沸</td>
       <td class="f">renwu-huatuo.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-671</td><td>卷 11 18-一斛</td>
       <td class="f">renwu-hulvguang.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;二受&#x27;, &#x27;三想&#x27;, &#x27;四行&#x27;, &#x27;五识&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;八三才之位&#x27;, &#x27;后段补记卷十五·一谣&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-674</td><td>卷 11 06-一垒</td>
       <td class="f">renwu-hulvjin.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;二受&#x27;, &#x27;三想&#x27;, &#x27;四行&#x27;, &#x27;五识&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;八三才之位&#x27;, &#x27;后段补记卷十五·一歌&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-677</td><td>卷 10 —</td>
       <td class="f">renwu-humeng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-690</td><td>卷 10 —</td>
       <td class="f">renwu-hutaihou.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-699</td><td>卷 10 —</td>
       <td class="f">renwu-jiananfeng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-711</td><td>卷 5 24-徙戎之议</td>
       <td class="f">renwu-jiangtong.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-718</td><td>卷 4 23-沓中屯田</td>
       <td class="f">renwu-jiangwei.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-725</td><td>卷 10 —</td>
       <td class="f">renwu-jiangyan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-734</td><td>卷 9 —</td>
       <td class="f">renwu-jiangzong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-741</td><td>卷 10 —</td>
       <td class="f">renwu-jiaofang.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-750</td><td>卷 10 —</td>
       <td class="f">renwu-jiawei.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-777</td><td>卷 8 —</td>
       <td class="f">renwu-kangxuan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-792</td><td>卷 10 —</td>
       <td class="f">renwu-kuangzhong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-799</td><td>卷 10 —</td>
       <td class="f">renwu-laijunchen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-806</td><td>卷 6 01-北府兵</td>
       <td class="f">renwu-laozhi.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-813</td><td>卷 10 —</td>
       <td class="f">renwu-leicizong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-821</td><td>卷 15 18-一役</td>
       <td class="f">renwu-lianshi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;后段补记卷十五·一役&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-830</td><td>卷 10 —</td>
       <td class="f">renwu-libi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-837</td><td>卷 15 04-一门</td>
       <td class="f">renwu-lichong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;后段补记卷十五·一门&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-846</td><td>卷 10 —</td>
       <td class="f">renwu-licunxu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-859</td><td>卷 10 —</td>
       <td class="f">renwu-lihu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-870</td><td>卷 10 —</td>
       <td class="f">renwu-lijifu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-883</td><td>卷 10 —</td>
       <td class="f">renwu-limu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-890</td><td>卷 10 —</td>
       <td class="f">renwu-linghudefen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-902</td><td>卷 10 —</td>
       <td class="f">renwu-lishida.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-915</td><td>卷 10 —</td>
       <td class="f">renwu-litao2.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-928</td><td>卷 4 03-白帝托孤</td>
       <td class="f">renwu-liubei.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-936</td><td>卷 10 —</td>
       <td class="f">renwu-liucan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-943</td><td>卷 10 —</td>
       <td class="f">renwu-liujin.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-950</td><td>卷 10 —</td>
       <td class="f">renwu-liukun.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-957</td><td>卷 3 02-度田之狱</td>
       <td class="f">renwu-liulong.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-964</td><td>卷 27 —</td>
       <td class="f">renwu-liulufu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-971</td><td>卷 6 05-一本黄籍</td>
       <td class="f">renwu-liumuzhi.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-978</td><td>卷 10 —</td>
       <td class="f">renwu-liuqiu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-985</td><td>卷 4 21-舆榇出降</td>
       <td class="f">renwu-liushan.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-996</td><td>卷 10 —</td>
       <td class="f">renwu-liuwenjing.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1003</td><td>卷 2 —</td>
       <td class="f">renwu-liuxiang.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1016</td><td>卷 2 —</td>
       <td class="f">renwu-liuxin.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1024</td><td>卷 10 —</td>
       <td class="f">renwu-liuxu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1031</td><td>卷 10 —</td>
       <td class="f">renwu-liuxun.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1038</td><td>卷 10 —</td>
       <td class="f">renwu-liuyan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1045</td><td>卷 10 —</td>
       <td class="f">renwu-liuyu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1052</td><td>卷 10 —</td>
       <td class="f">renwu-liuzhao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1061</td><td>卷 10 —</td>
       <td class="f">renwu-liuzhiyuan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1068</td><td>卷 10 —</td>
       <td class="f">renwu-liuzhongli.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1075</td><td>卷 10 —</td>
       <td class="f">renwu-liuzongyuan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1084</td><td>卷 15 30-一归</td>
       <td class="f">renwu-liyanshou.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;后段补记卷十五·一归&#x27;, &#x27;材料补记&#x27;, &#x27;后段补记卷十五·北史&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1090</td><td>卷 3 20-李膺龙门</td>
       <td class="f">renwu-liying.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1097</td><td>卷 10 —</td>
       <td class="f">renwu-lizhen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1104</td><td>卷 10 —</td>
       <td class="f">renwu-lubian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1111</td><td>卷 10 —</td>
       <td class="f">renwu-luduoxun.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1118</td><td>卷 10 —</td>
       <td class="f">renwu-luji.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1127</td><td>卷 4 25-榻上对</td>
       <td class="f">renwu-lusu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1138</td><td>卷 10 —</td>
       <td class="f">renwu-luxun2.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1151</td><td>卷 4 12-白衣渡江</td>
       <td class="f">renwu-lvmeng.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1165</td><td>卷 9 —</td>
       <td class="f">renwu-maoxi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1172</td><td>卷 27 —</td>
       <td class="f">renwu-marenwang.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1179</td><td>卷 4 16-街亭</td>
       <td class="f">renwu-masu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1186</td><td>卷 3 04-马援薏苡</td>
       <td class="f">renwu-mayuan.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1198</td><td>卷 7 —</td>
       <td class="f">renwu-mingsengshao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1207</td><td>卷 10 —</td>
       <td class="f">renwu-murongchui.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1213</td><td>卷 10 —</td>
       <td class="f">renwu-musheng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1223</td><td>卷 10 —</td>
       <td class="f">renwu-pangshangpeng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1230</td><td>卷 13 24-一地</td>
       <td class="f">renwu-peiju.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;二受&#x27;, &#x27;三想&#x27;, &#x27;四行&#x27;, &#x27;五识&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;八三才之位&#x27;, &#x27;后段补记卷十五·一市&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1233</td><td>卷 10 —</td>
       <td class="f">renwu-peisongzhi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1240</td><td>卷 10 —</td>
       <td class="f">renwu-peiziye.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1246</td><td>卷 10 —</td>
       <td class="f">renwu-puguhuaien.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1255</td><td>卷 10 —</td>
       <td class="f">renwu-qianliu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1263</td><td>卷 10 —</td>
       <td class="f">renwu-qiaochenru.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1278</td><td>卷 10 —</td>
       <td class="f">renwu-renzhong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1285</td><td>卷 10 —</td>
       <td class="f">renwu-ruanxiaoxu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1297</td><td>卷 27 —</td>
       <td class="f">renwu-sangweihan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1310</td><td>卷 10 —</td>
       <td class="f">renwu-shaojinhan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1318</td><td>卷 4 09-审配面北</td>
       <td class="f">renwu-shenpei.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1329</td><td>卷 10 —</td>
       <td class="f">renwu-shenyue.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1337</td><td>卷 10 —</td>
       <td class="f">renwu-shichong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1344</td><td>卷 10 —</td>
       <td class="f">renwu-shihongzhao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1351</td><td>卷 27 —</td>
       <td class="f">renwu-shijingtang.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1359</td><td>卷 5 25-石勒听书</td>
       <td class="f">renwu-shile.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1366</td><td>卷 10 —</td>
       <td class="f">renwu-shuhua.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1373</td><td>卷 27 —</td>
       <td class="f">renwu-shulvping.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1383</td><td>卷 10 —</td>
       <td class="f">renwu-simalun.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1395</td><td>卷 10 —</td>
       <td class="f">renwu-simayan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1402</td><td>卷 4 19-高平陵</td>
       <td class="f">renwu-simayi.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1409</td><td>卷 10 —</td>
       <td class="f">renwu-simaying.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1416</td><td>卷 10 —</td>
       <td class="f">renwu-simobiao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1424</td><td>卷 6 —</td>
       <td class="f">renwu-songmingdi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1431</td><td>卷 10 —</td>
       <td class="f">renwu-songne.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1439</td><td>卷 6 —</td>
       <td class="f">renwu-songwendi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1449</td><td>卷 10 —</td>
       <td class="f">renwu-suchuo.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1458</td><td>卷 2 —</td>
       <td class="f">renwu-suihong.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1466</td><td>卷 10 —</td>
       <td class="f">renwu-sunchengze.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1474</td><td>卷 10 —</td>
       <td class="f">renwu-sunguangxian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1481</td><td>卷 4 24-孙皓之暴</td>
       <td class="f">renwu-sunhao.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1501</td><td>卷 6 10-万里长城</td>
       <td class="f">renwu-tandaiji.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1508</td><td>卷 10 —</td>
       <td class="f">renwu-tandaoji.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1516</td><td>卷 10 —</td>
       <td class="f">renwu-tanqian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1523</td><td>卷 15 10-一像</td>
       <td class="f">renwu-tanyao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;后段补记卷十五·一像&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1530</td><td>卷 10 —</td>
       <td class="f">renwu-taohongjing.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1537</td><td>卷 5 16-陶侃运甓</td>
       <td class="f">renwu-taokan.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1544</td><td>卷 10 —</td>
       <td class="f">renwu-taoqian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1552</td><td>卷 10 —</td>
       <td class="f">renwu-tianchengsi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1568</td><td>卷 27 —</td>
       <td class="f">renwu-tianzuo.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1575</td><td>卷 10 —</td>
       <td class="f">renwu-tuobagui.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1582</td><td>卷 10 —</td>
       <td class="f">renwu-tuobatao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1589</td><td>卷 27 —</td>
       <td class="f">renwu-tuotuo.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1599</td><td>卷 3 16-王充疾虚妄</td>
       <td class="f">renwu-wangchong.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1606</td><td>卷 5 15-王与马共天下</td>
       <td class="f">renwu-wangdao.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1619</td><td>卷 10 —</td>
       <td class="f">renwu-wangjian2.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1628</td><td>卷 10 —</td>
       <td class="f">renwu-wangjun.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1641</td><td>卷 5 28-扪虱而谈</td>
       <td class="f">renwu-wangmeng.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1648</td><td>卷 10 —</td>
       <td class="f">renwu-wangpu-zhou.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1661</td><td>卷 8 23-一降</td>
       <td class="f">renwu-wangsengbian.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;二受&#x27;, &#x27;三想&#x27;, &#x27;四行&#x27;, &#x27;五识&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;八三才之位&#x27;, &#x27;一臣之面&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1665</td><td>卷 10 —</td>
       <td class="f">renwu-wangsengda.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1672</td><td>卷 7 —</td>
       <td class="f">renwu-wangsengqian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1679</td><td>卷 6 —</td>
       <td class="f">renwu-wangsengru.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1688</td><td>卷 10 —</td>
       <td class="f">renwu-wangshizhen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1696</td><td>卷 15 16-一礼</td>
       <td class="f">renwu-wangsu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;后段补记卷十五·一礼&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1705</td><td>卷 5 20-兰亭序</td>
       <td class="f">renwu-wangxizhi.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1712</td><td>卷 10 —</td>
       <td class="f">renwu-wangxuanmo.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1719</td><td>卷 7 —</td>
       <td class="f">renwu-wangyan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1728</td><td>卷 10 —</td>
       <td class="f">renwu-wangyucheng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1735</td><td>卷 10 —</td>
       <td class="f">renwu-wangzhang.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1746</td><td>卷 10 —</td>
       <td class="f">renwu-wansitong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1756</td><td>卷 11 14-一史</td>
       <td class="f">renwu-weishou.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;二受&#x27;, &#x27;三想&#x27;, &#x27;四行&#x27;, &#x27;五识&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;八三才之位&#x27;, &#x27;后段补记卷十五·一阙&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1761</td><td>卷 10 —</td>
       <td class="f">renwu-weixiaokuan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1768</td><td>卷 4 18-子午谷</td>
       <td class="f">renwu-weiyan.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1776</td><td>卷 10 —</td>
       <td class="f">renwu-weizheng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1783</td><td>卷 10 —</td>
       <td class="f">renwu-weizhongxian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1790</td><td>卷 10 —</td>
       <td class="f">renwu-wencheng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1797</td><td>卷 10 —</td>
       <td class="f">renwu-wenqiao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1806</td><td>卷 15 22-一语</td>
       <td class="f">renwu-wenzisheng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;后段补记卷十五·一语&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1813</td><td>卷 10 —</td>
       <td class="f">renwu-wqiu-jian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1822</td><td>卷 10 —</td>
       <td class="f">renwu-wujing.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1831</td><td>卷 10 —</td>
       <td class="f">renwu-wujun2.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1838</td><td>卷 9 —</td>
       <td class="f">renwu-wumingche.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1854</td><td>卷 10 —</td>
       <td class="f">renwu-xiaobaoyin.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1862</td><td>卷 27 —</td>
       <td class="f">renwu-xiaochuo.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1869</td><td>卷 7 —</td>
       <td class="f">renwu-xiaodaocheng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1879</td><td>卷 27 —</td>
       <td class="f">renwu-xiaoguanyin.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1894</td><td>卷 10 —</td>
       <td class="f">renwu-xiaojingdi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1901</td><td>卷 7 —</td>
       <td class="f">renwu-xiaoluan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1910</td><td>卷 9 —</td>
       <td class="f">renwu-xiaomohe.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1917</td><td>卷 27 —</td>
       <td class="f">renwu-xiaosiwen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1924</td><td>卷 27 —</td>
       <td class="f">renwu-xiaotalin.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1932</td><td>卷 6 —</td>
       <td class="f">renwu-xiaowudi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1939</td><td>卷 10 —</td>
       <td class="f">renwu-xiaowudi2.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1946</td><td>卷 10 —</td>
       <td class="f">renwu-xiaoyan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1953</td><td>卷 10 —</td>
       <td class="f">renwu-xiaoyi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1964</td><td>卷 7 —</td>
       <td class="f">renwu-xiaoyun.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1981</td><td>卷 10 —</td>
       <td class="f">renwu-xiaoziliang.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1988</td><td>卷 10 —</td>
       <td class="f">renwu-xiaozixian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-1996</td><td>卷 5 18-淝水之战</td>
       <td class="f">renwu-xiean.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2003</td><td>卷 6 09-一双木屐</td>
       <td class="f">renwu-xielingyun.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2018</td><td>卷 10 —</td>
       <td class="f">renwu-xiongangsheng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2025</td><td>卷 10 —</td>
       <td class="f">renwu-xiongtingbi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2032</td><td>卷 7 —</td>
       <td class="f">renwu-xiufan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2042</td><td>卷 10 —</td>
       <td class="f">renwu-xuejuzheng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2051</td><td>卷 9 —</td>
       <td class="f">renwu-xuling.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2060</td><td>卷 4 07-荀彧空器</td>
       <td class="f">renwu-xunyu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2069</td><td>卷 10 —</td>
       <td class="f">renwu-xuxianzhi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2085</td><td>卷 10 —</td>
       <td class="f">renwu-yangdayan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2092</td><td>卷 5 04-堕泪碑</td>
       <td class="f">renwu-yanghu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2099</td><td>卷 10 —</td>
       <td class="f">renwu-yangjian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2109</td><td>卷 3 06-严光不屈</td>
       <td class="f">renwu-yanguang.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2117</td><td>卷 2 —</td>
       <td class="f">renwu-yangxiong.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2124</td><td>卷 10 —</td>
       <td class="f">renwu-yangyan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2134</td><td>卷 10 —</td>
       <td class="f">renwu-yangzhong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2145</td><td>卷 10 —</td>
       <td class="f">renwu-yaocha.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2153</td><td>卷 10 —</td>
       <td class="f">renwu-yaosengyuan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2160</td><td>卷 9 —</td>
       <td class="f">renwu-yaosilian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2169</td><td>卷 27 —</td>
       <td class="f">renwu-yelvabaoji.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2176</td><td>卷 27 —</td>
       <td class="f">renwu-yelvbei.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2183</td><td>卷 27 —</td>
       <td class="f">renwu-yelvchage.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2190</td><td>卷 27 —</td>
       <td class="f">renwu-yelvdashi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2197</td><td>卷 27 —</td>
       <td class="f">renwu-yelvdeguang.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2204</td><td>卷 27 —</td>
       <td class="f">renwu-yelvdiela.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2211</td><td>卷 27 —</td>
       <td class="f">renwu-yelvhelu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2218</td><td>卷 27 —</td>
       <td class="f">renwu-yelvjing.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2225</td><td>卷 27 —</td>
       <td class="f">renwu-yelvlage.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2232</td><td>卷 27 —</td>
       <td class="f">renwu-yelvlongxu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2239</td><td>卷 27 —</td>
       <td class="f">renwu-yelvrenxian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2246</td><td>卷 27 —</td>
       <td class="f">renwu-yelvwuzhi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2252</td><td>卷 27 —</td>
       <td class="f">renwu-yelvxiezhen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2259</td><td>卷 27 —</td>
       <td class="f">renwu-yelvyan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2266</td><td>卷 27 —</td>
       <td class="f">renwu-yelvzongzhen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2276</td><td>卷 9 —</td>
       <td class="f">renwu-yinkeng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2292</td><td>卷 10 —</td>
       <td class="f">renwu-yuanhong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2299</td><td>卷 10 —</td>
       <td class="f">renwu-yuanshen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2310</td><td>卷 10 —</td>
       <td class="f">renwu-yueke.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2320</td><td>卷 10 —</td>
       <td class="f">renwu-yujin.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2329</td><td>卷 10 —</td>
       <td class="f">renwu-yuwanzhi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2336</td><td>卷 7 —</td>
       <td class="f">renwu-yuwanzi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2343</td><td>卷 10 —</td>
       <td class="f">renwu-yuwenhu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2350</td><td>卷 13 02-一尺</td>
       <td class="f">renwu-yuwenkai.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;二受&#x27;, &#x27;三想&#x27;, &#x27;四行&#x27;, &#x27;五识&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;八三才之位&#x27;, &#x27;后段补记卷十五·一工&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2353</td><td>卷 10 —</td>
       <td class="f">renwu-yuwentai.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2360</td><td>卷 10 —</td>
       <td class="f">renwu-yuwenyong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2367</td><td>卷 10 —</td>
       <td class="f">renwu-yuxin.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2381</td><td>卷 10 —</td>
       <td class="f">renwu-zhangcong.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2389</td><td>卷 3 15-张衡地动</td>
       <td class="f">renwu-zhangheng.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2396</td><td>卷 10 —</td>
       <td class="f">renwu-zhanghua.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2404</td><td>卷 27 —</td>
       <td class="f">renwu-zhangjian.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2411</td><td>卷 7 —</td>
       <td class="f">renwu-zhangjinger.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2418</td><td>卷 3 23-黄巾符水</td>
       <td class="f">renwu-zhangjue.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2425</td><td>卷 10 —</td>
       <td class="f">renwu-zhangjuzheng.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2437</td><td>卷 4 10-逍遥津</td>
       <td class="f">renwu-zhangliao.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2454</td><td>卷 2 —</td>
       <td class="f">renwu-zhangtang.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2461</td><td>卷 10 —</td>
       <td class="f">renwu-zhangtingyu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2475</td><td>卷 10 —</td>
       <td class="f">renwu-zhangyongde.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2483</td><td>卷 10 —</td>
       <td class="f">renwu-zhangyue.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2491</td><td>卷 10 —</td>
       <td class="f">renwu-zhangzhaoyuan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2507</td><td>卷 10 —</td>
       <td class="f">renwu-zhaoshangjiao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2514</td><td>卷 10 —</td>
       <td class="f">renwu-zhaosu.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2523</td><td>卷 10 —</td>
       <td class="f">renwu-zhaoying.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2531</td><td>卷 2 —</td>
       <td class="f">renwu-zhengji.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2539</td><td>卷 10 —</td>
       <td class="f">renwu-zhengxiao.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2546</td><td>卷 3 13-郑众用权</td>
       <td class="f">renwu-zhengzhong.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2553</td><td>卷 2 —</td>
       <td class="f">renwu-zhidu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;五识&#x27;, &#x27;七是名&#x27;, &#x27;其人何如一句&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2560</td><td>卷 9 —</td>
       <td class="f">renwu-zhiyi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2567</td><td>卷 4 22-邓艾之死</td>
       <td class="f">renwu-zhonghui.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2575</td><td>卷 9 —</td>
       <td class="f">renwu-zhoudi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2587</td><td>卷 4 04-赤壁火</td>
       <td class="f">renwu-zhouyu.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2594</td><td>卷 6 —</td>
       <td class="f">renwu-zhuchaoshi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2601</td><td>卷 10 —</td>
       <td class="f">renwu-zhudi.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2608</td><td>卷 2 —</td>
       <td class="f">renwu-zhugan.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2615</td><td>卷 4 02-隆中对</td>
       <td class="f">renwu-zhugeliang.html</td><td>实有节序：[&#x27;引&#x27;, &#x27;一色&#x27;, &#x27;七是名&#x27;, &#x27;其人何如&#x27;, &#x27;附&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2624</td><td>卷 10 —</td>
       <td class="f">renwu-zhuwan.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2631</td><td>卷 10 —</td>
       <td class="f">renwu-zhuwen.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr><tr>
       <td class="f">B-2644</td><td>卷 10 —</td>
       <td class="f">renwu-zuti.html</td><td>实有节序：[&#x27;引两句&#x27;, &#x27;一色&#x27;, &#x27;六空&#x27;, &#x27;七是名&#x27;, &#x27;其人何如四条&#x27;, &#x27;附&#x27;, &#x27;材料补记&#x27;]</td>
-      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">L</td>
+      <td>按固定八节补齐缺失小节、校正顺序</td><td class="sz">M</td>
     </tr></tbody></table>
     </details><details class="grp">
       <summary>title错漏 · 185 条</summary>
@@ -3115,7 +3120,7 @@ details.grp table{margin:0;border-top:1px solid var(--line)}
     </details>
   <h2>minor / info 按类型汇总</h2>
   <div style="display:flex;gap:16px;flex-wrap:wrap">
-    <table style="flex:1;min-width:260px"><thead><tr><th>minor 类型</th><th>条数</th></tr></thead><tbody><tr><td>体例偏差</td><td class="n">2841</td></tr><tr><td>缺失章节</td><td class="n">352</td></tr><tr><td>台账不符</td><td class="n">79</td></tr><tr><td>索引不符</td><td class="n">8</td></tr><tr><td>纲目不符</td><td class="n">2</td></tr><tr><td>落点重复</td><td class="n">1</td></tr><tr><td>双图缺失</td><td class="n">1</td></tr></tbody></table>
+    <table style="flex:1;min-width:260px"><thead><tr><th>minor 类型</th><th>条数</th></tr></thead><tbody><tr><td>体例偏差</td><td class="n">2841</td></tr><tr><td>人物页缺节·节序不合</td><td class="n">352</td></tr><tr><td>台账不符</td><td class="n">79</td></tr><tr><td>索引不符</td><td class="n">8</td></tr><tr><td>纲目不符</td><td class="n">2</td></tr><tr><td>落点重复</td><td class="n">1</td></tr><tr><td>双图缺失</td><td class="n">1</td></tr></tbody></table>
     <table style="flex:1;min-width:260px"><thead><tr><th>info 类型</th><th>条数</th></tr></thead><tbody><tr><td>体例偏差</td><td class="n">177</td></tr><tr><td>索引不符</td><td class="n">40</td></tr><tr><td>落点重复</td><td class="n">12</td></tr><tr><td>人物缺配</td><td class="n">5</td></tr><tr><td>title错漏</td><td class="n">3</td></tr><tr><td>撞名覆盖</td><td class="n">3</td></tr><tr><td>台账不符</td><td class="n">1</td></tr></tbody></table>
   </div>
   <div class="src">数据源：50_merged_findings.json · findings（source_ids 保留 A/B/C 原编号）；工作量 size 按规则判定</div>
@@ -3140,7 +3145,7 @@ details.grp table{margin:0;border-top:1px solid var(--line)}
   4. 版本冻结：复核 200 校验全绿、台账与章页一致后，打版本标签冻结。</p>
 
   <div class="foot">
-    <div>数据快照时间：2026-12-16 21:05:24 +0800</div>
+    <div>数据快照时间：2026-12-16 21:19:25 +0800</div>
     <div>JSON 指纹（sha256 前 8 位）：
       10_juan.json <code>4051e9c8</code> ｜
       20_renwu.json <code>92365c30</code> ｜
