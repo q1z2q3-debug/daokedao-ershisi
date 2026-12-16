@@ -1216,3 +1216,4 @@
 - [x] 第三章 一头鱼（主疑·辽史天祚纪/萧奉先传）juan28-03-touyu.html＋双图 ss28-03-shishi / yili＋人物综述 萧奉先（renwu-xiaofengxian.html）
 - [x] 第四章 一宁江州（主势·太祖纪/天祚纪）juan28-04-ningjiangzhou.html＋双图 ss28-04-shishi / yili＋人物综述 完颜宗翰（renwu-wanyanzonghan.html）
 - [x] 第五章 一出河店（主势·太祖纪/天祚纪）juan28-05-chuhedian.html＋双图 ss28-05-shishi / yili＋人物综述 完颜娄室（renwu-wanyanloushi.html）
+- [x] 第六章 一猛安（主制·兵志/食货志）juan28-06-mengan.html＋双图 ss28-06-shishi / yili＋人物综述 完颜宗干（renwu-wanyanzonggan.html）
