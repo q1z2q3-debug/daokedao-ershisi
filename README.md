@@ -1223,3 +1223,4 @@
 - [x] 第十章 一楚齐（主疑·金史张邦昌/刘豫传）juan28-10-chuqi.html＋双图 ss28-10-shishi / yili＋人物综述 刘豫（renwu-liuyu-qi.html）
 - [x] 第十一章 一绍兴（主疑·熙宗纪/要录）juan28-11-shaoxing.html＋双图 ss28-11-shishi / yili＋人物综述 王伦（renwu-wanglun.html）
 - [x] 第十二章 一岳（主疑·宗弼传/岳飞传）juan28-12-yue.html＋双图 ss28-12-shishi / yili＋人物综述 岳飞（renwu-yuefei-yue.html，卷二十八「战」口径；旧篇 renwu-yuefei.html 保留）
+- [x] 第十三章 一陵（主疑·海陵纪）juan28-13-ling.html＋双图 ss28-13-shishi / yili＋人物综述 完颜亮（renwu-wanyanliang.html）
