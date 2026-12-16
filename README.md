@@ -1221,3 +1221,4 @@
 - [x] 第八章 一燕京（主疑·太宗纪/宋史）juan28-08-yanjing.html＋双图 ss28-08-shishi / yili＋人物综述 童贯（renwu-tongguan.html）
 - [x] 第九章 一汴（主疑·太宗纪/宋史钦宗纪）juan28-09-bian.html＋双图 ss28-09-shishi / yili＋人物综述 李纲（renwu-ligang-bianjing.html）
 - [x] 第十章 一楚齐（主疑·金史张邦昌/刘豫传）juan28-10-chuqi.html＋双图 ss28-10-shishi / yili＋人物综述 刘豫（renwu-liuyu-qi.html）
+- [x] 第十一章 一绍兴（主疑·熙宗纪/要录）juan28-11-shaoxing.html＋双图 ss28-11-shishi / yili＋人物综述 王伦（renwu-wanglun.html）
