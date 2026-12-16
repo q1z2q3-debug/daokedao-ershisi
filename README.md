@@ -1218,3 +1218,4 @@
 - [x] 第五章 一出河店（主势·太祖纪/天祚纪）juan28-05-chuhedian.html＋双图 ss28-05-shishi / yili＋人物综述 完颜娄室（renwu-wanyanloushi.html）
 - [x] 第六章 一猛安（主制·兵志/食货志）juan28-06-mengan.html＋双图 ss28-06-shishi / yili＋人物综述 完颜宗干（renwu-wanyanzonggan.html）
 - [x] 第七章 一海上（主制·太祖纪/宋史）juan28-07-haishang.html＋双图 ss28-07-shishi / yili＋人物综述 马植（renwu-mazhi.html）
+- [x] 第八章 一燕京（主疑·太宗纪/宋史）juan28-08-yanjing.html＋双图 ss28-08-shishi / yili＋人物综述 童贯（renwu-tongguan.html）
