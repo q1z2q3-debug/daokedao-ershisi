@@ -1215,3 +1215,4 @@
 - [x] 第二章 一甲（主势·兵志/岳飞传）juan28-02-yijia.html＋双图 ss28-02-shishi / yili＋人物综述 完颜宗弼（renwu-wanyanzongbi.html）
 - [x] 第三章 一头鱼（主疑·辽史天祚纪/萧奉先传）juan28-03-touyu.html＋双图 ss28-03-shishi / yili＋人物综述 萧奉先（renwu-xiaofengxian.html）
 - [x] 第四章 一宁江州（主势·太祖纪/天祚纪）juan28-04-ningjiangzhou.html＋双图 ss28-04-shishi / yili＋人物综述 完颜宗翰（renwu-wanyanzonghan.html）
+- [x] 第五章 一出河店（主势·太祖纪/天祚纪）juan28-05-chuhedian.html＋双图 ss28-05-shishi / yili＋人物综述 完颜娄室（renwu-wanyanloushi.html）
